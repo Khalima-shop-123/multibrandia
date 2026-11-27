@@ -1,5 +1,59 @@
 const PRODUCTS = [
  {
+  "id": 53012741194055,
+  "product_id": 10564332945735,
+  "title": "Norela Earrings Gold",
+  "type": "Jewelry",
+  "brand": "BURKER",
+  "price_rub": 1300,
+  "old_rub": 4100,
+  "sale": true,
+  "available": true,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Norela_earrings_gold.png?v=1767360354",
+   "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Norela_earrings_silver.png?v=1767360354",
+   "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Norela_Ear_1.jpg?v=1772230638",
+   "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Norela_Ear_2.jpg?v=1772230637",
+   "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Norela_Ear_3.jpg?v=1772230637"
+  ],
+  "sku": "JENOREG",
+  "source_url": "https://www.burkerwatches.com/ru/products/norela-earrings?variant=53012741194055",
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export",
+  "source_price_eur": "8.70",
+  "source_regular_eur": "29.00"
+ },
+ {
+  "id": 53012741226823,
+  "product_id": 10564332945735,
+  "title": "Norela Earrings Silver",
+  "type": "Jewelry",
+  "brand": "BURKER",
+  "price_rub": 1300,
+  "old_rub": 4100,
+  "sale": true,
+  "available": true,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Norela_earrings_silver.png?v=1767360354",
+   "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Norela_earrings_gold.png?v=1767360354",
+   "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Norela_Ear_1.jpg?v=1772230638",
+   "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Norela_Ear_2.jpg?v=1772230637",
+   "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Norela_Ear_3.jpg?v=1772230637"
+  ],
+  "sku": "JENORES",
+  "source_url": "https://www.burkerwatches.com/ru/products/norela-earrings?variant=53012741226823",
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export",
+  "source_price_eur": "8.70",
+  "source_regular_eur": "29.00"
+ },
+ {
   "id": 55285420196167,
   "product_id": 11277426786631,
   "sku": "JBGIAG",
@@ -19,7 +73,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/gia-bangle?variant=55285420196167",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285420228935,
@@ -41,7 +99,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/gia-bangle?variant=55285420228935",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285417017671,
@@ -61,7 +123,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ines-necklace?variant=55285417017671",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285417050439,
@@ -81,7 +147,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ines-necklace?variant=55285417050439",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285413970247,
@@ -102,7 +172,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/gia-necklace?variant=55285413970247",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285414003015,
@@ -123,7 +197,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/gia-necklace?variant=55285414003015",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285412331847,
@@ -144,7 +222,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nella-necklace?variant=55285412331847",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285412364615,
@@ -165,7 +247,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nella-necklace?variant=55285412364615",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285411316039,
@@ -186,7 +272,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/alma-necklace?variant=55285411316039",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285411348807,
@@ -207,7 +297,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/alma-necklace?variant=55285411348807",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285409841479,
@@ -229,7 +323,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/eira-necklace?variant=55285409841479",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285409874247,
@@ -251,7 +349,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/eira-necklace?variant=55285409874247",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285408170311,
@@ -272,7 +374,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ada-necklace?variant=55285408170311",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285408203079,
@@ -293,7 +399,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ada-necklace?variant=55285408203079",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285401289031,
@@ -315,7 +425,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/gia-earrings?variant=55285401289031",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285401321799,
@@ -337,7 +451,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/gia-earrings?variant=55285401321799",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285399257415,
@@ -359,7 +477,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ada-earrings?variant=55285399257415",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285399290183,
@@ -381,7 +503,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ada-earrings?variant=55285399290183",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285376942407,
@@ -401,7 +527,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/gia-silver-ring?variant=55285376942407",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285376975175,
@@ -421,7 +551,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/gia-silver-ring?variant=55285376975175",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285374452039,
@@ -443,7 +577,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/elya-ring?variant=55285374452039",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285374484807,
@@ -465,7 +603,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/elya-ring?variant=55285374484807",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285346402631,
@@ -487,7 +629,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ines-bracelet?variant=55285346402631",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285346435399,
@@ -509,7 +655,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ines-bracelet?variant=55285346435399",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285345288519,
@@ -521,7 +671,7 @@ const PRODUCTS = [
   "price_rub": 1700,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Nella_bracelet_gold_1.png?v=1791472259",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Nella_Bracelet.jpg?v=1793868986",
@@ -532,7 +682,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nella-bracelet?variant=55285345288519",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285345321287,
@@ -555,7 +709,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nella-bracelet?variant=55285345321287",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285343486279,
@@ -567,7 +725,7 @@ const PRODUCTS = [
   "price_rub": 1700,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Alma_bracelet_gold_1.png?v=1791472776",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Alma_bracelet_silver_1.png?v=1791472778",
@@ -577,7 +735,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/alma-bracelet?variant=55285343486279",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285343519047,
@@ -589,7 +751,7 @@ const PRODUCTS = [
   "price_rub": 1700,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Alma_bracelet_silver_1.png?v=1791472778",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Alma_bracelet_gold_1.png?v=1791472776",
@@ -599,7 +761,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/alma-bracelet?variant=55285343519047",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285336408391,
@@ -621,7 +787,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/elya-braceket?variant=55285336408391",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285336441159,
@@ -643,7 +813,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/elya-braceket?variant=55285336441159",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372077044039,
@@ -665,7 +839,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/selena-earrings?variant=54372077044039",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372077076807,
@@ -687,12 +865,16 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/selena-earrings?variant=54372077076807",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372074357063,
   "product_id": 10913958854983,
-  "sku": "JRNOMG",
+  "sku": "JENOMG",
   "title": "Nomy Earrings Gold",
   "type": "Jewelry",
   "brand": "BURKER",
@@ -709,12 +891,16 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nomy-earrings?variant=54372074357063",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372074389831,
   "product_id": 10913958854983,
-  "sku": "JRNOMS",
+  "sku": "JENOMS",
   "title": "Nomy Earrings Silver",
   "type": "Jewelry",
   "brand": "BURKER",
@@ -731,7 +917,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nomy-earrings?variant=54372074389831",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54082475065671,
@@ -752,7 +942,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nomy-ring?variant=54082475065671",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54082475098439,
@@ -773,7 +967,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nomy-ring?variant=54082475098439",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655356375367,
@@ -794,7 +992,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/davi-earrings?variant=53655356375367",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655356408135,
@@ -815,7 +1017,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/davi-earrings?variant=53655356408135",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655353459015,
@@ -837,7 +1043,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/zela-earrings?variant=53655353459015",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655353491783,
@@ -859,7 +1069,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/zela-earrings?variant=53655353491783",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285471478087,
@@ -883,7 +1097,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/anna-black-gold-silver?variant=55285471478087",
   "source_price_eur": "119.00",
   "source_regular_eur": null,
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285470691655,
@@ -907,7 +1125,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/anna-gold-silver?variant=55285470691655",
   "source_price_eur": "119.00",
   "source_regular_eur": null,
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285469937991,
@@ -931,7 +1153,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/anna-gold-burgundy?variant=55285469937991",
   "source_price_eur": "109.00",
   "source_regular_eur": null,
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285469118791,
@@ -956,7 +1182,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/anna-gold-brown?variant=55285469118791",
   "source_price_eur": "109.00",
   "source_regular_eur": null,
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285467644231,
@@ -980,7 +1210,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/anna-gold-black?variant=55285467644231",
   "source_price_eur": "109.00",
   "source_regular_eur": null,
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285466366279,
@@ -1004,7 +1238,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/anna-gold-white?variant=55285466366279",
   "source_price_eur": "109.00",
   "source_regular_eur": null,
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285465841991,
@@ -1016,7 +1254,7 @@ const PRODUCTS = [
   "price_rub": 13900,
   "old_rub": null,
   "sale": false,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Anna_silver_black_1.png?v=1791822912",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Anna_Silver_Black.jpg?v=1792521704",
@@ -1028,7 +1266,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/anna-silver-black?variant=55285465841991",
   "source_price_eur": "99.00",
   "source_regular_eur": null,
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285465481543,
@@ -1051,7 +1293,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/anna-silver-white?variant=55285465481543",
   "source_price_eur": "99.00",
   "source_regular_eur": null,
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285465186631,
@@ -1076,7 +1322,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/kate-black-gold-silver?variant=55285465186631",
   "source_price_eur": "119.00",
   "source_regular_eur": null,
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285460861255,
@@ -1101,7 +1351,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/kate-gold-silver?variant=55285460861255",
   "source_price_eur": "119.00",
   "source_regular_eur": null,
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285459419463,
@@ -1125,7 +1379,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/kate-gold-burgundy?variant=55285459419463",
   "source_price_eur": "109.00",
   "source_regular_eur": null,
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285458108743,
@@ -1149,7 +1407,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/kate-gold-brown?variant=55285458108743",
   "source_price_eur": "109.00",
   "source_regular_eur": null,
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285455847751,
@@ -1173,7 +1435,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/kate-gold-black?variant=55285455847751",
   "source_price_eur": "109.00",
   "source_regular_eur": null,
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285455257927,
@@ -1198,7 +1464,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/kate-gold-white?variant=55285455257927",
   "source_price_eur": "109.00",
   "source_regular_eur": null,
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285452472647,
@@ -1223,7 +1493,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/kate-silver-black?variant=55285452472647",
   "source_price_eur": "99.00",
   "source_regular_eur": null,
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285443035463,
@@ -1247,7 +1521,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/kate-silver-white?variant=55285443035463",
   "source_price_eur": "99.00",
   "source_regular_eur": null,
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285489795399,
@@ -1271,7 +1549,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/rose-black-gold-silver?variant=55285489795399",
   "source_price_eur": "119.00",
   "source_regular_eur": null,
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285489467719,
@@ -1294,7 +1576,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/rose-gold-silver?variant=55285489467719",
   "source_price_eur": "119.00",
   "source_regular_eur": null,
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285488091463,
@@ -1318,7 +1604,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/rose-gold-burgundy?variant=55285488091463",
   "source_price_eur": "109.00",
   "source_regular_eur": null,
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285487370567,
@@ -1343,7 +1633,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/rose-gold-brown?variant=55285487370567",
   "source_price_eur": "109.00",
   "source_regular_eur": null,
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285486813511,
@@ -1367,7 +1661,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/rose-gold-black?variant=55285486813511",
   "source_price_eur": "109.00",
   "source_regular_eur": null,
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285486190919,
@@ -1391,7 +1689,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/rose-gold-white?variant=55285486190919",
   "source_price_eur": "109.00",
   "source_regular_eur": null,
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285483340103,
@@ -1415,7 +1717,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/rose-silver-black?variant=55285483340103",
   "source_price_eur": "99.00",
   "source_regular_eur": null,
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55285473149255,
@@ -1439,7 +1745,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/rose-silver-white?variant=55285473149255",
   "source_price_eur": "99.00",
   "source_regular_eur": null,
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54844918038855,
@@ -1462,7 +1772,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ava-petite-silver-burgundy-bracelet?variant=54844918038855",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54844916760903,
@@ -1486,7 +1800,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ava-silver-burgundy-bracelet?variant=54844916760903",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372485890375,
@@ -1510,7 +1828,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-petite-silver-burgundy?variant=54372485890375",
   "source_price_eur": "69.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372483825991,
@@ -1533,7 +1855,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/victoria-gold-silver-burgundy?variant=54372483825991",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372478091591,
@@ -1560,7 +1886,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/victoria-silver-burgundy?variant=54372478091591",
   "source_price_eur": "59.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372470358343,
@@ -1571,7 +1901,7 @@ const PRODUCTS = [
   "price_rub": 8400,
   "old_rub": 16700,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Olivia_petite_gold_silver_burgundy_1.png?v=1785136119",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Olivia_petite_gold_silver_burgundy_2.png?v=1785136119",
@@ -1585,7 +1915,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-petite-gold-silver-burgundy?variant=54372470358343",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372463640903,
@@ -1610,7 +1944,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-petite-silver-burgundy?variant=54372463640903",
   "source_price_eur": "59.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372455121223,
@@ -1633,7 +1971,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/sophie-gold-silver-burgundy?variant=54372455121223",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372449255751,
@@ -1657,7 +1999,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/sophie-silver-burgundy?variant=54372449255751",
   "source_price_eur": "49.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372448141639,
@@ -1681,7 +2027,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-petite-gold-silver-burgundy?variant=54372448141639",
   "source_price_eur": "71.40",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372447322439,
@@ -1692,7 +2042,7 @@ const PRODUCTS = [
   "price_rub": 8300,
   "old_rub": 13900,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Isabell_petite_silver_burgundy_1_6b4c10bd-4aee-43d2-8c8e-5453f29544ab.png?v=1785253868",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Isabell_petite_silver_burgundy_2.png?v=1784575084",
@@ -1707,7 +2057,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-petite-silver-burgundy?variant=54372447322439",
   "source_price_eur": "59.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372445880647,
@@ -1731,7 +2085,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/macy-petite-gold-silver-burgundy?variant=54372445880647",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372444733767,
@@ -1755,7 +2113,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/macy-petite-silver-burgundy?variant=54372444733767",
   "source_price_eur": "59.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372443226439,
@@ -1779,7 +2141,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-silver-burgundy?variant=54372443226439",
   "source_price_eur": "59.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372442308935,
@@ -1790,7 +2156,7 @@ const PRODUCTS = [
   "price_rub": 8400,
   "old_rub": 16700,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Julia_gold_silver_burgundy_1.png?v=1785138730",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Julia_gold_silver_burgundy_2.png?v=1785138730",
@@ -1801,7 +2167,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/julia-gold-silver-burgundy?variant=54372442308935",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372440932679,
@@ -1823,7 +2193,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/julia-silver-burgundy?variant=54372440932679",
   "source_price_eur": "49.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372439294279,
@@ -1848,7 +2222,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-gold-silver-burgundy?variant=54372439294279",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372438114631,
@@ -1874,7 +2252,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-silver-burgundy?variant=54372438114631",
   "source_price_eur": "49.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372336894279,
@@ -1896,7 +2278,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ruby-petite-gold-silver-burgundy?variant=54372336894279",
   "source_price_eur": "23.80",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372336238919,
@@ -1907,7 +2293,7 @@ const PRODUCTS = [
   "price_rub": 2700,
   "old_rub": 13900,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Ruby_petite_silver_burgundy_1.png?v=1784736632",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Ruby_petite_silver_burgundy_2.png?v=1784736632",
@@ -1918,7 +2304,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ruby-petite-silver-burgundy?variant=54372336238919",
   "source_price_eur": "19.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372335550791,
@@ -1943,7 +2333,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/macy-gold-silver-burgundy?variant=54372335550791",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372334829895,
@@ -1971,7 +2365,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/macy-silver-burgundy?variant=54372334829895",
   "source_price_eur": "59.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372328505671,
@@ -1996,7 +2394,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-gold-silver-burgundy?variant=54372328505671",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372326211911,
@@ -2007,7 +2409,7 @@ const PRODUCTS = [
   "price_rub": 6900,
   "old_rub": 13900,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Isabell_silver_burgundy_1.png?v=1784576610",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Isabell_silver_burgundy_2.png?v=1784576610",
@@ -2021,7 +2423,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-silver-burgundy?variant=54372326211911",
   "source_price_eur": "49.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372487594311,
@@ -2047,7 +2453,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-petite-gold-olive-green?variant=54372487594311",
   "source_price_eur": "76.30",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372486381895,
@@ -2072,7 +2482,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-petite-silver-olive-green?variant=54372486381895",
   "source_price_eur": "69.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372484088135,
@@ -2098,7 +2512,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/victoria-gold-silver-olive-green?variant=54372484088135",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372483498311,
@@ -2123,7 +2541,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/victoria-gold-olive-green?variant=54372483498311",
   "source_price_eur": "54.50",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372481466695,
@@ -2149,7 +2571,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/victoria-silver-olive-green?variant=54372481466695",
   "source_price_eur": "59.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372472455495,
@@ -2172,7 +2598,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-petite-gold-silver-olive-green?variant=54372472455495",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372468261191,
@@ -2183,7 +2613,7 @@ const PRODUCTS = [
   "price_rub": 9200,
   "old_rub": 15300,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Olivia_petite_gold_olive_green_1_dd78add7-35a1-4b09-b99c-b67ba81c9339.png?v=1785185224",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Olivia_petite_gold_olive_green_2_d4704f58-2a3f-4910-983a-4fa6d25db63f.png?v=1785185225",
@@ -2197,7 +2627,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-petite-gold-olive-green?variant=54372468261191",
   "source_price_eur": "65.40",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372466032967,
@@ -2221,7 +2655,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-petite-silver-olive-green?variant=54372466032967",
   "source_price_eur": "59.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372457578823,
@@ -2245,7 +2683,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/sophie-gold-silver-olive-green?variant=54372457578823",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372453122375,
@@ -2268,7 +2710,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/sophie-gold-olive-green?variant=54372453122375",
   "source_price_eur": "43.60",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372450959687,
@@ -2291,7 +2737,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/sophie-silver-olive-green?variant=54372450959687",
   "source_price_eur": "49.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372448371015,
@@ -2302,7 +2752,7 @@ const PRODUCTS = [
   "price_rub": 10000,
   "old_rub": 16700,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Isabell_petite_gold_silver_olive_green_1_a70071cd-9173-4330-90ac-cbb3b269f073.png?v=1785485694",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Isabell_petite_gold_silver_olive_green_2_5dfbcf24-7b0b-4226-b42e-726afcda4052.png?v=1785485695",
@@ -2314,7 +2764,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-petite-gold-silver-olive-green?variant=54372448371015",
   "source_price_eur": "71.40",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372447912263,
@@ -2325,7 +2779,7 @@ const PRODUCTS = [
   "price_rub": 7700,
   "old_rub": 15300,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Isabell_petite_gold_olive_green_1_37c5c8e3-27c1-4d69-8890-5e532f986543.png?v=1785185968",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Isabell_petite_gold_olive_green_2_49886c6b-29db-4311-8014-6194a691dba4.png?v=1785185969",
@@ -2338,7 +2792,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-petite-gold-olive-green?variant=54372447912263",
   "source_price_eur": "54.50",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372447650119,
@@ -2363,7 +2821,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-petite-silver-olive-green?variant=54372447650119",
   "source_price_eur": "59.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372446241095,
@@ -2386,7 +2848,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/macy-petite-gold-silver-olive-green?variant=54372446241095",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372445290823,
@@ -2410,7 +2876,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/macy-petite-gold-olive-green?variant=54372445290823",
   "source_price_eur": "65.40",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372444963143,
@@ -2434,7 +2904,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/macy-petite-silver-olive-green?variant=54372444963143",
   "source_price_eur": "59.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372443685191,
@@ -2460,7 +2934,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-gold-olive-green?variant=54372443685191",
   "source_price_eur": "65.40",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372443423047,
@@ -2484,7 +2962,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-silver-olive-green?variant=54372443423047",
   "source_price_eur": "59.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372442538311,
@@ -2508,7 +2990,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/julia-gold-silver-olive-green?variant=54372442538311",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372441882951,
@@ -2529,7 +3015,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/julia-gold-olive-green?variant=54372441882951",
   "source_price_eur": "54.50",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372441653575,
@@ -2553,7 +3043,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/julia-silver-olive-green?variant=54372441653575",
   "source_price_eur": "49.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372439949639,
@@ -2578,7 +3072,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-gold-silver-olive-green?variant=54372439949639",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372438835527,
@@ -2589,7 +3087,7 @@ const PRODUCTS = [
   "price_rub": 7700,
   "old_rub": 15300,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Olivia_gold_olive_green_1_0e4db9ae-3042-4791-a602-713f3bcea0cf.png?v=1785187885",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Olivia_gold_olive_green_2_95bb72c7-61ce-4e20-8996-86efce3b7faf.png?v=1785187885",
@@ -2605,7 +3103,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-gold-olive-green?variant=54372438835527",
   "source_price_eur": "54.50",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372438507847,
@@ -2631,7 +3133,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-silver-olive-green?variant=54372438507847",
   "source_price_eur": "59.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372337221959,
@@ -2654,7 +3160,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ruby-petite-gold-silver-olive-green?variant=54372337221959",
   "source_price_eur": "23.80",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372336730439,
@@ -2678,7 +3188,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ruby-petite-gold-olive-green?variant=54372336730439",
   "source_price_eur": "21.80",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372336468295,
@@ -2689,7 +3203,7 @@ const PRODUCTS = [
   "price_rub": 2700,
   "old_rub": 13900,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Ruby_petite_silver_olive_green_1_dccc175f-57be-45b6-8911-4064a26865e9.png?v=1785602393",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Ruby_petite_silver_olive_green_2_c629ad4e-f30b-48d4-90c8-a062f1013521.png?v=1785599919",
@@ -2701,7 +3215,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ruby-petite-silver-olive-green?variant=54372336468295",
   "source_price_eur": "19.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372335714631,
@@ -2725,7 +3243,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/macy-gold-silver-olive-green?variant=54372335714631",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372335386951,
@@ -2749,7 +3271,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/macy-gold-olive-green?variant=54372335386951",
   "source_price_eur": "54.50",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372335092039,
@@ -2772,7 +3298,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/macy-silver-olive-green?variant=54372335092039",
   "source_price_eur": "59.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372328702279,
@@ -2796,7 +3326,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-gold-silver-olive-green?variant=54372328702279",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372328276295,
@@ -2820,7 +3354,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-gold-olive-green?variant=54372328276295",
   "source_price_eur": "43.60",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372328112455,
@@ -2846,7 +3384,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-silver-olive-green?variant=54372328112455",
   "source_price_eur": "49.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372325785927,
@@ -2866,7 +3408,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ava-petite-gold-olive-green-bracelet?variant=54372325785927",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372325392711,
@@ -2886,7 +3432,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ava-petite-silver-olive-green-bracelet?variant=54372325392711",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372324901191,
@@ -2907,7 +3457,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ava-gold-olive-green-bracelet?variant=54372324901191",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54372324639047,
@@ -2928,7 +3482,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ava-silver-olive-green-bracelet?variant=54372324639047",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113023295815,
@@ -2949,7 +3507,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/mae-anklet?variant=54113023295815",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113023328583,
@@ -2960,7 +3522,7 @@ const PRODUCTS = [
   "price_rub": 900,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Mae_anklet_silver_1.png?v=1781536858",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Mae_anklet_gold_1.png?v=1781536846",
@@ -2970,7 +3532,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/mae-anklet?variant=54113023328583",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113023099207,
@@ -2991,7 +3557,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lily-anklet?variant=54113023099207",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113023131975,
@@ -3012,7 +3582,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lily-anklet?variant=54113023131975",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113022607687,
@@ -3033,7 +3607,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/emma-anklet?variant=54113022607687",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113022640455,
@@ -3044,7 +3622,7 @@ const PRODUCTS = [
   "price_rub": 900,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Emma_anklet_silver_1.png?v=1781536977",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Emma_anklet_gold_1.png?v=1781536967",
@@ -3054,7 +3632,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/emma-anklet?variant=54113022640455",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113022214471,
@@ -3076,7 +3658,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/zoey-anklet?variant=54113022214471",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113022247239,
@@ -3098,7 +3684,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/zoey-anklet?variant=54113022247239",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113021919559,
@@ -3120,7 +3710,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/wendy-anklet?variant=54113021919559",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113021952327,
@@ -3131,7 +3725,7 @@ const PRODUCTS = [
   "price_rub": 900,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Wendy_anket_silver_1.png?v=1781537064",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Wendy_anket_gold_1.png?v=1781537053",
@@ -3142,7 +3736,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/wendy-anklet?variant=54113021952327",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113021624647,
@@ -3165,7 +3763,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/cindy-anklet?variant=54113021624647",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113021657415,
@@ -3188,7 +3790,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/cindy-anklet?variant=54113021657415",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113021165895,
@@ -3210,7 +3816,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/carola-anklet?variant=54113021165895",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113021198663,
@@ -3232,7 +3842,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/carola-anklet?variant=54113021198663",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113020707143,
@@ -3254,7 +3868,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diona-anklet?variant=54113020707143",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113020739911,
@@ -3276,7 +3894,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diona-anklet?variant=54113020739911",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113019658567,
@@ -3298,7 +3920,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/alaia-anklet?variant=54113019658567",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113019691335,
@@ -3320,7 +3946,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/alaia-anklet?variant=54113019691335",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113014284615,
@@ -3340,7 +3970,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/velora-anklet?variant=54113014284615",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113014317383,
@@ -3351,7 +3985,7 @@ const PRODUCTS = [
   "price_rub": 900,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Velora_anklet_silver_1.png?v=1781537304",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Velora_anklet_gold_1.png?v=1781537293"
@@ -3360,7 +3994,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/velora-anklet?variant=54113014317383",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113011794247,
@@ -3380,7 +4018,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/vila-bracelet?variant=54113011794247",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113011827015,
@@ -3391,7 +4033,7 @@ const PRODUCTS = [
   "price_rub": 2800,
   "old_rub": 5500,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Vila_bracelet_silver_1.png?v=1783935908",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Vila_bracelet_gold_1.png?v=1783935900"
@@ -3400,7 +4042,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/vila-bracelet?variant=54113011827015",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113010778439,
@@ -3420,7 +4066,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/chloe-gold-silver-necklace?variant=54113010778439",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113009664327,
@@ -3440,7 +4090,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/alexis-ring?variant=54113009664327",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113009697095,
@@ -3460,7 +4114,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/alexis-ring?variant=54113009697095",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113006321991,
@@ -3480,7 +4138,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ciel-ring?variant=54113006321991",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113006354759,
@@ -3500,7 +4162,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ciel-ring?variant=54113006354759",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54082510618951,
@@ -3520,7 +4186,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/rosia-bracelet?variant=54082510618951",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54082510651719,
@@ -3540,7 +4210,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/rosia-bracelet?variant=54082510651719",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54082466545991,
@@ -3551,7 +4225,7 @@ const PRODUCTS = [
   "price_rub": 900,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Solie_ring_gold_1.png?v=1783936441",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Solie_ring_silver_1.png?v=1783936452"
@@ -3560,7 +4234,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/solie-ring?variant=54082466545991",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54082466578759,
@@ -3571,7 +4249,7 @@ const PRODUCTS = [
   "price_rub": 900,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Solie_ring_silver_1.png?v=1783936452",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Solie_ring_gold_1.png?v=1783936441"
@@ -3580,7 +4258,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/solie-ring?variant=54082466578759",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54082460516679,
@@ -3600,7 +4282,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/zaya-ring?variant=54082460516679",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54082460549447,
@@ -3611,7 +4297,7 @@ const PRODUCTS = [
   "price_rub": 1300,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Zaya_ring_silver_1.png?v=1783938355",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Zaya_ring_gold_1.png?v=1783938346"
@@ -3620,7 +4306,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/zaya-ring?variant=54082460549447",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54082458485063,
@@ -3640,7 +4330,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/orelia-ring?variant=54082458485063",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54082458517831,
@@ -3660,7 +4354,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/orelia-ring?variant=54082458517831",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54082455699783,
@@ -3680,7 +4378,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/rosia-ring?variant=54082455699783",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54082455732551,
@@ -3700,7 +4402,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/rosia-ring?variant=54082455732551",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54082449637703,
@@ -3722,7 +4428,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/velia-ring?variant=54082449637703",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54082449670471,
@@ -3744,7 +4454,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/velia-ring?variant=54082449670471",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54082447868231,
@@ -3766,7 +4480,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/alora-ring?variant=54082447868231",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54082447900999,
@@ -3788,7 +4506,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/alora-ring?variant=54082447900999",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54082445771079,
@@ -3810,7 +4532,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/vivia-ring?variant=54082445771079",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54082445803847,
@@ -3832,7 +4558,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/vivia-ring?variant=54082445803847",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54082440528199,
@@ -3843,7 +4573,7 @@ const PRODUCTS = [
   "price_rub": 2100,
   "old_rub": 4100,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Nolia_earrings_gold_1.png?v=1783935832",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Nolia_earrings_silver_1.png?v=1783935845",
@@ -3853,7 +4583,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nolia-earrings?variant=54082440528199",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54082440560967,
@@ -3864,7 +4598,7 @@ const PRODUCTS = [
   "price_rub": 2100,
   "old_rub": 4100,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Nolia_earrings_silver_1.png?v=1783935845",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Nolia_earrings_gold_1.png?v=1783935832",
@@ -3874,7 +4608,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nolia-earrings?variant=54082440560967",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54082435449159,
@@ -3885,7 +4623,7 @@ const PRODUCTS = [
   "price_rub": 2800,
   "old_rub": 5500,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Nolia_necklace_gold_1.png?v=1783936089",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Nolia_necklace_silver_1.png?v=1783936099",
@@ -3896,7 +4634,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nolia-necklace?variant=54082435449159",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54082435481927,
@@ -3907,7 +4649,7 @@ const PRODUCTS = [
   "price_rub": 2800,
   "old_rub": 5500,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Nolia_necklace_silver_1.png?v=1783936099",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Nolia_necklace_gold_1.png?v=1783936089",
@@ -3918,7 +4660,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nolia-necklace?variant=54082435481927",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54082407891271,
@@ -3929,7 +4675,7 @@ const PRODUCTS = [
   "price_rub": 2100,
   "old_rub": 4100,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Nolia_bracelet_gold_1.png?v=1783936001",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Nolia_bracelet_silver_1.png?v=1783936011",
@@ -3940,7 +4686,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nolia-bracelet?variant=54082407891271",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54082407924039,
@@ -3951,7 +4701,7 @@ const PRODUCTS = [
   "price_rub": 2100,
   "old_rub": 4100,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Nolia_bracelet_silver_1.png?v=1783936011",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Nolia_bracelet_gold_1.png?v=1783936001",
@@ -3962,7 +4712,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nolia-bracelet?variant=54082407924039",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655472701767,
@@ -3982,7 +4736,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/linda-necklace?variant=53655472701767",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655472734535,
@@ -4002,7 +4760,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/linda-necklace?variant=53655472734535",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655471653191,
@@ -4023,7 +4785,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lucky-necklace?variant=53655471653191",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655471685959,
@@ -4044,7 +4810,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lucky-necklace?variant=53655471685959",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655471259975,
@@ -4064,7 +4834,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/chloe-necklace?variant=53655471259975",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655471292743,
@@ -4084,7 +4858,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/chloe-necklace?variant=53655471292743",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655353753927,
@@ -4106,7 +4884,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/veya-earrings?variant=53655353753927",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655353786695,
@@ -4128,7 +4910,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/veya-earrings?variant=53655353786695",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655353557319,
@@ -4149,7 +4935,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lucky-earrings?variant=53655353557319",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655353590087,
@@ -4170,7 +4960,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lucky-earrings?variant=53655353590087",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655333208391,
@@ -4192,7 +4986,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lucky-bracelet-1?variant=53655333208391",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655333241159,
@@ -4203,7 +5001,7 @@ const PRODUCTS = [
   "price_rub": 1700,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Lucky_bracelet_silver_1.png?v=1783936060",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Lucky_bracelet_gold_1.png?v=1783936050",
@@ -4214,7 +5012,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lucky-bracelet-1?variant=53655333241159",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53490476646727,
@@ -4225,7 +5027,7 @@ const PRODUCTS = [
   "price_rub": 2200,
   "old_rub": 5500,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Ava_petite_silver_black_1.png?v=1780915667"
   ],
@@ -4233,7 +5035,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ava-petite-silver-black-bracelet?variant=53490476646727",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50324439662919,
@@ -4253,7 +5059,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ava-silver-black?variant=50324439662919",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113024672071,
@@ -4275,7 +5085,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/flora-silver-pink-bracelet?variant=54113024672071",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655331733831,
@@ -4286,7 +5100,7 @@ const PRODUCTS = [
   "price_rub": 2800,
   "old_rub": 5500,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Liora_bracelet_gold_1.png?v=1780914964",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Liora_bracelet_silver_1_88dfdc08-96c2-478a-8124-4abdec5b3175.png?v=1780914979",
@@ -4296,7 +5110,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/liora-bracelet?variant=53655331733831",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655331766599,
@@ -4307,7 +5125,7 @@ const PRODUCTS = [
   "price_rub": 2800,
   "old_rub": 5500,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Liora_bracelet_silver_1_88dfdc08-96c2-478a-8124-4abdec5b3175.png?v=1780914979",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Liora_bracelet_gold_1.png?v=1780914964",
@@ -4317,7 +5135,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/liora-bracelet?variant=53655331766599",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655331340615,
@@ -4338,7 +5160,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/velora-bracelet?variant=53655331340615",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655331373383,
@@ -4359,7 +5185,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/velora-bracelet?variant=53655331373383",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655331176775,
@@ -4381,7 +5211,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isola-bracelet?variant=53655331176775",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655331209543,
@@ -4392,7 +5226,7 @@ const PRODUCTS = [
   "price_rub": 2100,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Isola_bracelet_silver_1.png?v=1780914741",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Isola_bracelet_gold_1.png?v=1780914737",
@@ -4403,7 +5237,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isola-bracelet?variant=53655331209543",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655472570695,
@@ -4425,7 +5263,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/stella-necklace?variant=53655472570695",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655472603463,
@@ -4447,7 +5289,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/stella-necklace?variant=53655472603463",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655471096135,
@@ -4469,7 +5315,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/velora-necklace?variant=53655471096135",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655471128903,
@@ -4491,7 +5341,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/velora-necklace?variant=53655471128903",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655471030599,
@@ -4513,7 +5367,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isola-necklace?variant=53655471030599",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655471063367,
@@ -4535,7 +5393,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isola-necklace?variant=53655471063367",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655356834119,
@@ -4557,7 +5419,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/cora-earrings?variant=53655356834119",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655356866887,
@@ -4579,7 +5445,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/cora-earrings?variant=53655356866887",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655354933575,
@@ -4590,7 +5460,7 @@ const PRODUCTS = [
   "price_rub": 1700,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Charlotte_earrings_gold_1_ebcae655-4422-4ce1-a75a-4789e0d58727.png?v=1792343743",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Charlotte_Earrings.jpg?v=1781009775",
@@ -4601,7 +5471,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/charlotte-earrings?variant=53655354933575",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655354966343,
@@ -4612,7 +5486,7 @@ const PRODUCTS = [
   "price_rub": 1700,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Charlotte_earrings_silver_1_cb3e347b-5238-4ddd-bb1a-587babe517b9.png?v=1792343721",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Charlotte_earrings_gold_1_ebcae655-4422-4ce1-a75a-4789e0d58727.png?v=1792343743",
@@ -4623,7 +5497,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/charlotte-earrings?variant=53655354966343",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655353655623,
@@ -4644,7 +5522,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/stella-earrings?variant=53655353655623",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655353688391,
@@ -4665,7 +5547,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/stella-earrings?variant=53655353688391",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655353393479,
@@ -4676,7 +5562,7 @@ const PRODUCTS = [
   "price_rub": 2100,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Loxe_earrings_gold_1.png?v=1780915005",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Loxe_earrings_silver_1.png?v=1780915015",
@@ -4687,7 +5573,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/loxe-earrings?variant=53655353393479",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655353426247,
@@ -4709,7 +5599,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/loxe-earrings?variant=53655353426247",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655353131335,
@@ -4732,7 +5626,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/mive-earrings?variant=53655353131335",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655353164103,
@@ -4755,7 +5653,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/mive-earrings?variant=53655353164103",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655350116679,
@@ -4766,7 +5668,7 @@ const PRODUCTS = [
   "price_rub": 2100,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Kaso_earrings_gold_1.png?v=1780914830",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Kaso_earrings_silver_1.png?v=1780914834",
@@ -4778,7 +5680,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/kaso-earrings?variant=53655350116679",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655350149447,
@@ -4801,7 +5707,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/kaso-earrings?variant=53655350149447",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54113026146631,
@@ -4822,7 +5732,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ava-petite-silver-pink-bracelet?variant=54113026146631",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53668326080839,
@@ -4845,7 +5759,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/sophia-chic-gold-bracelet?variant=53668326080839",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655473389895,
@@ -4865,7 +5783,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/sophia-ring?variant=53655473389895",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655473422663,
@@ -4885,7 +5807,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/sophia-ring?variant=53655473422663",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655473291591,
@@ -4906,7 +5832,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/riva-ring?variant=53655473291591",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655473324359,
@@ -4927,7 +5857,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/riva-ring?variant=53655473324359",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655473094983,
@@ -4949,7 +5883,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/feya-ring?variant=53655473094983",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655473127751,
@@ -4971,7 +5909,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/feya-ring?variant=53655473127751",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655473029447,
@@ -4993,7 +5935,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/vila-ring?variant=53655473029447",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655473062215,
@@ -5015,7 +5961,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/vila-ring?variant=53655473062215",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655472931143,
@@ -5037,7 +5987,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/dasty-ring?variant=53655472931143",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655472963911,
@@ -5059,7 +6013,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/dasty-ring?variant=53655472963911",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53490524946759,
@@ -5086,7 +6044,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-petite-dalmatian-gold?variant=53490524946759",
   "source_price_eur": "74.50",
   "source_regular_eur": "149.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53490522882375,
@@ -5113,7 +6075,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-petite-dalmatian-silver?variant=53490522882375",
   "source_price_eur": "69.50",
   "source_regular_eur": "139.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655472832839,
@@ -5135,7 +6101,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/eternity-ring?variant=53655472832839",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655472865607,
@@ -5157,7 +6127,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/eternity-ring?variant=53655472865607",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655470932295,
@@ -5178,7 +6152,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/amaris-necklace?variant=53655470932295",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655470965063,
@@ -5199,7 +6177,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/amaris-necklace?variant=53655470965063",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655470801223,
@@ -5210,7 +6192,7 @@ const PRODUCTS = [
   "price_rub": 2200,
   "old_rub": 5500,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Infinity_necklace_gold_1.png?v=1776780929",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Infinity_necklace_silver_1.png?v=1776780929",
@@ -5220,7 +6202,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/infinity-necklace?variant=53655470801223",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655470833991,
@@ -5241,7 +6227,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/infinity-necklace?variant=53655470833991",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655353065799,
@@ -5252,7 +6242,7 @@ const PRODUCTS = [
   "price_rub": 2100,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Estelle_earrings_gold_1.png?v=1776780810",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Estelle_Earrings1.jpg?v=1777543955",
@@ -5263,7 +6253,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/estelle-earrings?variant=53655353065799",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655353098567,
@@ -5285,7 +6279,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/estelle-earrings?variant=53655353098567",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655352967495,
@@ -5308,7 +6306,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/eternity-earrings?variant=53655352967495",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655353000263,
@@ -5331,7 +6333,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/eternity-earrings?variant=53655353000263",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655352869191,
@@ -5353,7 +6359,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/calis-earrings?variant=53655352869191",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655352901959,
@@ -5375,7 +6385,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/calis-earrings?variant=53655352901959",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655350182215,
@@ -5397,7 +6411,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/reni-earrings?variant=53655350182215",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655350214983,
@@ -5408,7 +6426,7 @@ const PRODUCTS = [
   "price_rub": 1700,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Reni_earrings_silver_1.png?v=1776781143",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Reni_earrings_gold_1.png?v=1776781143",
@@ -5419,7 +6437,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/reni-earrings?variant=53655350214983",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655348216135,
@@ -5442,7 +6464,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/teya-earrings?variant=53655348216135",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655348248903,
@@ -5465,7 +6491,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/teya-earrings?variant=53655348248903",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655348150599,
@@ -5486,7 +6516,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/infinity-earrings?variant=53655348150599",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655348183367,
@@ -5507,7 +6541,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/infinity-earrings?variant=53655348183367",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655345725767,
@@ -5529,7 +6567,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nemi-earrings?variant=53655345725767",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655345758535,
@@ -5540,7 +6582,7 @@ const PRODUCTS = [
   "price_rub": 1300,
   "old_rub": 4100,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Nemi_earrings_silver_1_63d5391e-59db-47f5-8241-3d95a68f2665.png?v=1784286184",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Nemi_earrings_gold_1.png?v=1776781038",
@@ -5551,7 +6593,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nemi-earrings?variant=53655345758535",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655345234247,
@@ -5573,7 +6619,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/arlena-earrings?variant=53655345234247",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655345267015,
@@ -5595,7 +6645,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/arlena-earrings?variant=53655345267015",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655331045703,
@@ -5616,7 +6670,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/amaris-bracelet?variant=53655331045703",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655331078471,
@@ -5637,7 +6695,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/amaris-bracelet?variant=53655331078471",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655328063815,
@@ -5659,7 +6721,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/infinity-bracelet?variant=53655328063815",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53655328096583,
@@ -5681,7 +6747,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/infinity-bracelet?variant=53655328096583",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53669430985031,
@@ -5705,7 +6775,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/victoria-silver-black?variant=53669430985031",
   "source_price_eur": "49.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53669430559047,
@@ -5729,7 +6803,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/victoria-silver-white?variant=53669430559047",
   "source_price_eur": "59.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53669429936455,
@@ -5755,7 +6833,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/victoria-black-gold-silver?variant=53669429936455",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53669429674311,
@@ -5766,7 +6848,7 @@ const PRODUCTS = [
   "price_rub": 8400,
   "old_rub": 16700,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Victoria_gold_silver_white_1.png?v=1775700405",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Victoria_gold_silver_white_2.png?v=1775700405",
@@ -5782,7 +6864,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/victoria-gold-silver?variant=53669429674311",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53669429248327,
@@ -5806,7 +6892,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/victoria-gold-burgundy?variant=53669429248327",
   "source_price_eur": "54.50",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53669428494663,
@@ -5830,7 +6920,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/victoria-gold-brown?variant=53669428494663",
   "source_price_eur": "43.60",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53669425316167,
@@ -5853,7 +6947,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/victoria-gold-black?variant=53669425316167",
   "source_price_eur": "54.50",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53669422563655,
@@ -5880,7 +6978,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/victoria-gold-white?variant=53669422563655",
   "source_price_eur": "43.60",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53490482676039,
@@ -5905,7 +7007,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/violet-petite-bracelet?variant=53490482676039",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53490482708807,
@@ -5930,7 +7036,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/violet-petite-bracelet?variant=53490482708807",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53490479694151,
@@ -5941,7 +7051,7 @@ const PRODUCTS = [
   "price_rub": 2200,
   "old_rub": 5500,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Ava_petite_gold_burgundy_1.png?v=1773738902",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Ava_Petite_Gold_Burgundy_Bracelet.jpg?v=1793973877",
@@ -5953,7 +7063,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ava-petite-gold-burgundy-bracelet?variant=53490479694151",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53490478874951,
@@ -5974,7 +7088,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ava-petite-gold-brown-bracelet?variant=53490478874951",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53490478055751,
@@ -5996,7 +7114,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ava-petite-gold-black-bracelet?variant=53490478055751",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53490477105479,
@@ -6018,7 +7140,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ava-petite-gold-white-bracelet?variant=53490477105479",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53490472878407,
@@ -6039,7 +7165,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ava-petite-silver-white-bracelet?variant=53490472878407",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53490519474503,
@@ -6066,7 +7196,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-petite-gold-chic?variant=53490519474503",
   "source_price_eur": "69.50",
   "source_regular_eur": "139.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53490518720839,
@@ -6077,7 +7211,7 @@ const PRODUCTS = [
   "price_rub": 9800,
   "old_rub": 16700,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Diana_petite_gold_silver_white_1.png?v=1773394629",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Diana_petite_gold_silver_white_2.png?v=1773394629",
@@ -6093,7 +7227,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-petite-gold-silver?variant=53490518720839",
   "source_price_eur": "69.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53490517016903,
@@ -6117,7 +7255,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-petite-gold-burgundy?variant=53490517016903",
   "source_price_eur": "76.30",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53490516492615,
@@ -6144,7 +7286,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-petite-gold-brown?variant=53490516492615",
   "source_price_eur": "65.40",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53490515542343,
@@ -6170,7 +7316,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-petite-gold-black?variant=53490515542343",
   "source_price_eur": "65.40",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53490514952519,
@@ -6181,7 +7331,7 @@ const PRODUCTS = [
   "price_rub": 9200,
   "old_rub": 15300,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Diana_petite_gold_white_1.png?v=1773393995",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Diana_petite_gold_white_2.png?v=1773393995",
@@ -6197,7 +7347,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-petite-gold-white?variant=53490514952519",
   "source_price_eur": "65.40",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53490513707335,
@@ -6221,7 +7375,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-petite-silver-black?variant=53490513707335",
   "source_price_eur": "69.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53490507514183,
@@ -6246,7 +7404,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-petite-silver-white?variant=53490507514183",
   "source_price_eur": "69.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53331578913095,
@@ -6274,7 +7436,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-dalmatian-silver?variant=53331578913095",
   "source_price_eur": "69.50",
   "source_regular_eur": "139.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53331560890695,
@@ -6302,7 +7468,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-dalmatian-gold?variant=53331560890695",
   "source_price_eur": "74.50",
   "source_regular_eur": "149.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53012799652167,
@@ -6324,7 +7494,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/selin-bracelet?variant=53012799652167",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53012799684935,
@@ -6346,7 +7520,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/selin-bracelet?variant=53012799684935",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53012798767431,
@@ -6368,7 +7546,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/orla-bracelet?variant=53012798767431",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53012798800199,
@@ -6390,7 +7572,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/orla-bracelet?variant=53012798800199",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53012796932423,
@@ -6401,7 +7587,7 @@ const PRODUCTS = [
   "price_rub": 2100,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Ciel_bracelet_gold_1.png?v=1771249512",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Ciel_bracelet_silver_1.png?v=1771249512",
@@ -6412,7 +7598,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ciel-bracelet?variant=53012796932423",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53012796965191,
@@ -6434,7 +7624,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ciel-bracelet?variant=53012796965191",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53012796342599,
@@ -6457,7 +7651,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lirena-bracelet?variant=53012796342599",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53012796375367,
@@ -6480,7 +7678,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lirena-bracelet?variant=53012796375367",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53012795425095,
@@ -6502,7 +7704,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nara-bracelet?variant=53012795425095",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53012795457863,
@@ -6524,7 +7730,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nara-bracelet?variant=53012795457863",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53012751417671,
@@ -6545,7 +7755,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/orla-earrings?variant=53012751417671",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53012751450439,
@@ -6566,7 +7780,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/orla-earrings?variant=53012751450439",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53184370508103,
@@ -6589,7 +7807,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/alaia-necklace?variant=53184370508103",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53184370540871,
@@ -6612,7 +7834,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/alaia-necklace?variant=53184370540871",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53184218104135,
@@ -6635,7 +7861,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/orla-necklace?variant=53184218104135",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53184218136903,
@@ -6658,7 +7888,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/orla-necklace?variant=53184218136903",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53013009858887,
@@ -6680,7 +7914,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/sena-ring?variant=53013009858887",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53013009891655,
@@ -6702,7 +7940,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/sena-ring?variant=53013009891655",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53012800405831,
@@ -6724,7 +7966,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/alaia-bracelet?variant=53012800405831",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53012800438599,
@@ -6746,7 +7992,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/alaia-bracelet?variant=53012800438599",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53012755054919,
@@ -6769,7 +8019,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/alaia-earrings?variant=53012755054919",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53012755087687,
@@ -6792,7 +8046,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/alaia-earrings?variant=53012755087687",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53012749582663,
@@ -6815,7 +8073,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ciel-earrings?variant=53012749582663",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53012749615431,
@@ -6838,7 +8100,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ciel-earrings?variant=53012749615431",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53013127037255,
@@ -6864,7 +8130,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/sophie-black-gold-silver?variant=53013127037255",
   "source_price_eur": "47.60",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53013125857607,
@@ -6889,7 +8159,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/sophie-gold-silver?variant=53013125857607",
   "source_price_eur": "47.60",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53013124055367,
@@ -6916,7 +8190,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/sophie-gold-burgundy?variant=53013124055367",
   "source_price_eur": "32.70",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53013123498311,
@@ -6942,7 +8220,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/sophie-gold-brown?variant=53013123498311",
   "source_price_eur": "32.70",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53013122384199,
@@ -6965,7 +8247,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/sophie-gold-black?variant=53013122384199",
   "source_price_eur": "43.60",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53013120876871,
@@ -6992,7 +8278,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/sophie-gold-white?variant=53013120876871",
   "source_price_eur": "54.50",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53013120024903,
@@ -7003,7 +8293,7 @@ const PRODUCTS = [
   "price_rub": 4100,
   "old_rub": 13900,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Sophie_petite_silver_black_1.png?v=1767816059",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Sophie_petite_silver_black_2.png?v=1767816059",
@@ -7017,7 +8307,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/sophie-silver-black?variant=53013120024903",
   "source_price_eur": "29.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53013116092743,
@@ -7040,7 +8334,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/sophie-silver-white?variant=53013116092743",
   "source_price_eur": "49.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53013114585415,
@@ -7063,7 +8361,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-petite-black-gold-silver?variant=53013114585415",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53013113078087,
@@ -7089,7 +8391,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-petite-gold-silver?variant=53013113078087",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53013112586567,
@@ -7114,7 +8420,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-petite-gold-burgundy?variant=53013112586567",
   "source_price_eur": "54.50",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53013111800135,
@@ -7139,7 +8449,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-petite-gold-brown?variant=53013111800135",
   "source_price_eur": "54.50",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53013110522183,
@@ -7164,7 +8478,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-petite-gold-black?variant=53013110522183",
   "source_price_eur": "65.40",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53013109735751,
@@ -7191,7 +8509,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-petite-gold-white?variant=53013109735751",
   "source_price_eur": "54.50",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53013108425031,
@@ -7215,7 +8537,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-petite-silver-black?variant=53013108425031",
   "source_price_eur": "59.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53013101543751,
@@ -7241,7 +8567,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/oliva-petite-silver?variant=53013101543751",
   "source_price_eur": "59.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489753329991,
@@ -7252,7 +8582,7 @@ const PRODUCTS = [
   "price_rub": 1700,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Maggy_ring_gold.png?v=1767090494",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Maggy_ring_silver.png?v=1767090494",
@@ -7263,7 +8593,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/maggy-ring?variant=52489753329991",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489753362759,
@@ -7285,7 +8619,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/maggy-ring?variant=52489753362759",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53013007565127,
@@ -7308,7 +8646,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lirena-ring?variant=53013007565127",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53013007597895,
@@ -7331,7 +8673,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lirena-ring?variant=53013007597895",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53013002944839,
@@ -7353,7 +8699,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nara-ring?variant=53013002944839",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53013002977607,
@@ -7375,7 +8725,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nara-ring?variant=53013002977607",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53012793393479,
@@ -7398,7 +8752,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/avina-bracelet?variant=53012793393479",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53012793426247,
@@ -7421,7 +8779,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/avina-bracelet?variant=53012793426247",
   "source_price_eur": "19.50",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53012741521735,
@@ -7444,7 +8806,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/amina-earrings?variant=53012741521735",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53012741554503,
@@ -7467,7 +8833,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/amina-earrings?variant=53012741554503",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489774104903,
@@ -7494,7 +8864,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-gold-chic?variant=52489774104903",
   "source_price_eur": "69.50",
   "source_regular_eur": "139.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489757753671,
@@ -7519,7 +8893,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/maggy-bracelet?variant=52489757753671",
   "source_price_eur": "8.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489757786439,
@@ -7544,7 +8922,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/maggy-bracelet?variant=52489757786439",
   "source_price_eur": "8.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52390544113991,
@@ -7567,7 +8949,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/eternity-gold-bracelet?variant=52390544113991",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489854452039,
@@ -7589,7 +8975,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/hillary-earrings?variant=52489854452039",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489854484807,
@@ -7611,7 +9001,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/hillary-earrings?variant=52489854484807",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489849733447,
@@ -7633,7 +9027,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ciara-earrings?variant=52489849733447",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489849766215,
@@ -7655,7 +9053,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ciara-earrings?variant=52489849766215",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489765388615,
@@ -7679,7 +9081,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/mia-necklace?variant=52489765388615",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489765421383,
@@ -7690,7 +9096,7 @@ const PRODUCTS = [
   "price_rub": 1700,
   "old_rub": 5500,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Mia_necklace_silver_6271817a-85f1-4ea9-8eb4-fb372a7ef4b2.png?v=1784286072",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Mia_necklace_gold_3819deb3-39d7-44cc-b915-d075e424b447.png?v=1784286069",
@@ -7703,7 +9109,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/mia-necklace?variant=52489765421383",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489764176199,
@@ -7727,7 +9137,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/hazel-necklace?variant=52489764176199",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489764208967,
@@ -7751,7 +9165,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/hazel-necklace?variant=52489764208967",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489764012359,
@@ -7776,7 +9194,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/elise-necklace?variant=52489764012359",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489764045127,
@@ -7801,7 +9223,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/elise-necklace?variant=52489764045127",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489763029319,
@@ -7825,7 +9251,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/aria-necklace?variant=52489763029319",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489763062087,
@@ -7849,7 +9279,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/aria-necklace?variant=52489763062087",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489762767175,
@@ -7860,7 +9294,7 @@ const PRODUCTS = [
   "price_rub": 1100,
   "old_rub": 5500,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Nora_necklace_gold.png?v=1761036184",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Nora_necklace_1.jpg?v=1761946475",
@@ -7873,7 +9307,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nora-necklace?variant=52489762767175",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489762799943,
@@ -7897,7 +9335,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nora-necklace?variant=52489762799943",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489760637255,
@@ -7920,7 +9362,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nora-bracelet?variant=52489760637255",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489760670023,
@@ -7943,7 +9389,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nora-bracelet?variant=52489760670023",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489759424839,
@@ -7966,7 +9416,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/aria-bracelet?variant=52489759424839",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489759457607,
@@ -7989,7 +9443,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/aria-bracelet?variant=52489759457607",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489759260999,
@@ -8012,7 +9470,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/elise-bracelet?variant=52489759260999",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489759293767,
@@ -8035,7 +9497,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/elise-bracelet?variant=52489759293767",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489758802247,
@@ -8046,7 +9512,7 @@ const PRODUCTS = [
   "price_rub": 1300,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Hazel_bracelet_gold_a07d5edd-dd20-4267-afce-eac303d6fb5f.png?v=1784284454",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Hazel_bracelet_gold_1.jpg?v=1761946669",
@@ -8057,7 +9523,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/hazel-bracelet?variant=52489758802247",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489758835015,
@@ -8068,7 +9538,7 @@ const PRODUCTS = [
   "price_rub": 1300,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Hazel_bracelet_silver_a275dcde-e062-41d1-8e54-55442caf9ec1.png?v=1784284457",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Hazel_bracelet_gold_a07d5edd-dd20-4267-afce-eac303d6fb5f.png?v=1784284454",
@@ -8079,7 +9549,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/hazel-bracelet?variant=52489758835015",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489758277959,
@@ -8104,7 +9578,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/hillary-bracelet?variant=52489758277959",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489758310727,
@@ -8129,7 +9607,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/hillary-bracelet?variant=52489758310727",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489757884743,
@@ -8155,7 +9637,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ciara-bracelet?variant=52489757884743",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489757917511,
@@ -8181,7 +9667,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ciara-bracelet?variant=52489757917511",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489757360455,
@@ -8204,7 +9694,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/bridgit-bracelet?variant=52489757360455",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489757393223,
@@ -8227,7 +9721,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/bridgit-bracelet?variant=52489757393223",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:38.281459+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489754018119,
@@ -8251,7 +9749,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/hillary-ring?variant=52489754018119",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489754050887,
@@ -8275,7 +9777,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/hillary-ring?variant=52489754050887",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489753657671,
@@ -8298,7 +9804,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ciara-ring?variant=52489753657671",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489753690439,
@@ -8321,7 +9831,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ciara-ring?variant=52489753690439",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489750643015,
@@ -8344,7 +9858,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/eliza-ring?variant=52489750643015",
   "source_price_eur": "11.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489750675783,
@@ -8367,7 +9885,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/eliza-ring?variant=52489750675783",
   "source_price_eur": "11.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489749135687,
@@ -8390,7 +9912,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/aurora-ring?variant=52489749135687",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489749168455,
@@ -8413,7 +9939,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/aurora-ring?variant=52489749168455",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489746350407,
@@ -8438,7 +9968,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lea-ring?variant=52489746350407",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489746383175,
@@ -8463,7 +9997,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lea-ring?variant=52489746383175",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489744646471,
@@ -8488,7 +10026,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ameli-ring?variant=52489744646471",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489744679239,
@@ -8513,7 +10055,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ameli-ring?variant=52489744679239",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489735209287,
@@ -8538,7 +10084,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/kyra-ring-copy?variant=52489735209287",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489735242055,
@@ -8563,7 +10113,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/kyra-ring-copy?variant=52489735242055",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489773842759,
@@ -8574,7 +10128,7 @@ const PRODUCTS = [
   "price_rub": 7700,
   "old_rub": 15300,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Diana_gold_burgundy_1.png?v=1774952895",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Diana_gold_burundy_2.png?v=1774952895",
@@ -8590,7 +10144,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-gold-burgundy?variant=52489773842759",
   "source_price_eur": "54.50",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489772794183,
@@ -8615,7 +10173,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-gold-brown?variant=52489772794183",
   "source_price_eur": "43.60",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489772630343,
@@ -8639,7 +10201,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-gold-black?variant=52489772630343",
   "source_price_eur": "65.40",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489772138823,
@@ -8666,7 +10232,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-gold-white?variant=52489772138823",
   "source_price_eur": "54.50",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489771712839,
@@ -8693,7 +10263,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-gold-silver?variant=52489771712839",
   "source_price_eur": "69.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489771352391,
@@ -8718,7 +10292,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-silver-black?variant=52489771352391",
   "source_price_eur": "59.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52489768698183,
@@ -8744,7 +10322,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diana-silver-white?variant=52489768698183",
   "source_price_eur": "59.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52290018017607,
@@ -8768,7 +10350,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/julia-gold-burgundy?variant=52290018017607",
   "source_price_eur": "54.50",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52290017984839,
@@ -8793,7 +10379,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-gold-burgundy?variant=52290017984839",
   "source_price_eur": "43.60",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52290017952071,
@@ -8804,7 +10394,7 @@ const PRODUCTS = [
   "price_rub": 7700,
   "old_rub": 15300,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Macy_gold_burgundy_1.png?v=1758040745",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Macy_gold_burgundy_2.png?v=1758041871",
@@ -8818,7 +10408,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/macy-gold-burgundy?variant=52290017952071",
   "source_price_eur": "54.50",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52347870085447,
@@ -8829,7 +10423,7 @@ const PRODUCTS = [
   "price_rub": 2200,
   "old_rub": 5500,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Ava_gold_burgundy_1_a2226dba-a3f1-4be3-aad8-1e4269f1c7ee.png?v=1773743379",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Ava_gold_burgundy_2_09fea5a0-70f3-43ef-bdac-7a80c588d5d2.png?v=1784530440",
@@ -8842,7 +10436,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ava-gold-burgundy?variant=52347870085447",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52290019230023,
@@ -8853,7 +10451,7 @@ const PRODUCTS = [
   "price_rub": 6900,
   "old_rub": 13900,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Isabell_silver_black_1.png?v=1757663512",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Isabell_silver_black_2.png?v=1757663513",
@@ -8864,7 +10462,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-silver-black?variant=52290019230023",
   "source_price_eur": "49.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52290019197255,
@@ -8887,7 +10489,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ruby-petite-gold-burgundy?variant=52290019197255",
   "source_price_eur": "21.80",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52290018902343,
@@ -8911,7 +10517,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-petite-black-gold-silver?variant=52290018902343",
   "source_price_eur": "71.40",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52290018869575,
@@ -8935,7 +10545,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-petite-gold-silver?variant=52290018869575",
   "source_price_eur": "47.60",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52290018804039,
@@ -8960,7 +10574,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-petite-gold-burgundy?variant=52290018804039",
   "source_price_eur": "54.50",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52290018738503,
@@ -8984,7 +10602,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-petite-gold-brown?variant=52290018738503",
   "source_price_eur": "43.60",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52290018705735,
@@ -9008,7 +10630,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-petite-gold-black?variant=52290018705735",
   "source_price_eur": "43.60",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52290018672967,
@@ -9032,7 +10658,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-petite-gold?variant=52290018672967",
   "source_price_eur": "54.50",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52290018640199,
@@ -9057,7 +10687,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-petite-silver-black?variant=52290018640199",
   "source_price_eur": "59.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52290018443591,
@@ -9082,7 +10716,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-petite-silver?variant=52290018443591",
   "source_price_eur": "59.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52290018410823,
@@ -9107,7 +10745,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/macy-petite-black-gold-silver?variant=52290018410823",
   "source_price_eur": "71.40",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52290018345287,
@@ -9133,7 +10775,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/macy-petite-gold-silver?variant=52290018345287",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52290018246983,
@@ -9160,7 +10806,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/macy-petite-gold-burgundy?variant=52290018246983",
   "source_price_eur": "65.40",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52290018214215,
@@ -9185,7 +10835,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/macy-petite-gold-brown?variant=52290018214215",
   "source_price_eur": "54.50",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52290018181447,
@@ -9210,7 +10864,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/macy-petite-gold-black?variant=52290018181447",
   "source_price_eur": "54.50",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52290018148679,
@@ -9236,7 +10894,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/macy-petite-gold-white?variant=52290018148679",
   "source_price_eur": "65.40",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52290018115911,
@@ -9261,7 +10923,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/macy-petite-silver-black?variant=52290018115911",
   "source_price_eur": "59.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52290018050375,
@@ -9286,7 +10952,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/macy-petite-silver-white?variant=52290018050375",
   "source_price_eur": "59.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52290017886535,
@@ -9311,7 +10981,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-gold-burgundy?variant=52290017886535",
   "source_price_eur": "32.70",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52145181360455,
@@ -9334,7 +11008,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/kyra-bracelet?variant=52145181360455",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52145181393223,
@@ -9357,7 +11035,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/kyra-bracelet?variant=52145181393223",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52145178870087,
@@ -9382,7 +11064,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/mariah-bracelet?variant=52145178870087",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52145178902855,
@@ -9407,7 +11093,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/mariah-bracelet?variant=52145178902855",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52145178673479,
@@ -9431,7 +11121,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/cassie-bracelet?variant=52145178673479",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52145178706247,
@@ -9455,7 +11149,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/cassie-bracelet?variant=52145178706247",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52145173365063,
@@ -9477,7 +11175,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/odelia-earrings?variant=52145173365063",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52145173397831,
@@ -9499,7 +11201,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/odelia-earrings?variant=52145173397831",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52145172873543,
@@ -9522,7 +11228,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/hellen-earrings?variant=52145172873543",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52145172906311,
@@ -9545,7 +11255,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/hellen-earrings?variant=52145172906311",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52145170809159,
@@ -9556,7 +11270,7 @@ const PRODUCTS = [
   "price_rub": 900,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Tiffany_earrings_gold_1_f731c31d-bd57-4945-b223-a13128ff4d96.png?v=1784285416",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/JETIFG_1.jpg?v=1756471612",
@@ -9569,7 +11283,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/tiffany-earrings?variant=52145170809159",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52145170841927,
@@ -9593,7 +11311,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/tiffany-earrings?variant=52145170841927",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52145166451015,
@@ -9616,7 +11338,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/tiffany-necklace?variant=52145166451015",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52145166483783,
@@ -9639,7 +11365,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/tiffany-necklace?variant=52145166483783",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52145161109831,
@@ -9663,7 +11393,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/kyra-ring?variant=52145161109831",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52145161142599,
@@ -9687,7 +11421,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/kyra-ring?variant=52145161142599",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52145160126791,
@@ -9711,7 +11449,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/mariah-ring?variant=52145160126791",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52145160159559,
@@ -9735,7 +11477,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/mariah-ring?variant=52145160159559",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52145159209287,
@@ -9759,7 +11505,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/cassie-ring?variant=52145159209287",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52145159242055,
@@ -9770,7 +11520,7 @@ const PRODUCTS = [
   "price_rub": 1700,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Cassie_silver_ring_1_42141482-88ab-49ac-88a1-f5d46b42325e.png?v=1784285641",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Cassie_gold_ring_1_5390e92b-24b6-49cf-a408-09a1d4b6822c.png?v=1784285638",
@@ -9783,7 +11533,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/cassie-ring?variant=52145159242055",
   "source_price_eur": "11.60",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52145145282887,
@@ -9794,7 +11548,7 @@ const PRODUCTS = [
   "price_rub": 2100,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Violet_gold_ring_1_beb2677b-14bc-49e0-91be-f686413913e1.png?v=1784285695",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/JRVIOG_1.jpg?v=1756472774",
@@ -9806,7 +11560,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/violet-ring?variant=52145145282887",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52145145315655,
@@ -9829,7 +11587,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/violet-ring?variant=52145145315655",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52145181753671,
@@ -9840,7 +11602,7 @@ const PRODUCTS = [
   "price_rub": 3400,
   "old_rub": 11100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Flora_gold_set_1.png?v=1755512399",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/JSFG.jpg?v=1756466684",
@@ -9852,7 +11614,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/flora-set?variant=52145181753671",
   "source_price_eur": "23.80",
   "source_regular_eur": "79.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52071608156487,
@@ -9874,7 +11640,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/liz-ring?variant=52071608156487",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52071621984583,
@@ -9896,7 +11666,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/liz-ring?variant=52071621984583",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52071557890375,
@@ -9919,7 +11693,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nylah-necklace?variant=52071557890375",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52071557923143,
@@ -9942,7 +11720,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nylah-necklace?variant=52071557923143",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52071519224135,
@@ -9964,7 +11746,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nylah-bracelet?variant=52071519224135",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52071519256903,
@@ -9986,7 +11772,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/nylah-bracelet?variant=52071519256903",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52071584137543,
@@ -10009,7 +11799,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/june-necklace?variant=52071584137543",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52071584170311,
@@ -10032,7 +11826,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/june-necklace?variant=52071584170311",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52071567130951,
@@ -10054,7 +11852,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diona-necklace?variant=52071567130951",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52071567163719,
@@ -10076,7 +11878,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diona-necklace?variant=52071567163719",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52071563821383,
@@ -10099,7 +11905,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ashlee-necklace?variant=52071563821383",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52071563854151,
@@ -10122,7 +11932,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ashlee-necklace?variant=52071563854151",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52071550648647,
@@ -10144,7 +11958,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diona-bracelet?variant=52071550648647",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52071550681415,
@@ -10166,7 +11984,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/diona-bracelet?variant=52071550681415",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52071504544071,
@@ -10188,7 +12010,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ashlee-bracelet?variant=52071504544071",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52071504576839,
@@ -10210,7 +12036,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ashlee-bracelet?variant=52071504576839",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51442384798023,
@@ -10221,7 +12051,7 @@ const PRODUCTS = [
   "price_rub": 900,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/1_fc9558cd-b601-464d-8b05-52c42caf64c7.png?v=1745517326",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/2_612556c7-0c12-436d-bb51-b8469a8d5e9c.png?v=1745517326",
@@ -10232,7 +12062,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/sophia-bracelets?variant=51442384798023",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51627550802247,
@@ -10255,7 +12089,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/cindy-earrings?variant=51627550802247",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51627550835015,
@@ -10266,7 +12104,7 @@ const PRODUCTS = [
   "price_rub": 1300,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Cindy_Silver_6f6c5ac7-a3d2-422c-b611-c8749dfd05b0.png?v=1784285838",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Cindy_Gold_0681d4b1-24b5-4992-9daa-8bdeaef0784e.png?v=1784285830",
@@ -10278,7 +12116,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/cindy-earrings?variant=51627550835015",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51627544346951,
@@ -10289,7 +12131,7 @@ const PRODUCTS = [
   "price_rub": 1400,
   "old_rub": 6900,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Fiona_chic_necklace_gold.png?v=1749711358",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/JNFIONACG_1.jpg?v=1750908920",
@@ -10300,7 +12142,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/fiona-chic-necklace?variant=51627544346951",
   "source_price_eur": "9.80",
   "source_regular_eur": "49.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51627544379719,
@@ -10322,7 +12168,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/fiona-chic-necklace?variant=51627544379719",
   "source_price_eur": "9.80",
   "source_regular_eur": "49.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51627542282567,
@@ -10345,7 +12195,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/fiona-chic-bracelet?variant=51627542282567",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51627542315335,
@@ -10368,7 +12222,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/fiona-chic-bracelet?variant=51627542315335",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51627538448711,
@@ -10389,7 +12247,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/kyra-earrings?variant=51627538448711",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51627538481479,
@@ -10400,7 +12262,7 @@ const PRODUCTS = [
   "price_rub": 1300,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Kyra_Gold.png?v=1749711383",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/DSC07638.jpg?v=1749711382",
@@ -10410,7 +12272,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/kyra-earrings?variant=51627538481479",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51627534287175,
@@ -10431,7 +12297,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/elora-earrings?variant=51627534287175",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51627534319943,
@@ -10452,7 +12322,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/elora-earrings?variant=51627534319943",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51627533599047,
@@ -10463,7 +12337,7 @@ const PRODUCTS = [
   "price_rub": 1300,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Yara_gold.png?v=1749711640",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/DSC07624.jpg?v=1749711640",
@@ -10473,7 +12347,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/yara-earrings?variant=51627533599047",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51627533631815,
@@ -10494,7 +12372,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/yara-earrings?variant=51627533631815",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51627551818055,
@@ -10516,7 +12398,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/mae-necklace?variant=51627551818055",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51627551850823,
@@ -10538,7 +12424,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/mae-necklace?variant=51627551850823",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51627553227079,
@@ -10561,7 +12451,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/zoey-necklace?variant=51627553227079",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51627553259847,
@@ -10584,7 +12478,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/zoey-necklace?variant=51627553259847",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51696720478535,
@@ -10605,7 +12503,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ava-necklace-gold?variant=51696720478535",
   "source_price_eur": "19.60",
   "source_regular_eur": "49.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51627557781831,
@@ -10627,7 +12529,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ava-necklace?variant=51627557781831",
   "source_price_eur": "14.70",
   "source_regular_eur": "49.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948045996359,
@@ -10649,7 +12555,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/jody-necklace?variant=50948045996359",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948046029127,
@@ -10671,7 +12581,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/jody-necklace?variant=50948046029127",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948045537607,
@@ -10694,7 +12608,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/alexis-necklace?variant=50948045537607",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948045570375,
@@ -10717,7 +12635,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/alexis-necklace?variant=50948045570375",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948039475527,
@@ -10739,7 +12661,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/jody-bracelet?variant=50948039475527",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948039508295,
@@ -10761,7 +12687,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/jody-bracelet?variant=50948039508295",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948038459719,
@@ -10783,7 +12713,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/alexis-bracelet?variant=50948038459719",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948038492487,
@@ -10805,7 +12739,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/alexis-bracelet?variant=50948038492487",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51322555138375,
@@ -10828,7 +12766,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/julia-black-gold-silver?variant=51322555138375",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51322553860423,
@@ -10851,7 +12793,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/julia-gold-silver?variant=51322553860423",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51322542358855,
@@ -10876,7 +12822,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/julia-gold-brown?variant=51322542358855",
   "source_price_eur": "54.50",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51322539213127,
@@ -10901,7 +12851,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/julia-gold-black?variant=51322539213127",
   "source_price_eur": "54.50",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51322537476423,
@@ -10926,7 +12880,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/julia-gold-white?variant=51322537476423",
   "source_price_eur": "54.50",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51322533282119,
@@ -10949,7 +12907,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/julia-silver-black?variant=51322533282119",
   "source_price_eur": "49.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51322532102471,
@@ -10973,7 +12935,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/julia-silver-white?variant=51322532102471",
   "source_price_eur": "49.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51322440483143,
@@ -10993,7 +12959,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/roxy-bracelet?variant=51322440483143",
   "source_price_eur": "8.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51322440515911,
@@ -11004,7 +12974,7 @@ const PRODUCTS = [
   "price_rub": 1300,
   "old_rub": 5500,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Roxy_bracelet_silver_1.png?v=1792270810",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Roxy_bracelet_gold_1_7785c096-c5c6-400e-bfcd-7a637dd78b64.png?v=1792270808"
@@ -11013,7 +12983,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/roxy-bracelet?variant=51322440515911",
   "source_price_eur": "8.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51322436583751,
@@ -11035,7 +13009,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/cleo-bracelet?variant=51322436583751",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51322436616519,
@@ -11057,7 +13035,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/cleo-bracelet?variant=51322436616519",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51322424820039,
@@ -11079,7 +13061,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/eve-bracelet?variant=51322424820039",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51322424852807,
@@ -11090,7 +13076,7 @@ const PRODUCTS = [
   "price_rub": 2200,
   "old_rub": 5500,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Eve_bracelet_silver_1.png?v=1792270661",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Eve_bracelet_gold_1.png?v=1792270658",
@@ -11101,7 +13087,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/eve-bracelet?variant=51322424852807",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948062118215,
@@ -11112,7 +13102,7 @@ const PRODUCTS = [
   "price_rub": 900,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Marly_earrings_gold_1.png?v=1792343314",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/JEMARLYG1.jpg?v=1739806887",
@@ -11124,7 +13114,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/marly-earrings?variant=50948062118215",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948062150983,
@@ -11147,7 +13141,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/marly-earrings?variant=50948062150983",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948058906951,
@@ -11169,7 +13167,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/britt-earrings?variant=50948058906951",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948058939719,
@@ -11191,7 +13193,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/britt-earrings?variant=50948058939719",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948063166791,
@@ -11213,7 +13219,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/faye-earrings?variant=50948063166791",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948063199559,
@@ -11235,7 +13245,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/faye-earrings?variant=50948063199559",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948078666055,
@@ -11256,7 +13270,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/tess-earrings?variant=50948078666055",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948078698823,
@@ -11277,7 +13295,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/tess-earrings?variant=50948078698823",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948063887687,
@@ -11300,7 +13322,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/romy-earrings?variant=50948063887687",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948063920455,
@@ -11323,7 +13349,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/romy-earrings?variant=50948063920455",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948065755463,
@@ -11344,7 +13374,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/indy-earrings?variant=50948065755463",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948065788231,
@@ -11365,7 +13399,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/indy-earrings?variant=50948065788231",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948068704583,
@@ -11388,7 +13426,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/kate-earrings?variant=50948068704583",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948068737351,
@@ -11411,7 +13453,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/kate-earrings?variant=50948068737351",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948070277447,
@@ -11433,7 +13479,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ivy-earrings?variant=50948070277447",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948070310215,
@@ -11455,7 +13505,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ivy-earrings?variant=50948070310215",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948075094343,
@@ -11477,7 +13531,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ella-earrings?variant=50948075094343",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948075127111,
@@ -11499,7 +13557,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ella-earrings?variant=50948075127111",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948070736199,
@@ -11510,7 +13572,7 @@ const PRODUCTS = [
   "price_rub": 2100,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Liz_earrings_gold_1_8617f196-0d4e-47ac-8f2f-fb84e9fb8e92.png?v=1792343005",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/JELIZG1.jpg?v=1739787692",
@@ -11521,7 +13583,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/liz-earrings?variant=50948070736199",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948070768967,
@@ -11543,7 +13609,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/liz-earrings?variant=50948070768967",
   "source_price_eur": "14.50",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948078141767,
@@ -11565,7 +13635,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lynn-earrings?variant=50948078141767",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948078174535,
@@ -11576,7 +13650,7 @@ const PRODUCTS = [
   "price_rub": 1300,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Lynn_earrings_silver_1.png?v=1792343156",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/lynn_earrings_gold_1.png?v=1792343154",
@@ -11587,7 +13661,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lynn-earrings?variant=50948078174535",
   "source_price_eur": "8.70",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948044554567,
@@ -11609,7 +13687,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/fiona-necklace?variant=50948044554567",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948044587335,
@@ -11631,7 +13713,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/fiona-necklace?variant=50948044587335",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948033675591,
@@ -11656,7 +13742,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/fiona-bracelet?variant=50948033675591",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50948033708359,
@@ -11667,7 +13757,7 @@ const PRODUCTS = [
   "price_rub": 900,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/1_4889cb4c-a5a1-45d1-9049-20b941a2621f.png?v=1739802204",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/1_f66bc39f-a6e9-49a7-a54e-ce2e18f1fbd4.png?v=1737877308",
@@ -11681,7 +13771,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/fiona-bracelet?variant=50948033708359",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484618789191,
@@ -11702,7 +13796,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/flora-gold-black-ring?variant=50484618789191",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484617642311,
@@ -11713,7 +13811,7 @@ const PRODUCTS = [
   "price_rub": 900,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/1_9fdbcb0a-ea45-4e2c-b78d-7d8a12bfeab5.png?v=1732714068",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/JRFLORASW.jpg?v=1739803169",
@@ -11724,7 +13822,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/flora-silver-white-ring?variant=50484617642311",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484598636871,
@@ -11746,7 +13848,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/flora-gold-white-necklace?variant=50484598636871",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484520780103,
@@ -11769,7 +13875,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/flora-silver-white-necklace?variant=50484520780103",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484516684103,
@@ -11780,7 +13890,7 @@ const PRODUCTS = [
   "price_rub": 900,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/1_33081114-fc9a-4c12-ba73-3d322c9aadd7.png?v=1732198210",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/2_7258cc4d-21aa-43c8-81c9-a887415432e5.png?v=1732198208",
@@ -11791,7 +13901,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/flora-gold-white-bracelet?variant=50484516684103",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484512489799,
@@ -11812,7 +13926,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/flora-gold-black-bracelet?variant=50484512489799",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484518453575,
@@ -11834,7 +13952,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/flora-silver-necklace?variant=50484518453575",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484843643207,
@@ -11856,7 +13978,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lexi-necklace?variant=50484843643207",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484843675975,
@@ -11878,7 +14004,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lexi-necklace?variant=50484843675975",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484791804231,
@@ -11902,7 +14032,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lenora-bracelet?variant=50484791804231",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484791836999,
@@ -11926,7 +14060,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lenora-bracelet?variant=50484791836999",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484785938759,
@@ -11937,7 +14075,7 @@ const PRODUCTS = [
   "price_rub": 900,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/1_f8c2870e-fd41-4deb-8192-b51fc3880460.png?v=1732877538",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/1_75c52e27-b620-4ea9-896d-bec48361cb4b.png?v=1732634552",
@@ -11949,7 +14087,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/susan-bracelet?variant=50484785938759",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484785971527,
@@ -11972,7 +14114,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/susan-bracelet?variant=50484785971527",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484782367047,
@@ -11983,7 +14129,7 @@ const PRODUCTS = [
   "price_rub": 900,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/1_2c1d5d5b-dafe-4ee7-88f4-a7a00ae653f2.png?v=1732711355",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/1_2790c332-858f-47e9-b03e-79db15e8f509.png?v=1732711343",
@@ -11995,7 +14141,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/wendy-bracelet?variant=50484782367047",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484782399815,
@@ -12018,7 +14168,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/wendy-bracelet?variant=50484782399815",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484773093703,
@@ -12041,7 +14195,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lexi-gold-bracelet?variant=50484773093703",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484773126471,
@@ -12064,7 +14222,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lexi-gold-bracelet?variant=50484773126471",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484770406727,
@@ -12087,7 +14249,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lily-necklace?variant=50484770406727",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484770439495,
@@ -12110,7 +14276,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lily-necklace?variant=50484770439495",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484508950855,
@@ -12121,7 +14291,7 @@ const PRODUCTS = [
   "price_rub": 900,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/1_9d0e24a6-20f0-4447-b53e-05004d9c4ae7.png?v=1731928916",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Flora_Gold_Bracelet.jpg?v=1793973351",
@@ -12132,7 +14302,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/flora-gold-bracelet?variant=50484508950855",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484030046535,
@@ -12156,7 +14330,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/zoey-gold?variant=50484030046535",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484030079303,
@@ -12180,7 +14358,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/zoey-gold?variant=50484030079303",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50324535804231,
@@ -12202,7 +14384,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lily-gold-silver?variant=50324535804231",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484014022983,
@@ -12213,7 +14399,7 @@ const PRODUCTS = [
   "price_rub": 1100,
   "old_rub": 5500,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Lily_double_bracelet_1.png?v=1792272238",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/JBLILYDG.jpg?v=1739802918",
@@ -12226,7 +14412,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lily-gold-gold?variant=50484014022983",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484014055751,
@@ -12250,7 +14440,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lily-gold-gold?variant=50484014055751",
   "source_price_eur": "7.80",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50216117862727,
@@ -12261,7 +14455,7 @@ const PRODUCTS = [
   "price_rub": 3400,
   "old_rub": 16700,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Ruby_Petite_Gold_Silver_Black_1.png?v=1726645784",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Ruby_Petite_Gold_Silver_Black_2.png?v=1726645784",
@@ -12274,7 +14468,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ruby-petite-black-gold-silver?variant=50216117862727",
   "source_price_eur": "23.80",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50216111898951,
@@ -12299,7 +14497,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ruby-petite-gold-silver?variant=50216111898951",
   "source_price_eur": "23.80",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50209165771079,
@@ -12326,7 +14528,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-gold-white?variant=50209165771079",
   "source_price_eur": "43.60",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50209161150791,
@@ -12352,7 +14558,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-silver-black?variant=50209161150791",
   "source_price_eur": "49.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50209159315783,
@@ -12377,7 +14587,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-gold-black?variant=50209159315783",
   "source_price_eur": "43.60",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50209152434503,
@@ -12388,7 +14602,7 @@ const PRODUCTS = [
   "price_rub": 6900,
   "old_rub": 13900,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Olivia_Silver_White_1.png?v=1726558249",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Olivia_Silver_White_2.png?v=1726558250",
@@ -12404,7 +14618,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-silver?variant=50209152434503",
   "source_price_eur": "49.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50186115023175,
@@ -12427,7 +14645,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-black-gold-silver?variant=50186115023175",
   "source_price_eur": "47.60",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50186112336199,
@@ -12453,7 +14675,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-gold-silver?variant=50186112336199",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50186110697799,
@@ -12464,7 +14690,7 @@ const PRODUCTS = [
   "price_rub": 4600,
   "old_rub": 15300,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Olivia_Gold_Brown_1_9e6cbe23-3057-457d-a0e8-78d70756f801.png?v=1734087504",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Olivia_Gold_Brown_2_a27b36cf-9e99-487f-a75b-9aa2313a0377.png?v=1734087504",
@@ -12477,7 +14703,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/olivia-gold-brown?variant=50186110697799",
   "source_price_eur": "32.70",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 49393890099527,
@@ -12502,7 +14732,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ruby-petite-gold-brown-1?variant=49393890099527",
   "source_price_eur": "21.80",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 49393886560583,
@@ -12513,7 +14747,7 @@ const PRODUCTS = [
   "price_rub": 3100,
   "old_rub": 15300,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Ruby_petite_gold_black_1_17395154-1c4f-4c05-9fc7-03b14d48a186.png?v=1713876541",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Ruby_petite_gold_black_2_a5004ca4-392d-467d-b27f-3560200bee18.png?v=1714137408",
@@ -12524,7 +14758,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ruby-petite-gold-black-1?variant=49393886560583",
   "source_price_eur": "21.80",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 49393885020487,
@@ -12535,7 +14773,7 @@ const PRODUCTS = [
   "price_rub": 3100,
   "old_rub": 15300,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Ruby_petite_gold_white_1_eddfb6df-365b-486f-bb8d-84244cb6eef4.png?v=1713876584",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Ruby_petite_gold_white_2_d94aa00d-6190-4ec1-9112-da86044dbe34.png?v=1714137412",
@@ -12548,7 +14786,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ruby-petite-gold-white-1?variant=49393885020487",
   "source_price_eur": "21.80",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 49393882333511,
@@ -12559,7 +14801,7 @@ const PRODUCTS = [
   "price_rub": 2700,
   "old_rub": 13900,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Ruby_petite_silver_black_1_8ae6db54-5a51-49c4-9f87-ef9d83d0bea2.png?v=1713876596",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Burker-rubypetite-square-13.jpg?v=1714137416",
@@ -12572,7 +14814,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ruby-petite-silver-black-1?variant=49393882333511",
   "source_price_eur": "19.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 49393878466887,
@@ -12583,7 +14829,7 @@ const PRODUCTS = [
   "price_rub": 2700,
   "old_rub": 13900,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Ruby_petite_silver_white_1_4ec8c39b-c155-4f22-b7f3-c631a51ead33.png?v=1713876604",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Burker-rubypetite-square-47.jpg?v=1714137421",
@@ -12596,7 +14842,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ruby-petite-silver-white-1?variant=49393878466887",
   "source_price_eur": "19.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50483999506759,
@@ -12620,7 +14870,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lily-gold?variant=50483999506759",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50483999539527,
@@ -12644,7 +14898,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/lily-gold?variant=50483999539527",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484022968647,
@@ -12667,7 +14925,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/mae-gold?variant=50484022968647",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484023001415,
@@ -12678,7 +14940,7 @@ const PRODUCTS = [
   "price_rub": 900,
   "old_rub": 4100,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/1_5571f56a-8767-49d9-8a2c-b6c314619976.png?v=1730287117",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/1_e838c32b-ef18-44e8-8eb7-00671dd6d83b.png?v=1728957379",
@@ -12690,7 +14952,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/mae-gold?variant=50484023001415",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50483984597319,
@@ -12714,7 +14980,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/june-gold?variant=50483984597319",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50483984564551,
@@ -12738,7 +15008,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/june-gold?variant=50483984564551",
   "source_price_eur": "5.80",
   "source_regular_eur": "29.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 48970148708679,
@@ -12762,7 +15036,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ava-gold-brown?variant=48970148708679",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 48871477379399,
@@ -12770,7 +15048,7 @@ const PRODUCTS = [
   "title": "Macy Gold Brown",
   "type": "Watch",
   "brand": "BURKER",
-  "price_rub": 7700,
+  "price_rub": 6200,
   "old_rub": 15300,
   "sale": true,
   "available": true,
@@ -12785,9 +15063,13 @@ const PRODUCTS = [
   ],
   "sku": "MCGBR",
   "source_url": "https://www.burkerwatches.com/ru/products/macy-gold-brown?variant=48871477379399",
-  "source_price_eur": "54.50",
+  "source_price_eur": "43.60",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 48871475904839,
@@ -12812,7 +15094,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-gold-brown?variant=48871475904839",
   "source_price_eur": "32.70",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 48645233312071,
@@ -12823,7 +15109,7 @@ const PRODUCTS = [
   "price_rub": 1700,
   "old_rub": 5500,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Ava_gold_black_1.png?v=1773743444",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Ava_gold_black_bracelet_2.png?v=1773743444",
@@ -12835,7 +15121,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ava-gold-black?variant=48645233312071",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 48645226037575,
@@ -12846,7 +15136,7 @@ const PRODUCTS = [
   "price_rub": 2200,
   "old_rub": 5500,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Ava_gold_white_1.png?v=1773743477",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Ava_gold_bracelet_2_7f62b863-a2be-4e30-b71a-83861faf8787.png?v=1784530917",
@@ -12860,7 +15150,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ava-gold?variant=48645226037575",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 48645216600391,
@@ -12884,7 +15178,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/ava-silver?variant=48645216600391",
   "source_price_eur": "15.60",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 48314185679175,
@@ -12909,7 +15207,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/macy-gold-white?variant=48314185679175",
   "source_price_eur": "54.50",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 48314119225671,
@@ -12932,7 +15234,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/macy-silver-white?variant=48314119225671",
   "source_price_eur": "59.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 48314112672071,
@@ -12958,7 +15264,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/macy-black-gold-silver?variant=48314112672071",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 48314028392775,
@@ -12984,7 +15294,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/macy-gold-silver?variant=48314028392775",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 48313831948615,
@@ -12992,7 +15306,7 @@ const PRODUCTS = [
   "title": "Macy Gold Black",
   "type": "Watch",
   "brand": "BURKER",
-  "price_rub": 7700,
+  "price_rub": 6200,
   "old_rub": 15300,
   "sale": true,
   "available": true,
@@ -13008,9 +15322,13 @@ const PRODUCTS = [
   ],
   "sku": "MCGB",
   "source_url": "https://www.burkerwatches.com/ru/products/macy-gold-black?variant=48313831948615",
-  "source_price_eur": "54.50",
+  "source_price_eur": "43.60",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 48313813238087,
@@ -13034,7 +15352,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/macy-silver-black?variant=48313813238087",
   "source_price_eur": "49.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 39670815555628,
@@ -13058,7 +15380,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-silver?variant=39670815555628",
   "source_price_eur": "49.00",
   "source_regular_eur": "99.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 34862364524588,
@@ -13069,7 +15395,7 @@ const PRODUCTS = [
   "price_rub": 8400,
   "old_rub": 16700,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/products/Isabell_blac_gold_silver_1.png?v=1651570160",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/products/Isabell_blac_gold_silver_2.png?v=1679893719",
@@ -13082,7 +15408,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-black-gold-silver?variant=34862364524588",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 34862362984492,
@@ -13106,7 +15436,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-gold-black?variant=34862362984492",
   "source_price_eur": "32.70",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 34862355578924,
@@ -13117,12 +15451,11 @@ const PRODUCTS = [
   "price_rub": 8400,
   "old_rub": 16700,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/products/Isabell_gold_silver_1.png?v=1651566164",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/products/Isabell_gold_silver_2.png?v=1682777659",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/products/Isabell_gold_silver_3.png?v=1682777659",
-   "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/ISAGW5_051bbd4c-9de0-41be-b425-f44e40414100.jpg?v=1783889475",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/ISAGS.jpg?v=1783889475",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Isabell_gold_silver_28665e5d-e350-4fb0-b702-3847b1f59a55.png?v=1785485553"
   ],
@@ -13130,7 +15463,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-gold-silver?variant=34862355578924",
   "source_price_eur": "59.50",
   "source_regular_eur": "119.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 34862355316780,
@@ -13158,7 +15495,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/isabell-gold?variant=34862355316780",
   "source_price_eur": "32.70",
   "source_regular_eur": "109.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484026802503,
@@ -13183,7 +15524,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/violet-gold?variant=50484026802503",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50484026835271,
@@ -13208,193 +15553,11 @@ const PRODUCTS = [
   "source_url": "https://www.burkerwatches.com/ru/products/violet-gold?variant=50484026835271",
   "source_price_eur": "11.70",
   "source_regular_eur": "39.00",
-  "price_rate": 140
- },
- {
-  "id": 57192266203441,
-  "product_id": 10914496151857,
-  "sku": "20009-OB",
-  "title": "Melting Watch Small Silver (Open Box) — Black / White",
-  "type": "Watch",
-  "brand": "LAPHONT",
-  "price_rub": 7300,
-  "old_rub": 12100,
-  "sale": true,
-  "available": true,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_1_dcb4bfcb-1031-4273-9cbc-66a838be2c2c_1.png?v=1779562528",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11_ab299818-d822-4765-872f-6822be3e0692.png?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-33.webp?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_2.png?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-_3.webp?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/blackslvrblackdial.webp?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/salmonsmall_1.webp?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_1.png?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/silvergreen.png?v=1763084496",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/mwslvrlrgarabic.png?v=1765315863",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Gold_Black_Numbers_1_1_cdc6c84b-cbba-458d-b250-dde23d67ad43.png?v=1779565104"
-  ],
-  "source_url": "https://laphont.com/en-us/products/melting-watch-small-silver-open-box-copy?variant=57192266203441",
-  "price_rate": 111,
-  "source_price_usd": "65.40",
-  "source_regular_usd": "109.00",
-  "model_name": "Melting Watch Small Silver (Open Box)",
-  "variant": "Black / White"
- },
- {
-  "id": 57192266236209,
-  "product_id": 10914496151857,
-  "sku": "21009-OB",
-  "title": "Melting Watch Small Silver (Open Box) — Black / Black",
-  "type": "Watch",
-  "brand": "LAPHONT",
-  "price_rub": 7300,
-  "old_rub": 12100,
-  "sale": true,
-  "available": true,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/blackslvrblackdial.webp?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_1_dcb4bfcb-1031-4273-9cbc-66a838be2c2c_1.png?v=1779562528",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11_ab299818-d822-4765-872f-6822be3e0692.png?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-33.webp?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_2.png?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-_3.webp?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/salmonsmall_1.webp?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_1.png?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/silvergreen.png?v=1763084496",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/mwslvrlrgarabic.png?v=1765315863",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Gold_Black_Numbers_1_1_cdc6c84b-cbba-458d-b250-dde23d67ad43.png?v=1779565104"
-  ],
-  "source_url": "https://laphont.com/en-us/products/melting-watch-small-silver-open-box-copy?variant=57192266236209",
-  "price_rate": 111,
-  "source_price_usd": "65.40",
-  "source_regular_usd": "109.00",
-  "model_name": "Melting Watch Small Silver (Open Box)",
-  "variant": "Black / Black"
- },
- {
-  "id": 57192266268977,
-  "product_id": 10914496151857,
-  "sku": "20055-OB",
-  "title": "Melting Watch Small Silver (Open Box) — Black / Salmon",
-  "type": "Watch",
-  "brand": "LAPHONT",
-  "price_rub": 7300,
-  "old_rub": 12100,
-  "sale": true,
-  "available": false,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/salmonsmall_1.webp?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_1_dcb4bfcb-1031-4273-9cbc-66a838be2c2c_1.png?v=1779562528",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11_ab299818-d822-4765-872f-6822be3e0692.png?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-33.webp?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_2.png?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-_3.webp?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/blackslvrblackdial.webp?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_1.png?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/silvergreen.png?v=1763084496",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/mwslvrlrgarabic.png?v=1765315863",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Gold_Black_Numbers_1_1_cdc6c84b-cbba-458d-b250-dde23d67ad43.png?v=1779565104"
-  ],
-  "source_url": "https://laphont.com/en-us/products/melting-watch-small-silver-open-box-copy?variant=57192266268977",
-  "price_rate": 111,
-  "source_price_usd": "65.40",
-  "source_regular_usd": "109.00",
-  "model_name": "Melting Watch Small Silver (Open Box)",
-  "variant": "Black / Salmon"
- },
- {
-  "id": 57192266301745,
-  "product_id": 10914496151857,
-  "sku": "20059-OB",
-  "title": "Melting Watch Small Silver (Open Box) — Black / Arabic",
-  "type": "Watch",
-  "brand": "LAPHONT",
-  "price_rub": 7300,
-  "old_rub": 12100,
-  "sale": true,
-  "available": false,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Gold_Black_Numbers_1_1_cdc6c84b-cbba-458d-b250-dde23d67ad43.png?v=1779565104",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_1_dcb4bfcb-1031-4273-9cbc-66a838be2c2c_1.png?v=1779562528",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11_ab299818-d822-4765-872f-6822be3e0692.png?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-33.webp?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_2.png?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-_3.webp?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/blackslvrblackdial.webp?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/salmonsmall_1.webp?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_1.png?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/silvergreen.png?v=1763084496",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/mwslvrlrgarabic.png?v=1765315863"
-  ],
-  "source_url": "https://laphont.com/en-us/products/melting-watch-small-silver-open-box-copy?variant=57192266301745",
-  "price_rate": 111,
-  "source_price_usd": "65.40",
-  "source_regular_usd": "109.00",
-  "model_name": "Melting Watch Small Silver (Open Box)",
-  "variant": "Black / Arabic"
- },
- {
-  "id": 57192266334513,
-  "product_id": 10914496151857,
-  "sku": "20010-OB",
-  "title": "Melting Watch Small Silver (Open Box) — Brown / White",
-  "type": "Watch",
-  "brand": "LAPHONT",
-  "price_rub": 7300,
-  "old_rub": 12100,
-  "sale": true,
-  "available": true,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_1.png?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_1_dcb4bfcb-1031-4273-9cbc-66a838be2c2c_1.png?v=1779562528",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11_ab299818-d822-4765-872f-6822be3e0692.png?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-33.webp?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_2.png?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-_3.webp?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/blackslvrblackdial.webp?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/salmonsmall_1.webp?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/silvergreen.png?v=1763084496",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/mwslvrlrgarabic.png?v=1765315863",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Gold_Black_Numbers_1_1_cdc6c84b-cbba-458d-b250-dde23d67ad43.png?v=1779565104"
-  ],
-  "source_url": "https://laphont.com/en-us/products/melting-watch-small-silver-open-box-copy?variant=57192266334513",
-  "price_rate": 111,
-  "source_price_usd": "65.40",
-  "source_regular_usd": "109.00",
-  "model_name": "Melting Watch Small Silver (Open Box)",
-  "variant": "Brown / White"
- },
- {
-  "id": 57192266367281,
-  "product_id": 10914496151857,
-  "sku": "20032-OB",
-  "title": "Melting Watch Small Silver (Open Box) — Green / White",
-  "type": "Watch",
-  "brand": "LAPHONT",
-  "price_rub": 7300,
-  "old_rub": 12100,
-  "sale": true,
-  "available": true,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/silvergreen.png?v=1763084496",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_1_dcb4bfcb-1031-4273-9cbc-66a838be2c2c_1.png?v=1779562528",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11_ab299818-d822-4765-872f-6822be3e0692.png?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-33.webp?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_2.png?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-_3.webp?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/blackslvrblackdial.webp?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/salmonsmall_1.webp?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_1.png?v=1760132474",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/mwslvrlrgarabic.png?v=1765315863",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Gold_Black_Numbers_1_1_cdc6c84b-cbba-458d-b250-dde23d67ad43.png?v=1779565104"
-  ],
-  "source_url": "https://laphont.com/en-us/products/melting-watch-small-silver-open-box-copy?variant=57192266367281",
-  "price_rate": 111,
-  "source_price_usd": "65.40",
-  "source_regular_usd": "109.00",
-  "model_name": "Melting Watch Small Silver (Open Box)",
-  "variant": "Green / White"
+  "price_rate": 140,
+  "source_country": "PT",
+  "source_currency": "EUR",
+  "verified_at": "2026-11-27T19:54:39.645013+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 57017548603697,
@@ -13419,7 +15582,11 @@ const PRODUCTS = [
   "source_price_usd": "78.40",
   "source_regular_usd": "98.00",
   "model_name": "Bloc Large Gold Lime/Cream Edition",
-  "variant": "Default Title"
+  "variant": "Default Title",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 57017546801457,
@@ -13444,7 +15611,11 @@ const PRODUCTS = [
   "source_price_usd": "78.40",
   "source_regular_usd": "98.00",
   "model_name": "Bloc Large Silver Pink/Eggshell Edition",
-  "variant": "Default Title"
+  "variant": "Default Title",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712069779761,
@@ -13468,7 +15639,11 @@ const PRODUCTS = [
   "source_price_usd": "127.20",
   "source_regular_usd": "159.00",
   "model_name": "Bloc Large Two Tone",
-  "variant": "White"
+  "variant": "White",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712046678321,
@@ -13492,7 +15667,11 @@ const PRODUCTS = [
   "source_price_usd": "127.20",
   "source_regular_usd": "159.00",
   "model_name": "Bloc Large Two Tone",
-  "variant": "Black"
+  "variant": "Black",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712046088497,
@@ -13519,7 +15698,11 @@ const PRODUCTS = [
   "source_price_usd": "127.20",
   "source_regular_usd": "159.00",
   "model_name": "Bloc Large Silver",
-  "variant": "White"
+  "variant": "White",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712069845297,
@@ -13546,7 +15729,11 @@ const PRODUCTS = [
   "source_price_usd": "127.20",
   "source_regular_usd": "159.00",
   "model_name": "Bloc Large Silver",
-  "variant": "Black"
+  "variant": "Black",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712046121265,
@@ -13573,7 +15760,11 @@ const PRODUCTS = [
   "source_price_usd": "127.20",
   "source_regular_usd": "159.00",
   "model_name": "Bloc Large Silver",
-  "variant": "Emerald"
+  "variant": "Emerald",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712046154033,
@@ -13600,7 +15791,11 @@ const PRODUCTS = [
   "source_price_usd": "127.20",
   "source_regular_usd": "159.00",
   "model_name": "Bloc Large Silver",
-  "variant": "Burgundy"
+  "variant": "Burgundy",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53830466273585,
@@ -13625,7 +15820,11 @@ const PRODUCTS = [
   "source_price_usd": "92.00",
   "source_regular_usd": "115.00",
   "model_name": "Corvo Large Two-Tone",
-  "variant": "Default Title"
+  "variant": "Default Title",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 53830466208049,
@@ -13650,7 +15849,11 @@ const PRODUCTS = [
   "source_price_usd": "92.00",
   "source_regular_usd": "115.00",
   "model_name": "Corvo Large Silver",
-  "variant": "Default Title"
+  "variant": "Default Title",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 56182443311409,
@@ -13680,7 +15883,11 @@ const PRODUCTS = [
   "sku": "40200",
   "price_rate": 111,
   "source_price_usd": "75.00",
-  "source_regular_usd": "89.00"
+  "source_regular_usd": "89.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 56182443376945,
@@ -13710,7 +15917,11 @@ const PRODUCTS = [
   "sku": "40202",
   "price_rate": 111,
   "source_price_usd": "75.00",
-  "source_regular_usd": "89.00"
+  "source_regular_usd": "89.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 56182443409713,
@@ -13740,7 +15951,11 @@ const PRODUCTS = [
   "sku": "40201",
   "price_rate": 111,
   "source_price_usd": "75.00",
-  "source_regular_usd": "89.00"
+  "source_regular_usd": "89.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 56182443442481,
@@ -13770,7 +15985,11 @@ const PRODUCTS = [
   "sku": "40203",
   "price_rate": 111,
   "source_price_usd": "75.00",
-  "source_regular_usd": "89.00"
+  "source_regular_usd": "89.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 56182443475249,
@@ -13800,7 +16019,11 @@ const PRODUCTS = [
   "sku": "40204",
   "price_rate": 111,
   "source_price_usd": "75.00",
-  "source_regular_usd": "89.00"
+  "source_regular_usd": "89.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 56182446260529,
@@ -13830,7 +16053,11 @@ const PRODUCTS = [
   "sku": "40205",
   "price_rate": 111,
   "source_price_usd": "75.00",
-  "source_regular_usd": "89.00"
+  "source_regular_usd": "89.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712056246577,
@@ -13854,7 +16081,11 @@ const PRODUCTS = [
   "sku": "41140",
   "price_rate": 111,
   "source_price_usd": "68.60",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712056148273,
@@ -13880,7 +16111,11 @@ const PRODUCTS = [
   "sku": "43140",
   "price_rate": 111,
   "source_price_usd": "68.60",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712056181041,
@@ -13906,7 +16141,11 @@ const PRODUCTS = [
   "sku": "44140",
   "price_rate": 111,
   "source_price_usd": "68.60",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712055787825,
@@ -13930,7 +16169,11 @@ const PRODUCTS = [
   "sku": "42140",
   "price_rate": 111,
   "source_price_usd": "68.60",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712055984433,
@@ -13955,7 +16198,11 @@ const PRODUCTS = [
   "sku": "44145",
   "price_rate": 111,
   "source_price_usd": "68.60",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712055951665,
@@ -13980,7 +16227,11 @@ const PRODUCTS = [
   "sku": "43145",
   "price_rate": 111,
   "source_price_usd": "68.60",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712055689521,
@@ -14003,7 +16254,11 @@ const PRODUCTS = [
   "sku": "41145",
   "price_rate": 111,
   "source_price_usd": "68.60",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712055591217,
@@ -14026,7 +16281,11 @@ const PRODUCTS = [
   "sku": "42145",
   "price_rate": 111,
   "source_price_usd": "68.60",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712055198001,
@@ -14050,7 +16309,11 @@ const PRODUCTS = [
   "sku": "43030",
   "price_rate": 111,
   "source_price_usd": "78.40",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712055132465,
@@ -14074,7 +16337,11 @@ const PRODUCTS = [
   "sku": "42030",
   "price_rate": 111,
   "source_price_usd": "78.40",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712057295153,
@@ -14100,7 +16367,11 @@ const PRODUCTS = [
   "sku": "41160",
   "price_rate": 111,
   "source_price_usd": "104.30",
-  "source_regular_usd": "149.00"
+  "source_regular_usd": "149.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712057360689,
@@ -14126,7 +16397,11 @@ const PRODUCTS = [
   "sku": "41162",
   "price_rate": 111,
   "source_price_usd": "104.30",
-  "source_regular_usd": "149.00"
+  "source_regular_usd": "149.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712057327921,
@@ -14152,7 +16427,11 @@ const PRODUCTS = [
   "sku": "41161",
   "price_rate": 111,
   "source_price_usd": "104.30",
-  "source_regular_usd": "149.00"
+  "source_regular_usd": "149.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712058736945,
@@ -14179,7 +16458,11 @@ const PRODUCTS = [
   "sku": "41150",
   "price_rate": 111,
   "source_price_usd": "104.30",
-  "source_regular_usd": "149.00"
+  "source_regular_usd": "149.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712058769713,
@@ -14206,7 +16489,11 @@ const PRODUCTS = [
   "sku": "41152",
   "price_rate": 111,
   "source_price_usd": "104.30",
-  "source_regular_usd": "149.00"
+  "source_regular_usd": "149.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712058802481,
@@ -14233,7 +16520,11 @@ const PRODUCTS = [
   "sku": "41151",
   "price_rate": 111,
   "source_price_usd": "104.30",
-  "source_regular_usd": "149.00"
+  "source_regular_usd": "149.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712045564209,
@@ -14257,7 +16548,11 @@ const PRODUCTS = [
   "sku": "40145",
   "price_rate": 111,
   "source_price_usd": "78.40",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712059359537,
@@ -14282,7 +16577,11 @@ const PRODUCTS = [
   "sku": "41036",
   "price_rate": 111,
   "source_price_usd": "127.20",
-  "source_regular_usd": "159.00"
+  "source_regular_usd": "159.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712059392305,
@@ -14307,7 +16606,11 @@ const PRODUCTS = [
   "sku": "41037",
   "price_rate": 111,
   "source_price_usd": "127.20",
-  "source_regular_usd": "159.00"
+  "source_regular_usd": "159.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712059425073,
@@ -14332,7 +16635,11 @@ const PRODUCTS = [
   "sku": "41035",
   "price_rate": 111,
   "source_price_usd": "127.20",
-  "source_regular_usd": "159.00"
+  "source_regular_usd": "159.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712059785521,
@@ -14359,7 +16666,11 @@ const PRODUCTS = [
   "sku": "41031",
   "price_rate": 111,
   "source_price_usd": "127.20",
-  "source_regular_usd": "159.00"
+  "source_regular_usd": "159.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712059818289,
@@ -14372,7 +16683,7 @@ const PRODUCTS = [
   "price_rub": 14200,
   "old_rub": 17700,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-9_061a456b-bc80-4e92-8320-c06b631bb1ae.png?v=1787862856",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-7_d652fc43-f4bd-4da1-a4d4-554d55eb39eb.png?v=1787862856",
@@ -14386,7 +16697,11 @@ const PRODUCTS = [
   "sku": "41032",
   "price_rate": 111,
   "source_price_usd": "127.20",
-  "source_regular_usd": "159.00"
+  "source_regular_usd": "159.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712059851057,
@@ -14413,7 +16728,11 @@ const PRODUCTS = [
   "sku": "41030",
   "price_rate": 111,
   "source_price_usd": "127.20",
-  "source_regular_usd": "159.00"
+  "source_regular_usd": "159.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52796465250609,
@@ -14439,7 +16758,11 @@ const PRODUCTS = [
   "sku": "50001",
   "price_rate": 111,
   "source_price_usd": "99.00",
-  "source_regular_usd": "165.00"
+  "source_regular_usd": "165.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52796465283377,
@@ -14465,7 +16788,11 @@ const PRODUCTS = [
   "sku": "50002",
   "price_rate": 111,
   "source_price_usd": "105.00",
-  "source_regular_usd": "175.00"
+  "source_regular_usd": "175.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52796464070961,
@@ -14491,7 +16818,11 @@ const PRODUCTS = [
   "sku": "50021",
   "price_rate": 111,
   "source_price_usd": "99.00",
-  "source_regular_usd": "165.00"
+  "source_regular_usd": "165.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52796464103729,
@@ -14517,7 +16848,11 @@ const PRODUCTS = [
   "sku": "50022",
   "price_rate": 111,
   "source_price_usd": "105.00",
-  "source_regular_usd": "175.00"
+  "source_regular_usd": "175.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52796466037041,
@@ -14542,7 +16877,11 @@ const PRODUCTS = [
   "sku": "50011",
   "price_rate": 111,
   "source_price_usd": "99.00",
-  "source_regular_usd": "165.00"
+  "source_regular_usd": "165.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52796466069809,
@@ -14567,7 +16906,11 @@ const PRODUCTS = [
   "sku": "50012",
   "price_rate": 111,
   "source_price_usd": "99.00",
-  "source_regular_usd": "165.00"
+  "source_regular_usd": "165.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54361940918577,
@@ -14583,7 +16926,7 @@ const PRODUCTS = [
   "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-10_51da367b-4eaa-45d3-974b-6c632a3663fb.png?v=1792629557",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/silver.png?v=1780025016",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/oulesmsilver.webp?v=1795802143",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-13_e55b9a22-80e4-4490-86ae-283b31517fbe.png?v=1792629556",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14_835c29bc-fcc2-4368-b91e-c2c9d18a7b36.png?v=1792629557",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-15_d69545e0-db95-4a5c-a819-66c7243f9510.png?v=1792629557",
@@ -14593,7 +16936,11 @@ const PRODUCTS = [
   "sku": "40130",
   "price_rate": 111,
   "source_price_usd": "68.60",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55717924208945,
@@ -14610,7 +16957,7 @@ const PRODUCTS = [
   "images": [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11_976e0fda-691c-4808-8ddd-c29a03917cad.png?v=1792629637",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-10_51da367b-4eaa-45d3-974b-6c632a3663fb.png?v=1792629557",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/silver.png?v=1780025016",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/oulesmsilver.webp?v=1795802143",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-13_e55b9a22-80e4-4490-86ae-283b31517fbe.png?v=1792629556",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14_835c29bc-fcc2-4368-b91e-c2c9d18a7b36.png?v=1792629557",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-15_d69545e0-db95-4a5c-a819-66c7243f9510.png?v=1792629557"
@@ -14619,7 +16966,11 @@ const PRODUCTS = [
   "sku": "40132",
   "price_rate": 111,
   "source_price_usd": "68.60",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54361919488305,
@@ -14635,7 +16986,7 @@ const PRODUCTS = [
   "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-9_12349430-ffce-4907-aa57-857b9715efeb.png?v=1792629580",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/gold.png?v=1780025030",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/oulesmgold.webp?v=1795802164",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-23_25cc06f7-ce89-498e-9f8e-0d8f2e99d08f.png?v=1792629580",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-24_3f97830d-76e9-430d-aa07-2fac95a0ea32.png?v=1792629579",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-25_25c9386f-58be-4076-afa7-dd9e0c13b115.png?v=1792629580",
@@ -14645,7 +16996,11 @@ const PRODUCTS = [
   "sku": "40120",
   "price_rate": 111,
   "source_price_usd": "68.60",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55717924012337,
@@ -14662,7 +17017,7 @@ const PRODUCTS = [
   "images": [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-12_b4f451fb-3f94-4d5b-a9d7-22094350cab3.png?v=1792629617",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-9_12349430-ffce-4907-aa57-857b9715efeb.png?v=1792629580",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/gold.png?v=1780025030",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/oulesmgold.webp?v=1795802164",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-23_25cc06f7-ce89-498e-9f8e-0d8f2e99d08f.png?v=1792629580",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-24_3f97830d-76e9-430d-aa07-2fac95a0ea32.png?v=1792629579",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-25_25c9386f-58be-4076-afa7-dd9e0c13b115.png?v=1792629580"
@@ -14671,7 +17026,11 @@ const PRODUCTS = [
   "sku": "40122",
   "price_rate": 111,
   "source_price_usd": "68.60",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52796443918641,
@@ -14696,7 +17055,11 @@ const PRODUCTS = [
   "sku": "40085",
   "price_rate": 111,
   "source_price_usd": "69.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52796443885873,
@@ -14721,7 +17084,11 @@ const PRODUCTS = [
   "sku": "40086",
   "price_rate": 111,
   "source_price_usd": "69.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52929074168113,
@@ -14745,7 +17112,11 @@ const PRODUCTS = [
   "sku": "40050",
   "price_rate": 111,
   "source_price_usd": "80.50",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52796450210097,
@@ -14773,7 +17144,11 @@ const PRODUCTS = [
   "sku": "40040",
   "price_rate": 111,
   "source_price_usd": "88.80",
-  "source_regular_usd": "148.00"
+  "source_regular_usd": "148.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52796450242865,
@@ -14801,7 +17176,11 @@ const PRODUCTS = [
   "sku": "40041",
   "price_rate": 111,
   "source_price_usd": "77.40",
-  "source_regular_usd": "129.00"
+  "source_regular_usd": "129.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52796450275633,
@@ -14829,7 +17208,11 @@ const PRODUCTS = [
   "sku": "40042",
   "price_rate": 111,
   "source_price_usd": "88.80",
-  "source_regular_usd": "148.00"
+  "source_regular_usd": "148.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52929072890161,
@@ -14853,7 +17236,11 @@ const PRODUCTS = [
   "sku": "40055",
   "price_rate": 111,
   "source_price_usd": "80.50",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52929073545521,
@@ -14877,7 +17264,11 @@ const PRODUCTS = [
   "sku": "40060",
   "price_rate": 111,
   "source_price_usd": "80.50",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52796442673457,
@@ -14902,7 +17293,11 @@ const PRODUCTS = [
   "sku": "40080",
   "price_rate": 111,
   "source_price_usd": "69.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52796442640689,
@@ -14927,7 +17322,11 @@ const PRODUCTS = [
   "sku": "40081",
   "price_rate": 111,
   "source_price_usd": "69.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52796452503857,
@@ -14953,7 +17352,11 @@ const PRODUCTS = [
   "sku": "40070",
   "price_rate": 111,
   "source_price_usd": "69.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52796452798769,
@@ -14979,7 +17382,11 @@ const PRODUCTS = [
   "sku": "40075",
   "price_rate": 111,
   "source_price_usd": "69.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52454838960433,
@@ -15002,7 +17409,11 @@ const PRODUCTS = [
   "sku": "70015",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52454836961585,
@@ -15024,7 +17435,11 @@ const PRODUCTS = [
   "sku": "60032",
   "price_rate": 111,
   "source_price_usd": "22.40",
-  "source_regular_usd": "32.00"
+  "source_regular_usd": "32.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52454836175153,
@@ -15046,7 +17461,11 @@ const PRODUCTS = [
   "sku": "60030",
   "price_rate": 111,
   "source_price_usd": "22.40",
-  "source_regular_usd": "32.00"
+  "source_regular_usd": "32.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52454834667825,
@@ -15070,7 +17489,11 @@ const PRODUCTS = [
   "sku": "60014",
   "price_rate": 111,
   "source_price_usd": "19.60",
-  "source_regular_usd": "28.00"
+  "source_regular_usd": "28.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52454834700593,
@@ -15094,7 +17517,11 @@ const PRODUCTS = [
   "sku": "60013",
   "price_rate": 111,
   "source_price_usd": "19.60",
-  "source_regular_usd": "28.00"
+  "source_regular_usd": "28.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52454830178609,
@@ -15117,119 +17544,11 @@ const PRODUCTS = [
   "sku": "60034",
   "price_rate": 111,
   "source_price_usd": "22.40",
-  "source_regular_usd": "32.00"
- },
- {
-  "id": 52454828146993,
-  "product_id": 10554214646065,
-  "title": "Wave Necklace — Stainless Steel / Pearl",
-  "model_name": "Wave Necklace",
-  "variant": "Stainless Steel / Pearl",
-  "type": "Jewelry",
-  "brand": "LAPHONT",
-  "price_rub": 2200,
-  "old_rub": 3200,
-  "sale": true,
-  "available": false,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-40_75819b8f-48a4-4939-a1cf-dc29f17644eb.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-41_8cd7ddee-cd08-4dc9-931f-0de000625089.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-18_e833de57-0cf2-481f-8eed-13b15b361259.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-16_d3ef77a4-51f6-47e2-aa6b-87f37f675363.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-53.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-41_0231648e-2137-463d-a8fc-ba38e04f053a.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-2_423045c0-f740-4423-8944-1e74b68e20d9.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14_cfe2119b-936f-4aeb-a00b-3871d795affc.png?v=1770832409"
-  ],
-  "source_url": "https://laphont.com/en-us/products/wave-necklace?variant=52454828146993",
-  "sku": "60022",
-  "price_rate": 111,
-  "source_price_usd": "19.60",
-  "source_regular_usd": "28.00"
- },
- {
-  "id": 52454949486897,
-  "product_id": 10554214646065,
-  "title": "Wave Necklace — Stainless Steel / Onyx",
-  "model_name": "Wave Necklace",
-  "variant": "Stainless Steel / Onyx",
-  "type": "Jewelry",
-  "brand": "LAPHONT",
-  "price_rub": 2200,
-  "old_rub": 3200,
-  "sale": true,
-  "available": true,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-53.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-41_8cd7ddee-cd08-4dc9-931f-0de000625089.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-18_e833de57-0cf2-481f-8eed-13b15b361259.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-16_d3ef77a4-51f6-47e2-aa6b-87f37f675363.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-40_75819b8f-48a4-4939-a1cf-dc29f17644eb.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-41_0231648e-2137-463d-a8fc-ba38e04f053a.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-2_423045c0-f740-4423-8944-1e74b68e20d9.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14_cfe2119b-936f-4aeb-a00b-3871d795affc.png?v=1770832409"
-  ],
-  "source_url": "https://laphont.com/en-us/products/wave-necklace?variant=52454949486897",
-  "sku": "60024",
-  "price_rate": 111,
-  "source_price_usd": "19.60",
-  "source_regular_usd": "28.00"
- },
- {
-  "id": 52454828179761,
-  "product_id": 10554214646065,
-  "title": "Wave Necklace — 14k Gold Plated Stainless Steel / Pearl",
-  "model_name": "Wave Necklace",
-  "variant": "14k Gold Plated Stainless Steel / Pearl",
-  "type": "Jewelry",
-  "brand": "LAPHONT",
-  "price_rub": 2200,
-  "old_rub": 3200,
-  "sale": true,
-  "available": true,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-41_0231648e-2137-463d-a8fc-ba38e04f053a.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-41_8cd7ddee-cd08-4dc9-931f-0de000625089.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-18_e833de57-0cf2-481f-8eed-13b15b361259.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-16_d3ef77a4-51f6-47e2-aa6b-87f37f675363.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-40_75819b8f-48a4-4939-a1cf-dc29f17644eb.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-53.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-2_423045c0-f740-4423-8944-1e74b68e20d9.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14_cfe2119b-936f-4aeb-a00b-3871d795affc.png?v=1770832409"
-  ],
-  "source_url": "https://laphont.com/en-us/products/wave-necklace?variant=52454828179761",
-  "sku": "60021",
-  "price_rate": 111,
-  "source_price_usd": "19.60",
-  "source_regular_usd": "28.00"
- },
- {
-  "id": 52454949519665,
-  "product_id": 10554214646065,
-  "title": "Wave Necklace — 14k Gold Plated Stainless Steel / Onyx",
-  "model_name": "Wave Necklace",
-  "variant": "14k Gold Plated Stainless Steel / Onyx",
-  "type": "Jewelry",
-  "brand": "LAPHONT",
-  "price_rub": 2200,
-  "old_rub": 3200,
-  "sale": true,
-  "available": true,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-2_423045c0-f740-4423-8944-1e74b68e20d9.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-41_8cd7ddee-cd08-4dc9-931f-0de000625089.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-18_e833de57-0cf2-481f-8eed-13b15b361259.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-16_d3ef77a4-51f6-47e2-aa6b-87f37f675363.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-40_75819b8f-48a4-4939-a1cf-dc29f17644eb.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-53.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-41_0231648e-2137-463d-a8fc-ba38e04f053a.png?v=1770832409",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14_cfe2119b-936f-4aeb-a00b-3871d795affc.png?v=1770832409"
-  ],
-  "source_url": "https://laphont.com/en-us/products/wave-necklace?variant=52454949519665",
-  "sku": "60023",
-  "price_rate": 111,
-  "source_price_usd": "19.60",
-  "source_regular_usd": "28.00"
+  "source_regular_usd": "32.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52454825623857,
@@ -15242,7 +17561,7 @@ const PRODUCTS = [
   "price_rub": 2500,
   "old_rub": 3600,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-50_2151f78c-13ce-4e51-9c18-847312d96de4.png?v=1770832453",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/0G5A9224.jpg?v=1776877729",
@@ -15254,7 +17573,11 @@ const PRODUCTS = [
   "sku": "60020",
   "price_rate": 111,
   "source_price_usd": "22.40",
-  "source_regular_usd": "32.00"
+  "source_regular_usd": "32.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52454825656625,
@@ -15279,7 +17602,11 @@ const PRODUCTS = [
   "sku": "60019",
   "price_rate": 111,
   "source_price_usd": "22.40",
-  "source_regular_usd": "32.00"
+  "source_regular_usd": "32.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52454817890609,
@@ -15301,7 +17628,11 @@ const PRODUCTS = [
   "sku": "60028",
   "price_rate": 111,
   "source_price_usd": "22.40",
-  "source_regular_usd": "32.00"
+  "source_regular_usd": "32.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52454811435313,
@@ -15324,7 +17655,11 @@ const PRODUCTS = [
   "sku": "70028",
   "price_rate": 111,
   "source_price_usd": "25.20",
-  "source_regular_usd": "36.00"
+  "source_regular_usd": "36.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52454811468081,
@@ -15347,7 +17682,11 @@ const PRODUCTS = [
   "sku": "70027",
   "price_rate": 111,
   "source_price_usd": "25.20",
-  "source_regular_usd": "36.00"
+  "source_regular_usd": "36.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52454807241009,
@@ -15370,7 +17709,11 @@ const PRODUCTS = [
   "sku": "70026",
   "price_rate": 111,
   "source_price_usd": "25.20",
-  "source_regular_usd": "36.00"
+  "source_regular_usd": "36.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52454807273777,
@@ -15393,7 +17736,11 @@ const PRODUCTS = [
   "sku": "70025",
   "price_rate": 111,
   "source_price_usd": "25.20",
-  "source_regular_usd": "36.00"
+  "source_regular_usd": "36.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52454804685105,
@@ -15415,7 +17762,11 @@ const PRODUCTS = [
   "sku": "60018",
   "price_rate": 111,
   "source_price_usd": "51.80",
-  "source_regular_usd": "74.00"
+  "source_regular_usd": "74.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52454801637681,
@@ -15438,7 +17789,11 @@ const PRODUCTS = [
   "sku": "70022",
   "price_rate": 111,
   "source_price_usd": "22.40",
-  "source_regular_usd": "32.00"
+  "source_regular_usd": "32.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52454801670449,
@@ -15451,7 +17806,7 @@ const PRODUCTS = [
   "price_rub": 2500,
   "old_rub": 3600,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11_5886006d-b8c5-411b-87e5-29b5e7c7ca3b.png?v=1770832685",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-9_9f9cf7ce-0099-4e0c-ad93-00e3d1da883a.png?v=1770841633",
@@ -15461,53 +17816,11 @@ const PRODUCTS = [
   "sku": "70021",
   "price_rate": 111,
   "source_price_usd": "22.40",
-  "source_regular_usd": "32.00"
- },
- {
-  "id": 52454795903281,
-  "product_id": 10554184728881,
-  "title": "3mm Ball Chain — Stainless Steel",
-  "model_name": "3mm Ball Chain",
-  "variant": "Stainless Steel",
-  "type": "Jewelry",
-  "brand": "LAPHONT",
-  "price_rub": 1900,
-  "old_rub": 2700,
-  "sale": true,
-  "available": true,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-58.png?v=1770832729",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-31_e68a0426-88bc-4341-998f-fee29f69b544.png?v=1770832729",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-59.png?v=1770832742"
-  ],
-  "source_url": "https://laphont.com/en-us/products/3mm-ball-chain?variant=52454795903281",
-  "sku": "60012",
-  "price_rate": 111,
-  "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
- },
- {
-  "id": 52454795936049,
-  "product_id": 10554184728881,
-  "title": "3mm Ball Chain — 14k Gold Plated Stainless Steel",
-  "model_name": "3mm Ball Chain",
-  "variant": "14k Gold Plated Stainless Steel",
-  "type": "Jewelry",
-  "brand": "LAPHONT",
-  "price_rub": 1900,
-  "old_rub": 2700,
-  "sale": true,
-  "available": true,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-59.png?v=1770832742",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-58.png?v=1770832729",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-31_e68a0426-88bc-4341-998f-fee29f69b544.png?v=1770832729"
-  ],
-  "source_url": "https://laphont.com/en-us/products/3mm-ball-chain?variant=52454795936049",
-  "sku": "60011",
-  "price_rate": 111,
-  "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "32.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52454787088689,
@@ -15520,7 +17833,7 @@ const PRODUCTS = [
   "price_rub": 2200,
   "old_rub": 3200,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-48_c55f9a58-62c1-4d3c-936a-d7f344c048fc.png?v=1770832764",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-19_de554e63-9c22-45fa-ba35-e7029d110bfd.png?v=1770832790",
@@ -15531,7 +17844,11 @@ const PRODUCTS = [
   "sku": "60016",
   "price_rate": 111,
   "source_price_usd": "19.60",
-  "source_regular_usd": "28.00"
+  "source_regular_usd": "28.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52454787121457,
@@ -15555,7 +17872,11 @@ const PRODUCTS = [
   "sku": "60015",
   "price_rate": 111,
   "source_price_usd": "19.60",
-  "source_regular_usd": "28.00"
+  "source_regular_usd": "28.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52454758187313,
@@ -15578,7 +17899,11 @@ const PRODUCTS = [
   "sku": "60026",
   "price_rate": 111,
   "source_price_usd": "29.40",
-  "source_regular_usd": "42.00"
+  "source_regular_usd": "42.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52454758220081,
@@ -15601,7 +17926,11 @@ const PRODUCTS = [
   "sku": "60025",
   "price_rate": 111,
   "source_price_usd": "29.40",
-  "source_regular_usd": "42.00"
+  "source_regular_usd": "42.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54042497089841,
@@ -15628,7 +17957,11 @@ const PRODUCTS = [
   "sku": "40035",
   "price_rate": 111,
   "source_price_usd": "78.40",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712044548401,
@@ -15641,7 +17974,7 @@ const PRODUCTS = [
   "price_rub": 8800,
   "old_rub": 10900,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-3_5b778f95-418e-4567-bb14-235be2f21161.png?v=1787863899",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-9_297c0eac-53ac-4149-8408-285ec530758c_1.jpg?v=1770483207",
@@ -15655,7 +17988,11 @@ const PRODUCTS = [
   "sku": "40036",
   "price_rate": 111,
   "source_price_usd": "78.40",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712044515633,
@@ -15682,7 +18019,11 @@ const PRODUCTS = [
   "sku": "40037",
   "price_rate": 111,
   "source_price_usd": "78.40",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 54042497646897,
@@ -15709,7 +18050,11 @@ const PRODUCTS = [
   "sku": "40030",
   "price_rate": 111,
   "source_price_usd": "78.40",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712038617393,
@@ -15722,7 +18067,7 @@ const PRODUCTS = [
   "price_rub": 8800,
   "old_rub": 10900,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-18_2fc85173-4647-4a43-b49a-5a15b9875466.png?v=1787863873",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-2_1.png?v=1772485144",
@@ -15736,7 +18081,11 @@ const PRODUCTS = [
   "sku": "40031",
   "price_rate": 111,
   "source_price_usd": "78.40",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 55712038584625,
@@ -15763,7 +18112,11 @@ const PRODUCTS = [
   "sku": "40032",
   "price_rate": 111,
   "source_price_usd": "78.40",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51921198514481,
@@ -15790,7 +18143,11 @@ const PRODUCTS = [
   "sku": "40020",
   "price_rate": 111,
   "source_price_usd": "78.40",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51921198481713,
@@ -15817,7 +18174,11 @@ const PRODUCTS = [
   "sku": "40021",
   "price_rate": 111,
   "source_price_usd": "78.40",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 57017555484977,
@@ -15844,7 +18205,11 @@ const PRODUCTS = [
   "sku": "40022",
   "price_rate": 111,
   "source_price_usd": "78.40",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51921199530289,
@@ -15870,7 +18235,11 @@ const PRODUCTS = [
   "sku": "40026",
   "price_rate": 111,
   "source_price_usd": "78.40",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51921199563057,
@@ -15896,7 +18265,11 @@ const PRODUCTS = [
   "sku": "40025",
   "price_rate": 111,
   "source_price_usd": "78.40",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 57017555222833,
@@ -15922,7 +18295,11 @@ const PRODUCTS = [
   "sku": "40027",
   "price_rate": 111,
   "source_price_usd": "78.40",
-  "source_regular_usd": "98.00"
+  "source_regular_usd": "98.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51810558017841,
@@ -15947,7 +18324,11 @@ const PRODUCTS = [
   "sku": "30035",
   "price_rate": 111,
   "source_price_usd": "147.20",
-  "source_regular_usd": "184.00"
+  "source_regular_usd": "184.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51810557952305,
@@ -15972,7 +18353,11 @@ const PRODUCTS = [
   "sku": "30037",
   "price_rate": 111,
   "source_price_usd": "147.20",
-  "source_regular_usd": "184.00"
+  "source_regular_usd": "184.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51810557985073,
@@ -15997,82 +18382,11 @@ const PRODUCTS = [
   "sku": "30036",
   "price_rate": 111,
   "source_price_usd": "147.20",
-  "source_regular_usd": "184.00"
- },
- {
-  "id": 51811470967089,
-  "product_id": 10391736647985,
-  "title": "Laurent Small Two-Tone — White",
-  "model_name": "Laurent Small Two-Tone",
-  "variant": "White",
-  "type": "Watch",
-  "brand": "LAPHONT",
-  "price_rub": 16400,
-  "old_rub": 20500,
-  "sale": true,
-  "available": false,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-31.png?v=1763761894",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-28_e64db965-c0cf-43d9-a37d-8fc3a05f671e.png?v=1763761945",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14_39f80571-b292-444c-b076-06878b9fda21.png?v=1763761894",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-19_d020cceb-1cdd-4da5-be5e-88fa07586faf.png?v=1763761894",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-30_211f5324-db1e-401d-9e79-076d71ec620c.png?v=1763761963"
-  ],
-  "source_url": "https://laphont.com/en-us/products/laurent-small-two-tone?variant=51811470967089",
-  "sku": "30055",
-  "price_rate": 111,
-  "source_price_usd": "147.20",
-  "source_regular_usd": "184.00"
- },
- {
-  "id": 51811470901553,
-  "product_id": 10391736647985,
-  "title": "Laurent Small Two-Tone — Brushed Slate",
-  "model_name": "Laurent Small Two-Tone",
-  "variant": "Brushed Slate",
-  "type": "Watch",
-  "brand": "LAPHONT",
-  "price_rub": 16400,
-  "old_rub": 20500,
-  "sale": true,
-  "available": true,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-28_e64db965-c0cf-43d9-a37d-8fc3a05f671e.png?v=1763761945",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-31.png?v=1763761894",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14_39f80571-b292-444c-b076-06878b9fda21.png?v=1763761894",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-19_d020cceb-1cdd-4da5-be5e-88fa07586faf.png?v=1763761894",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-30_211f5324-db1e-401d-9e79-076d71ec620c.png?v=1763761963"
-  ],
-  "source_url": "https://laphont.com/en-us/products/laurent-small-two-tone?variant=51811470901553",
-  "sku": "30057",
-  "price_rate": 111,
-  "source_price_usd": "147.20",
-  "source_regular_usd": "184.00"
- },
- {
-  "id": 51811470934321,
-  "product_id": 10391736647985,
-  "title": "Laurent Small Two-Tone — Brushed Burgundy",
-  "model_name": "Laurent Small Two-Tone",
-  "variant": "Brushed Burgundy",
-  "type": "Watch",
-  "brand": "LAPHONT",
-  "price_rub": 16400,
-  "old_rub": 20500,
-  "sale": true,
-  "available": true,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-30_211f5324-db1e-401d-9e79-076d71ec620c.png?v=1763761963",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-28_e64db965-c0cf-43d9-a37d-8fc3a05f671e.png?v=1763761945",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-31.png?v=1763761894",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14_39f80571-b292-444c-b076-06878b9fda21.png?v=1763761894",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-19_d020cceb-1cdd-4da5-be5e-88fa07586faf.png?v=1763761894"
-  ],
-  "source_url": "https://laphont.com/en-us/products/laurent-small-two-tone?variant=51811470934321",
-  "sku": "30056",
-  "price_rate": 111,
-  "source_price_usd": "147.20",
-  "source_regular_usd": "184.00"
+  "source_regular_usd": "184.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811470442801,
@@ -16085,7 +18399,7 @@ const PRODUCTS = [
   "price_rub": 16400,
   "old_rub": 20500,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-32_3c046970-9d54-4937-be6a-b51ae6171926.png?v=1763762087",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-23_9da58230-d91c-4808-ba81-c9fe6efd4f8b.png?v=1763762087",
@@ -16097,7 +18411,11 @@ const PRODUCTS = [
   "sku": "30050",
   "price_rate": 111,
   "source_price_usd": "147.20",
-  "source_regular_usd": "184.00"
+  "source_regular_usd": "184.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811470377265,
@@ -16122,7 +18440,11 @@ const PRODUCTS = [
   "sku": "30052",
   "price_rate": 111,
   "source_price_usd": "147.20",
-  "source_regular_usd": "184.00"
+  "source_regular_usd": "184.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811470410033,
@@ -16147,7 +18469,11 @@ const PRODUCTS = [
   "sku": "30051",
   "price_rate": 111,
   "source_price_usd": "147.20",
-  "source_regular_usd": "184.00"
+  "source_regular_usd": "184.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811363946801,
@@ -16172,7 +18498,11 @@ const PRODUCTS = [
   "sku": "30040",
   "price_rate": 111,
   "source_price_usd": "147.20",
-  "source_regular_usd": "184.00"
+  "source_regular_usd": "184.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811363979569,
@@ -16197,7 +18527,11 @@ const PRODUCTS = [
   "sku": "30042",
   "price_rate": 111,
   "source_price_usd": "147.20",
-  "source_regular_usd": "184.00"
+  "source_regular_usd": "184.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811364012337,
@@ -16222,7 +18556,11 @@ const PRODUCTS = [
   "sku": "30041",
   "price_rate": 111,
   "source_price_usd": "147.20",
-  "source_regular_usd": "184.00"
+  "source_regular_usd": "184.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811372728625,
@@ -16245,7 +18583,11 @@ const PRODUCTS = [
   "sku": "80021",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811372761393,
@@ -16268,7 +18610,11 @@ const PRODUCTS = [
   "sku": "80022",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811372794161,
@@ -16291,7 +18637,11 @@ const PRODUCTS = [
   "sku": "80023",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811372826929,
@@ -16314,7 +18664,11 @@ const PRODUCTS = [
   "sku": "80024",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811372859697,
@@ -16337,7 +18691,11 @@ const PRODUCTS = [
   "sku": "80025",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811372564785,
@@ -16360,7 +18718,11 @@ const PRODUCTS = [
   "sku": "80026",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811372597553,
@@ -16383,7 +18745,11 @@ const PRODUCTS = [
   "sku": "80027",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811372630321,
@@ -16406,7 +18772,11 @@ const PRODUCTS = [
   "sku": "80028",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811372663089,
@@ -16429,7 +18799,11 @@ const PRODUCTS = [
   "sku": "80029",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811372695857,
@@ -16452,7 +18826,11 @@ const PRODUCTS = [
   "sku": "80030",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811373482289,
@@ -16474,7 +18852,11 @@ const PRODUCTS = [
   "sku": "80006",
   "price_rate": 111,
   "source_price_usd": "14.00",
-  "source_regular_usd": "20.00"
+  "source_regular_usd": "20.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811373515057,
@@ -16496,7 +18878,11 @@ const PRODUCTS = [
   "sku": "80007",
   "price_rate": 111,
   "source_price_usd": "14.00",
-  "source_regular_usd": "20.00"
+  "source_regular_usd": "20.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811373547825,
@@ -16518,7 +18904,11 @@ const PRODUCTS = [
   "sku": "80008",
   "price_rate": 111,
   "source_price_usd": "14.00",
-  "source_regular_usd": "20.00"
+  "source_regular_usd": "20.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811373580593,
@@ -16540,7 +18930,11 @@ const PRODUCTS = [
   "sku": "80009",
   "price_rate": 111,
   "source_price_usd": "14.00",
-  "source_regular_usd": "20.00"
+  "source_regular_usd": "20.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811373613361,
@@ -16562,7 +18956,11 @@ const PRODUCTS = [
   "sku": "80010",
   "price_rate": 111,
   "source_price_usd": "14.00",
-  "source_regular_usd": "20.00"
+  "source_regular_usd": "20.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811374235953,
@@ -16584,7 +18982,11 @@ const PRODUCTS = [
   "sku": "80016",
   "price_rate": 111,
   "source_price_usd": "14.00",
-  "source_regular_usd": "20.00"
+  "source_regular_usd": "20.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811374268721,
@@ -16606,7 +19008,11 @@ const PRODUCTS = [
   "sku": "80017",
   "price_rate": 111,
   "source_price_usd": "14.00",
-  "source_regular_usd": "20.00"
+  "source_regular_usd": "20.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811374301489,
@@ -16628,7 +19034,11 @@ const PRODUCTS = [
   "sku": "80018",
   "price_rate": 111,
   "source_price_usd": "14.00",
-  "source_regular_usd": "20.00"
+  "source_regular_usd": "20.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811374334257,
@@ -16650,7 +19060,11 @@ const PRODUCTS = [
   "sku": "80019",
   "price_rate": 111,
   "source_price_usd": "14.00",
-  "source_regular_usd": "20.00"
+  "source_regular_usd": "20.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811374367025,
@@ -16672,7 +19086,11 @@ const PRODUCTS = [
   "sku": "80020",
   "price_rate": 111,
   "source_price_usd": "14.00",
-  "source_regular_usd": "20.00"
+  "source_regular_usd": "20.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811370565937,
@@ -16695,7 +19113,11 @@ const PRODUCTS = [
   "sku": "80031",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811370598705,
@@ -16718,7 +19140,11 @@ const PRODUCTS = [
   "sku": "80032",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811370631473,
@@ -16741,7 +19167,11 @@ const PRODUCTS = [
   "sku": "80033",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811370664241,
@@ -16764,7 +19194,11 @@ const PRODUCTS = [
   "sku": "80034",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811370697009,
@@ -16787,7 +19221,11 @@ const PRODUCTS = [
   "sku": "80035",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811370402097,
@@ -16810,7 +19248,11 @@ const PRODUCTS = [
   "sku": "80036",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811370434865,
@@ -16833,7 +19275,11 @@ const PRODUCTS = [
   "sku": "80037",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811370467633,
@@ -16856,7 +19302,11 @@ const PRODUCTS = [
   "sku": "80038",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811370500401,
@@ -16879,7 +19329,11 @@ const PRODUCTS = [
   "sku": "80039",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811370533169,
@@ -16902,7 +19356,11 @@ const PRODUCTS = [
   "sku": "80040",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811376136497,
@@ -16933,7 +19391,11 @@ const PRODUCTS = [
   "sku": "70009",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811376169265,
@@ -16964,7 +19426,11 @@ const PRODUCTS = [
   "sku": "70011",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811376202033,
@@ -16995,97 +19461,11 @@ const PRODUCTS = [
   "sku": "70013",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
- },
- {
-  "id": 51811375087921,
-  "product_id": 10391710597425,
-  "title": "3mm Tennis Bracelet — Crystal and Black Diamond / Stainless Steel",
-  "model_name": "3mm Tennis Bracelet",
-  "variant": "Crystal and Black Diamond / Stainless Steel",
-  "type": "Jewelry",
-  "brand": "LAPHONT",
-  "price_rub": 1900,
-  "old_rub": 2700,
-  "sale": true,
-  "available": false,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-5_3e1efb76-d001-4966-b150-2476a1690926.png?v=1758575068",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-12_22a65bc2-57f3-42e0-a87b-ae8a8477879b.png?v=1760131919",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14.png?v=1760131919",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-12.png?v=1760131919",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-13.png?v=1760131919",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-2_65b75f05-5e13-4b7e-bc39-a4b7e043e063.png?v=1760131919",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-4_1fcd33a0-03c1-48e1-9bd2-732f97e5aa2d.png?v=1760131919",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11.png?v=1760131919",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-9_87ffce8d-41f2-436b-9d6b-985fb6a3dae9.png?v=1760131919",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-7_deb0feae-f480-4bb4-8331-6af86341bb4c.png?v=1760131919"
-  ],
-  "source_url": "https://laphont.com/en-us/products/3mm-tennis-bracelet?variant=51811375087921",
-  "sku": "70003",
-  "price_rate": 111,
-  "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
- },
- {
-  "id": 51811375120689,
-  "product_id": 10391710597425,
-  "title": "3mm Tennis Bracelet — Blue Tonal / Stainless Steel",
-  "model_name": "3mm Tennis Bracelet",
-  "variant": "Blue Tonal / Stainless Steel",
-  "type": "Jewelry",
-  "brand": "LAPHONT",
-  "price_rub": 1900,
-  "old_rub": 2700,
-  "sale": true,
-  "available": true,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-9_87ffce8d-41f2-436b-9d6b-985fb6a3dae9.png?v=1760131919",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-5_3e1efb76-d001-4966-b150-2476a1690926.png?v=1758575068",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-12_22a65bc2-57f3-42e0-a87b-ae8a8477879b.png?v=1760131919",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14.png?v=1760131919",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-12.png?v=1760131919",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-13.png?v=1760131919",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-2_65b75f05-5e13-4b7e-bc39-a4b7e043e063.png?v=1760131919",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-4_1fcd33a0-03c1-48e1-9bd2-732f97e5aa2d.png?v=1760131919",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11.png?v=1760131919",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-7_deb0feae-f480-4bb4-8331-6af86341bb4c.png?v=1760131919"
-  ],
-  "source_url": "https://laphont.com/en-us/products/3mm-tennis-bracelet?variant=51811375120689",
-  "sku": "70005",
-  "price_rate": 111,
-  "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
- },
- {
-  "id": 51811375153457,
-  "product_id": 10391710597425,
-  "title": "3mm Tennis Bracelet — Forest Green and Pink / Stainless Steel",
-  "model_name": "3mm Tennis Bracelet",
-  "variant": "Forest Green and Pink / Stainless Steel",
-  "type": "Jewelry",
-  "brand": "LAPHONT",
-  "price_rub": 1900,
-  "old_rub": 2700,
-  "sale": true,
-  "available": true,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-7_deb0feae-f480-4bb4-8331-6af86341bb4c.png?v=1760131919",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-5_3e1efb76-d001-4966-b150-2476a1690926.png?v=1758575068",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-12_22a65bc2-57f3-42e0-a87b-ae8a8477879b.png?v=1760131919",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14.png?v=1760131919",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-12.png?v=1760131919",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-13.png?v=1760131919",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-2_65b75f05-5e13-4b7e-bc39-a4b7e043e063.png?v=1760131919",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-4_1fcd33a0-03c1-48e1-9bd2-732f97e5aa2d.png?v=1760131919",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11.png?v=1760131919",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-9_87ffce8d-41f2-436b-9d6b-985fb6a3dae9.png?v=1760131919"
-  ],
-  "source_url": "https://laphont.com/en-us/products/3mm-tennis-bracelet?variant=51811375153457",
-  "sku": "70007",
-  "price_rate": 111,
-  "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811369058609,
@@ -17112,7 +19492,11 @@ const PRODUCTS = [
   "sku": "60008",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811369091377,
@@ -17139,7 +19523,11 @@ const PRODUCTS = [
   "sku": "60007",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811368927537,
@@ -17166,7 +19554,11 @@ const PRODUCTS = [
   "sku": "60006",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811368960305,
@@ -17193,7 +19585,11 @@ const PRODUCTS = [
   "sku": "60005",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811368862001,
@@ -17220,7 +19616,11 @@ const PRODUCTS = [
   "sku": "60003",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811368829233,
@@ -17247,33 +19647,11 @@ const PRODUCTS = [
   "sku": "60004",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
- },
- {
-  "id": 51811368468785,
-  "product_id": 10391709057329,
-  "title": "Melting Bracelet — Stainless Steel",
-  "model_name": "Melting Bracelet",
-  "variant": "Stainless Steel",
-  "type": "Jewelry",
-  "brand": "LAPHONT",
-  "price_rub": 2800,
-  "old_rub": 4000,
-  "sale": true,
-  "available": false,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-46.png?v=1759615017",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-22_a6e28565-34f7-439d-a278-9cf6deb58bc1.png?v=1760132211",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-40_afec8c26-14b7-427a-ae38-b81d1938f305.png?v=1760132343",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-19.png?v=1760132343",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-45.png?v=1760132343",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-18.png?v=1760132343"
-  ],
-  "source_url": "https://laphont.com/en-us/products/melting-bracelet?variant=51811368468785",
-  "sku": "70002",
-  "price_rate": 111,
-  "source_price_usd": "25.20",
-  "source_regular_usd": "36.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811368501553,
@@ -17289,9 +19667,9 @@ const PRODUCTS = [
   "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-45.png?v=1760132343",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-46.png?v=1759615017",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-22_a6e28565-34f7-439d-a278-9cf6deb58bc1.png?v=1760132211",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-40_afec8c26-14b7-427a-ae38-b81d1938f305.png?v=1760132343",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-46.png?v=1759615017",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-19.png?v=1760132343",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-18.png?v=1760132343"
   ],
@@ -17299,7 +19677,41 @@ const PRODUCTS = [
   "sku": "70001",
   "price_rate": 111,
   "source_price_usd": "25.20",
-  "source_regular_usd": "36.00"
+  "source_regular_usd": "36.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
+ },
+ {
+  "id": 51811368468785,
+  "product_id": 10391709057329,
+  "title": "Melting Bracelet — Stainless Steel",
+  "model_name": "Melting Bracelet",
+  "variant": "Stainless Steel",
+  "type": "Jewelry",
+  "brand": "LAPHONT",
+  "price_rub": 2800,
+  "old_rub": 4000,
+  "sale": true,
+  "available": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-46.png?v=1759615017",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-45.png?v=1760132343",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-22_a6e28565-34f7-439d-a278-9cf6deb58bc1.png?v=1760132211",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-40_afec8c26-14b7-427a-ae38-b81d1938f305.png?v=1760132343",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-19.png?v=1760132343",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-18.png?v=1760132343"
+  ],
+  "source_url": "https://laphont.com/en-us/products/melting-bracelet?variant=51811368468785",
+  "sku": "70002",
+  "price_rate": 111,
+  "source_price_usd": "25.20",
+  "source_regular_usd": "36.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811367485745,
@@ -17325,7 +19737,11 @@ const PRODUCTS = [
   "sku": "60002",
   "price_rate": 111,
   "source_price_usd": "45.50",
-  "source_regular_usd": "65.00"
+  "source_regular_usd": "65.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811367518513,
@@ -17351,7 +19767,11 @@ const PRODUCTS = [
   "sku": "60001",
   "price_rate": 111,
   "source_price_usd": "45.50",
-  "source_regular_usd": "65.00"
+  "source_regular_usd": "65.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811367354673,
@@ -17376,7 +19796,11 @@ const PRODUCTS = [
   "sku": "60010",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51811367387441,
@@ -17389,7 +19813,7 @@ const PRODUCTS = [
   "price_rub": 1900,
   "old_rub": 2700,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-42.png?v=1760132097",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-51.png?v=1759615026",
@@ -17401,7 +19825,11 @@ const PRODUCTS = [
   "sku": "60009",
   "price_rate": 111,
   "source_price_usd": "16.80",
-  "source_regular_usd": "24.00"
+  "source_regular_usd": "24.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817718317361,
@@ -17429,7 +19857,11 @@ const PRODUCTS = [
   "sku": "20019",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817719234865,
@@ -17442,7 +19874,7 @@ const PRODUCTS = [
   "price_rub": 10300,
   "old_rub": 12800,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-2_f6b9861a-eda8-4569-b211-9c7aa6d3edaf.jpg?v=1758171031",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-18.webp?v=1751384828",
@@ -17457,7 +19889,11 @@ const PRODUCTS = [
   "sku": "20050",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52163205529905,
@@ -17485,7 +19921,11 @@ const PRODUCTS = [
   "sku": "20083",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817718350129,
@@ -17513,7 +19953,11 @@ const PRODUCTS = [
   "sku": "20020",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817715269937,
@@ -17531,17 +19975,21 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-20.webp?v=1751557659",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/LOGF44.17.jpg?v=1753121668",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/LOGF44.31.jpg?v=1753121668",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-4_886e7e6c-fe67-45ff-9b9a-1b68e1152e2d.jpg?v=1743186815",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14_2f98302d-2126-46fb-bb73-9b42804bccd0.webp?v=1753121662",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-7_52c459a9-17c7-4479-8934-63355059bf44.webp?v=1753121662",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-9_098d968d-6425-4149-9c50-11a7123fb50c.webp?v=1753121662",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-23_11b654ef-00bb-4dfa-8971-baa312c0906d.webp?v=1753121662",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-4_886e7e6c-fe67-45ff-9b9a-1b68e1152e2d.jpg?v=1743186815"
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-23_11b654ef-00bb-4dfa-8971-baa312c0906d.webp?v=1753121662"
   ],
   "source_url": "https://laphont.com/en-us/products/square-melting-watch-small-silver?variant=51817715269937",
   "sku": "20017",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817717858609,
@@ -17569,7 +20017,11 @@ const PRODUCTS = [
   "sku": "20049",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52163205628209,
@@ -17587,17 +20039,21 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-20.webp?v=1751557659",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/LOGF44.17.jpg?v=1753121668",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/LOGF44.31.jpg?v=1753121668",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-4_886e7e6c-fe67-45ff-9b9a-1b68e1152e2d.jpg?v=1743186815",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14_2f98302d-2126-46fb-bb73-9b42804bccd0.webp?v=1753121662",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-7_52c459a9-17c7-4479-8934-63355059bf44.webp?v=1753121662",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-9_098d968d-6425-4149-9c50-11a7123fb50c.webp?v=1753121662",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-23_11b654ef-00bb-4dfa-8971-baa312c0906d.webp?v=1753121662",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-4_886e7e6c-fe67-45ff-9b9a-1b68e1152e2d.jpg?v=1743186815"
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-23_11b654ef-00bb-4dfa-8971-baa312c0906d.webp?v=1753121662"
   ],
   "source_url": "https://laphont.com/en-us/products/square-melting-watch-small-silver?variant=52163205628209",
   "sku": "20082",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817715302705,
@@ -17610,22 +20066,26 @@ const PRODUCTS = [
   "price_rub": 10300,
   "old_rub": 12800,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-23_11b654ef-00bb-4dfa-8971-baa312c0906d.webp?v=1753121662",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-20.webp?v=1751557659",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/LOGF44.17.jpg?v=1753121668",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/LOGF44.31.jpg?v=1753121668",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-4_886e7e6c-fe67-45ff-9b9a-1b68e1152e2d.jpg?v=1743186815",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14_2f98302d-2126-46fb-bb73-9b42804bccd0.webp?v=1753121662",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-7_52c459a9-17c7-4479-8934-63355059bf44.webp?v=1753121662",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-9_098d968d-6425-4149-9c50-11a7123fb50c.webp?v=1753121662",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-4_886e7e6c-fe67-45ff-9b9a-1b68e1152e2d.jpg?v=1743186815"
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-9_098d968d-6425-4149-9c50-11a7123fb50c.webp?v=1753121662"
   ],
   "source_url": "https://laphont.com/en-us/products/square-melting-watch-small-silver?variant=51817715302705",
   "sku": "20018",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817693511985,
@@ -17638,7 +20098,7 @@ const PRODUCTS = [
   "price_rub": 10300,
   "old_rub": 12800,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_1_dcb4bfcb-1031-4273-9cbc-66a838be2c2c_1.png?v=1779562528",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11_ab299818-d822-4765-872f-6822be3e0692.png?v=1760132474",
@@ -17656,7 +20116,11 @@ const PRODUCTS = [
   "sku": "20009",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817693544753,
@@ -17687,7 +20151,11 @@ const PRODUCTS = [
   "sku": "21009",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817693577521,
@@ -17718,7 +20186,11 @@ const PRODUCTS = [
   "sku": "20055",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52179587727665,
@@ -17749,7 +20221,11 @@ const PRODUCTS = [
   "sku": "20059",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817693610289,
@@ -17762,7 +20238,7 @@ const PRODUCTS = [
   "price_rub": 10300,
   "old_rub": 12800,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_1.png?v=1760132474",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_1_dcb4bfcb-1031-4273-9cbc-66a838be2c2c_1.png?v=1779562528",
@@ -17780,7 +20256,11 @@ const PRODUCTS = [
   "sku": "20010",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817693643057,
@@ -17811,7 +20291,11 @@ const PRODUCTS = [
   "sku": "20032",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817684336945,
@@ -17843,7 +20327,11 @@ const PRODUCTS = [
   "sku": "20007",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817690661169,
@@ -17875,7 +20363,11 @@ const PRODUCTS = [
   "sku": "21007",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817690693937,
@@ -17907,7 +20399,11 @@ const PRODUCTS = [
   "sku": "20048",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52163182887217,
@@ -17939,7 +20435,11 @@ const PRODUCTS = [
   "sku": "20058",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817684402481,
@@ -17971,7 +20471,11 @@ const PRODUCTS = [
   "sku": "20008",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817684468017,
@@ -18003,7 +20507,11 @@ const PRODUCTS = [
   "sku": "20031",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817634136369,
@@ -18034,7 +20542,11 @@ const PRODUCTS = [
   "sku": "20011",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817634660657,
@@ -18065,7 +20577,11 @@ const PRODUCTS = [
   "sku": "20037",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52163205103921,
@@ -18096,7 +20612,11 @@ const PRODUCTS = [
   "sku": "20080",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817634169137,
@@ -18127,7 +20647,11 @@ const PRODUCTS = [
   "sku": "20012",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817634201905,
@@ -18158,7 +20682,11 @@ const PRODUCTS = [
   "sku": "20013",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817595666737,
@@ -18188,7 +20716,11 @@ const PRODUCTS = [
   "sku": "20014",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817598419249,
@@ -18218,7 +20750,11 @@ const PRODUCTS = [
   "sku": "20038",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 52163205366065,
@@ -18248,7 +20784,11 @@ const PRODUCTS = [
   "sku": "20081",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817595699505,
@@ -18278,7 +20818,11 @@ const PRODUCTS = [
   "sku": "20015",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817595732273,
@@ -18308,7 +20852,11 @@ const PRODUCTS = [
   "sku": "20016",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817571483953,
@@ -18339,7 +20887,11 @@ const PRODUCTS = [
   "sku": "20001",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817585344817,
@@ -18352,7 +20904,7 @@ const PRODUCTS = [
   "price_rub": 10300,
   "old_rub": 12800,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/goldblacknew.webp?v=1746056586",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-10_bcd12f55-bc60-40f0-b2f5-155dc1cc2db1.webp?v=1753122065",
@@ -18370,7 +20922,11 @@ const PRODUCTS = [
   "sku": "21001",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817585377585,
@@ -18401,7 +20957,11 @@ const PRODUCTS = [
   "sku": "20047",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817585410353,
@@ -18432,7 +20992,11 @@ const PRODUCTS = [
   "sku": "20056",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817571549489,
@@ -18463,7 +21027,11 @@ const PRODUCTS = [
   "sku": "20002",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817571615025,
@@ -18494,7 +21062,11 @@ const PRODUCTS = [
   "sku": "20003",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51848218542385,
@@ -18523,7 +21095,11 @@ const PRODUCTS = [
   "sku": "20004",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817586491697,
@@ -18552,7 +21128,11 @@ const PRODUCTS = [
   "sku": "21004",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817586524465,
@@ -18581,7 +21161,11 @@ const PRODUCTS = [
   "sku": "20054",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51817586557233,
@@ -18610,7 +21194,11 @@ const PRODUCTS = [
   "sku": "20057",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51848240988465,
@@ -18623,7 +21211,7 @@ const PRODUCTS = [
   "price_rub": 10300,
   "old_rub": 12800,
   "sale": true,
-  "available": false,
+  "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Gold_Brown_d26cdb57-497a-474b-b7c9-8d6f6d5917fe.png?v=1784222070",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Gold_1.png?v=1758169012",
@@ -18639,7 +21227,11 @@ const PRODUCTS = [
   "sku": "20005",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51848241021233,
@@ -18652,7 +21244,7 @@ const PRODUCTS = [
   "price_rub": 10300,
   "old_rub": 12800,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Gold_Green_1_5c7f8eda-497b-4afe-a8ad-482351ebfa06.png?v=1760132625",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Gold_1.png?v=1758169012",
@@ -18668,7 +21260,11 @@ const PRODUCTS = [
   "sku": "20006",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51810538783025,
@@ -18694,7 +21290,11 @@ const PRODUCTS = [
   "sku": "20066",
   "price_rate": 111,
   "source_price_usd": "69.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51810538750257,
@@ -18720,7 +21320,11 @@ const PRODUCTS = [
   "sku": "20065",
   "price_rate": 111,
   "source_price_usd": "69.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51810547663153,
@@ -18745,7 +21349,11 @@ const PRODUCTS = [
   "sku": "40010",
   "price_rate": 111,
   "source_price_usd": "75.00",
-  "source_regular_usd": "125.00"
+  "source_regular_usd": "125.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51810539602225,
@@ -18770,7 +21378,11 @@ const PRODUCTS = [
   "sku": "20076",
   "price_rate": 111,
   "source_price_usd": "69.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51810539569457,
@@ -18795,7 +21407,11 @@ const PRODUCTS = [
   "sku": "20075",
   "price_rate": 111,
   "source_price_usd": "69.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51810537767217,
@@ -18808,7 +21424,7 @@ const PRODUCTS = [
   "price_rub": 7700,
   "old_rub": 12800,
   "sale": true,
-  "available": true,
+  "available": false,
   "images": [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/smallgoldstarburst_aeb5c77d-dbfe-4c6d-9337-2cca54538fe7.webp?v=1757795870",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/goldsmallstarburstbox.webp?v=1757795889",
@@ -18821,7 +21437,11 @@ const PRODUCTS = [
   "sku": "20071",
   "price_rate": 111,
   "source_price_usd": "69.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51810537734449,
@@ -18847,7 +21467,11 @@ const PRODUCTS = [
   "sku": "20070",
   "price_rate": 111,
   "source_price_usd": "69.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51810537799985,
@@ -18873,7 +21497,11 @@ const PRODUCTS = [
   "sku": "20072",
   "price_rate": 111,
   "source_price_usd": "69.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51810536882481,
@@ -18899,7 +21527,11 @@ const PRODUCTS = [
   "sku": "20061",
   "price_rate": 111,
   "source_price_usd": "69.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51810536849713,
@@ -18925,7 +21557,11 @@ const PRODUCTS = [
   "sku": "20060",
   "price_rate": 111,
   "source_price_usd": "69.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51810536915249,
@@ -18951,63 +21587,11 @@ const PRODUCTS = [
   "sku": "20062",
   "price_rate": 111,
   "source_price_usd": "69.00",
-  "source_regular_usd": "115.00"
- },
- {
-  "id": 51634554274097,
-  "product_id": 10350395195697,
-  "title": "Sidewinder Silver — silver",
-  "model_name": "Sidewinder Silver",
-  "variant": "silver",
-  "type": "Watch",
-  "brand": "LAPHONT",
-  "price_rub": 9000,
-  "old_rub": 15000,
-  "sale": true,
-  "available": true,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-1_bdabf93c-d673-442d-b8f7-a3d12748bcbb.webp?v=1753297273",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/IMG_6688.webp?v=1753460992",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11_580261aa-44db-4fff-86bc-6225c340323a.webp?v=1753460992",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-13_f77ad198-6a49-4e4f-a541-675cb16d305e.webp?v=1753460992",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-12_0ad9c807-51db-4907-9b2a-5fc89baf91d3.webp?v=1753460992",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-10_108cbe0e-e32b-4d7c-ab7c-b4c42516154f.webp?v=1753460992",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image_37c520c1-4c52-4477-8c90-a0d800dd5751.webp?v=1753460992",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-2_3b4d8570-f36c-4e90-97df-8801149fca46.webp?v=1753460992"
-  ],
-  "source_url": "https://laphont.com/en-us/products/sidewinder-silver?variant=51634554274097",
-  "sku": "30013",
-  "price_rate": 111,
-  "source_price_usd": "81.00",
-  "source_regular_usd": "135.00"
- },
- {
-  "id": 51634554306865,
-  "product_id": 10350395195697,
-  "title": "Sidewinder Silver — Black",
-  "model_name": "Sidewinder Silver",
-  "variant": "Black",
-  "type": "Watch",
-  "brand": "LAPHONT",
-  "price_rub": 9000,
-  "old_rub": 15000,
-  "sale": true,
-  "available": true,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image_37c520c1-4c52-4477-8c90-a0d800dd5751.webp?v=1753460992",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-1_bdabf93c-d673-442d-b8f7-a3d12748bcbb.webp?v=1753297273",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/IMG_6688.webp?v=1753460992",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11_580261aa-44db-4fff-86bc-6225c340323a.webp?v=1753460992",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-13_f77ad198-6a49-4e4f-a541-675cb16d305e.webp?v=1753460992",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-12_0ad9c807-51db-4907-9b2a-5fc89baf91d3.webp?v=1753460992",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-10_108cbe0e-e32b-4d7c-ab7c-b4c42516154f.webp?v=1753460992",
-   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-2_3b4d8570-f36c-4e90-97df-8801149fca46.webp?v=1753460992"
-  ],
-  "source_url": "https://laphont.com/en-us/products/sidewinder-silver?variant=51634554306865",
-  "sku": "30011",
-  "price_rate": 111,
-  "source_price_usd": "81.00",
-  "source_regular_usd": "135.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51634554339633,
@@ -19023,7 +21607,39 @@ const PRODUCTS = [
   "available": true,
   "images": [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-2_3b4d8570-f36c-4e90-97df-8801149fca46.webp?v=1753460992",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/IMG_6688.webp?v=1753460992",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11_580261aa-44db-4fff-86bc-6225c340323a.webp?v=1753460992",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-13_f77ad198-6a49-4e4f-a541-675cb16d305e.webp?v=1753460992",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-12_0ad9c807-51db-4907-9b2a-5fc89baf91d3.webp?v=1753460992",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-10_108cbe0e-e32b-4d7c-ab7c-b4c42516154f.webp?v=1753460992",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image_37c520c1-4c52-4477-8c90-a0d800dd5751.webp?v=1753460992",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-1_bdabf93c-d673-442d-b8f7-a3d12748bcbb.webp?v=1753297273"
+  ],
+  "source_url": "https://laphont.com/en-us/products/sidewinder-silver?variant=51634554339633",
+  "sku": "30012",
+  "price_rate": 111,
+  "source_price_usd": "81.00",
+  "source_regular_usd": "135.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
+ },
+ {
+  "id": 51634554274097,
+  "product_id": 10350395195697,
+  "title": "Sidewinder Silver — silver",
+  "model_name": "Sidewinder Silver",
+  "variant": "silver",
+  "type": "Watch",
+  "brand": "LAPHONT",
+  "price_rub": 9000,
+  "old_rub": 15000,
+  "sale": true,
+  "available": false,
+  "images": [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-1_bdabf93c-d673-442d-b8f7-a3d12748bcbb.webp?v=1753297273",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-2_3b4d8570-f36c-4e90-97df-8801149fca46.webp?v=1753460992",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/IMG_6688.webp?v=1753460992",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11_580261aa-44db-4fff-86bc-6225c340323a.webp?v=1753460992",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-13_f77ad198-6a49-4e4f-a541-675cb16d305e.webp?v=1753460992",
@@ -19031,11 +21647,47 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-10_108cbe0e-e32b-4d7c-ab7c-b4c42516154f.webp?v=1753460992",
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image_37c520c1-4c52-4477-8c90-a0d800dd5751.webp?v=1753460992"
   ],
-  "source_url": "https://laphont.com/en-us/products/sidewinder-silver?variant=51634554339633",
-  "sku": "30012",
+  "source_url": "https://laphont.com/en-us/products/sidewinder-silver?variant=51634554274097",
+  "sku": "30013",
   "price_rate": 111,
   "source_price_usd": "81.00",
-  "source_regular_usd": "135.00"
+  "source_regular_usd": "135.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
+ },
+ {
+  "id": 51634554306865,
+  "product_id": 10350395195697,
+  "title": "Sidewinder Silver — Black",
+  "model_name": "Sidewinder Silver",
+  "variant": "Black",
+  "type": "Watch",
+  "brand": "LAPHONT",
+  "price_rub": 9000,
+  "old_rub": 15000,
+  "sale": true,
+  "available": true,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image_37c520c1-4c52-4477-8c90-a0d800dd5751.webp?v=1753460992",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-2_3b4d8570-f36c-4e90-97df-8801149fca46.webp?v=1753460992",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/IMG_6688.webp?v=1753460992",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11_580261aa-44db-4fff-86bc-6225c340323a.webp?v=1753460992",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-13_f77ad198-6a49-4e4f-a541-675cb16d305e.webp?v=1753460992",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-12_0ad9c807-51db-4907-9b2a-5fc89baf91d3.webp?v=1753460992",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-10_108cbe0e-e32b-4d7c-ab7c-b4c42516154f.webp?v=1753460992",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-1_bdabf93c-d673-442d-b8f7-a3d12748bcbb.webp?v=1753297273"
+  ],
+  "source_url": "https://laphont.com/en-us/products/sidewinder-silver?variant=51634554306865",
+  "sku": "30011",
+  "price_rate": 111,
+  "source_price_usd": "81.00",
+  "source_regular_usd": "135.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51450061488433,
@@ -19062,7 +21714,11 @@ const PRODUCTS = [
   "sku": "30020",
   "price_rate": 111,
   "source_price_usd": "136.00",
-  "source_regular_usd": "170.00"
+  "source_regular_usd": "170.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51450061521201,
@@ -19089,7 +21745,11 @@ const PRODUCTS = [
   "sku": "30021",
   "price_rate": 111,
   "source_price_usd": "136.00",
-  "source_regular_usd": "170.00"
+  "source_regular_usd": "170.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51450061553969,
@@ -19116,7 +21776,11 @@ const PRODUCTS = [
   "sku": "30022",
   "price_rate": 111,
   "source_price_usd": "136.00",
-  "source_regular_usd": "170.00"
+  "source_regular_usd": "170.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51450065125681,
@@ -19141,7 +21805,11 @@ const PRODUCTS = [
   "sku": "30023",
   "price_rate": 111,
   "source_price_usd": "119.00",
-  "source_regular_usd": "170.00"
+  "source_regular_usd": "170.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51450065158449,
@@ -19166,7 +21834,11 @@ const PRODUCTS = [
   "sku": "30024",
   "price_rate": 111,
   "source_price_usd": "119.00",
-  "source_regular_usd": "170.00"
+  "source_regular_usd": "170.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51322804076849,
@@ -19195,7 +21867,11 @@ const PRODUCTS = [
   "sku": "40005",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51322804109617,
@@ -19224,7 +21900,11 @@ const PRODUCTS = [
   "sku": "40006",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51322804142385,
@@ -19253,7 +21933,11 @@ const PRODUCTS = [
   "sku": "40007",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51322804175153,
@@ -19282,7 +21966,11 @@ const PRODUCTS = [
   "sku": "40008",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50592832979249,
@@ -19311,7 +21999,11 @@ const PRODUCTS = [
   "sku": "20043",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50650512884017,
@@ -19340,7 +22032,11 @@ const PRODUCTS = [
   "sku": "20045",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50650512916785,
@@ -19369,7 +22065,11 @@ const PRODUCTS = [
   "sku": "20044",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50592830783793,
@@ -19394,7 +22094,11 @@ const PRODUCTS = [
   "sku": "20046",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50452550156593,
@@ -19424,7 +22128,11 @@ const PRODUCTS = [
   "sku": "40001",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50452550123825,
@@ -19454,7 +22162,11 @@ const PRODUCTS = [
   "sku": "40002",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51322832290097,
@@ -19484,7 +22196,11 @@ const PRODUCTS = [
   "sku": "40003",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 51322832322865,
@@ -19514,7 +22230,11 @@ const PRODUCTS = [
   "sku": "40004",
   "price_rate": 111,
   "source_price_usd": "92.00",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50359234855217,
@@ -19542,7 +22262,11 @@ const PRODUCTS = [
   "sku": "20051",
   "price_rate": 111,
   "source_price_usd": "80.50",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50359234887985,
@@ -19570,7 +22294,11 @@ const PRODUCTS = [
   "sku": "20052",
   "price_rate": 111,
   "source_price_usd": "80.50",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50359234920753,
@@ -19598,7 +22326,11 @@ const PRODUCTS = [
   "sku": "20053",
   "price_rate": 111,
   "source_price_usd": "80.50",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50168940691761,
@@ -19625,7 +22357,11 @@ const PRODUCTS = [
   "sku": "20024",
   "price_rate": 111,
   "source_price_usd": "80.50",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50168940724529,
@@ -19652,7 +22388,11 @@ const PRODUCTS = [
   "sku": "20025",
   "price_rate": 111,
   "source_price_usd": "80.50",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
  },
  {
   "id": 50168940757297,
@@ -19679,7 +22419,574 @@ const PRODUCTS = [
   "sku": "20026",
   "price_rate": 111,
   "source_price_usd": "80.50",
-  "source_regular_usd": "115.00"
+  "source_regular_usd": "115.00",
+  "source_country": "US",
+  "source_currency": "USD",
+  "verified_at": "2026-11-27T19:55:38.602782+00:00",
+  "verification_method": "official_regional_shopify_products_export"
+ },
+ {
+  "id": 57192266203441,
+  "product_id": 10914496151857,
+  "sku": "20009-OB",
+  "title": "Melting Watch Small Silver (Open Box) — Black / White",
+  "type": "Watch",
+  "brand": "LAPHONT",
+  "price_rub": 7300,
+  "old_rub": null,
+  "sale": false,
+  "available": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_1_dcb4bfcb-1031-4273-9cbc-66a838be2c2c_1.png?v=1779562528",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11_ab299818-d822-4765-872f-6822be3e0692.png?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-33.webp?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_2.png?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-_3.webp?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/blackslvrblackdial.webp?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/salmonsmall_1.webp?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_1.png?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/silvergreen.png?v=1763084496",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/mwslvrlrgarabic.png?v=1765315863",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Gold_Black_Numbers_1_1_cdc6c84b-cbba-458d-b250-dde23d67ad43.png?v=1779565104"
+  ],
+  "source_url": "https://laphont.com/en-us/products/melting-watch-small-silver-open-box-copy?variant=57192266203441",
+  "price_rate": 111,
+  "source_price_usd": "65.40",
+  "source_regular_usd": "109.00",
+  "model_name": "Melting Watch Small Silver (Open Box)",
+  "variant": "Black / White",
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
+ },
+ {
+  "id": 57192266236209,
+  "product_id": 10914496151857,
+  "sku": "21009-OB",
+  "title": "Melting Watch Small Silver (Open Box) — Black / Black",
+  "type": "Watch",
+  "brand": "LAPHONT",
+  "price_rub": 7300,
+  "old_rub": null,
+  "sale": false,
+  "available": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/blackslvrblackdial.webp?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_1_dcb4bfcb-1031-4273-9cbc-66a838be2c2c_1.png?v=1779562528",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11_ab299818-d822-4765-872f-6822be3e0692.png?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-33.webp?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_2.png?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-_3.webp?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/salmonsmall_1.webp?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_1.png?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/silvergreen.png?v=1763084496",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/mwslvrlrgarabic.png?v=1765315863",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Gold_Black_Numbers_1_1_cdc6c84b-cbba-458d-b250-dde23d67ad43.png?v=1779565104"
+  ],
+  "source_url": "https://laphont.com/en-us/products/melting-watch-small-silver-open-box-copy?variant=57192266236209",
+  "price_rate": 111,
+  "source_price_usd": "65.40",
+  "source_regular_usd": "109.00",
+  "model_name": "Melting Watch Small Silver (Open Box)",
+  "variant": "Black / Black",
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
+ },
+ {
+  "id": 57192266268977,
+  "product_id": 10914496151857,
+  "sku": "20055-OB",
+  "title": "Melting Watch Small Silver (Open Box) — Black / Salmon",
+  "type": "Watch",
+  "brand": "LAPHONT",
+  "price_rub": 7300,
+  "old_rub": null,
+  "sale": false,
+  "available": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/salmonsmall_1.webp?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_1_dcb4bfcb-1031-4273-9cbc-66a838be2c2c_1.png?v=1779562528",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11_ab299818-d822-4765-872f-6822be3e0692.png?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-33.webp?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_2.png?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-_3.webp?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/blackslvrblackdial.webp?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_1.png?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/silvergreen.png?v=1763084496",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/mwslvrlrgarabic.png?v=1765315863",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Gold_Black_Numbers_1_1_cdc6c84b-cbba-458d-b250-dde23d67ad43.png?v=1779565104"
+  ],
+  "source_url": "https://laphont.com/en-us/products/melting-watch-small-silver-open-box-copy?variant=57192266268977",
+  "price_rate": 111,
+  "source_price_usd": "65.40",
+  "source_regular_usd": "109.00",
+  "model_name": "Melting Watch Small Silver (Open Box)",
+  "variant": "Black / Salmon",
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
+ },
+ {
+  "id": 57192266301745,
+  "product_id": 10914496151857,
+  "sku": "20059-OB",
+  "title": "Melting Watch Small Silver (Open Box) — Black / Arabic",
+  "type": "Watch",
+  "brand": "LAPHONT",
+  "price_rub": 7300,
+  "old_rub": null,
+  "sale": false,
+  "available": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Gold_Black_Numbers_1_1_cdc6c84b-cbba-458d-b250-dde23d67ad43.png?v=1779565104",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_1_dcb4bfcb-1031-4273-9cbc-66a838be2c2c_1.png?v=1779562528",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11_ab299818-d822-4765-872f-6822be3e0692.png?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-33.webp?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_2.png?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-_3.webp?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/blackslvrblackdial.webp?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/salmonsmall_1.webp?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_1.png?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/silvergreen.png?v=1763084496",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/mwslvrlrgarabic.png?v=1765315863"
+  ],
+  "source_url": "https://laphont.com/en-us/products/melting-watch-small-silver-open-box-copy?variant=57192266301745",
+  "price_rate": 111,
+  "source_price_usd": "65.40",
+  "source_regular_usd": "109.00",
+  "model_name": "Melting Watch Small Silver (Open Box)",
+  "variant": "Black / Arabic",
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
+ },
+ {
+  "id": 57192266334513,
+  "product_id": 10914496151857,
+  "sku": "20010-OB",
+  "title": "Melting Watch Small Silver (Open Box) — Brown / White",
+  "type": "Watch",
+  "brand": "LAPHONT",
+  "price_rub": 7300,
+  "old_rub": null,
+  "sale": false,
+  "available": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_1.png?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_1_dcb4bfcb-1031-4273-9cbc-66a838be2c2c_1.png?v=1779562528",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11_ab299818-d822-4765-872f-6822be3e0692.png?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-33.webp?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_2.png?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-_3.webp?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/blackslvrblackdial.webp?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/salmonsmall_1.webp?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/silvergreen.png?v=1763084496",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/mwslvrlrgarabic.png?v=1765315863",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Gold_Black_Numbers_1_1_cdc6c84b-cbba-458d-b250-dde23d67ad43.png?v=1779565104"
+  ],
+  "source_url": "https://laphont.com/en-us/products/melting-watch-small-silver-open-box-copy?variant=57192266334513",
+  "price_rate": 111,
+  "source_price_usd": "65.40",
+  "source_regular_usd": "109.00",
+  "model_name": "Melting Watch Small Silver (Open Box)",
+  "variant": "Brown / White",
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
+ },
+ {
+  "id": 57192266367281,
+  "product_id": 10914496151857,
+  "sku": "20032-OB",
+  "title": "Melting Watch Small Silver (Open Box) — Green / White",
+  "type": "Watch",
+  "brand": "LAPHONT",
+  "price_rub": 7300,
+  "old_rub": null,
+  "sale": false,
+  "available": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/silvergreen.png?v=1763084496",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_1_dcb4bfcb-1031-4273-9cbc-66a838be2c2c_1.png?v=1779562528",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11_ab299818-d822-4765-872f-6822be3e0692.png?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-33.webp?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_2.png?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-_3.webp?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/blackslvrblackdial.webp?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/salmonsmall_1.webp?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Silver_Brown_1.png?v=1760132474",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/mwslvrlrgarabic.png?v=1765315863",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Melting_Watch_Gold_Black_Numbers_1_1_cdc6c84b-cbba-458d-b250-dde23d67ad43.png?v=1779565104"
+  ],
+  "source_url": "https://laphont.com/en-us/products/melting-watch-small-silver-open-box-copy?variant=57192266367281",
+  "price_rate": 111,
+  "source_price_usd": "65.40",
+  "source_regular_usd": "109.00",
+  "model_name": "Melting Watch Small Silver (Open Box)",
+  "variant": "Green / White",
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
+ },
+ {
+  "id": 52454828146993,
+  "product_id": 10554214646065,
+  "title": "Wave Necklace — Stainless Steel / Pearl",
+  "model_name": "Wave Necklace",
+  "variant": "Stainless Steel / Pearl",
+  "type": "Jewelry",
+  "brand": "LAPHONT",
+  "price_rub": 2200,
+  "old_rub": null,
+  "sale": false,
+  "available": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-40_75819b8f-48a4-4939-a1cf-dc29f17644eb.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-41_8cd7ddee-cd08-4dc9-931f-0de000625089.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-18_e833de57-0cf2-481f-8eed-13b15b361259.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-16_d3ef77a4-51f6-47e2-aa6b-87f37f675363.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-53.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-41_0231648e-2137-463d-a8fc-ba38e04f053a.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-2_423045c0-f740-4423-8944-1e74b68e20d9.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14_cfe2119b-936f-4aeb-a00b-3871d795affc.png?v=1770832409"
+  ],
+  "source_url": "https://laphont.com/en-us/products/wave-necklace?variant=52454828146993",
+  "sku": "60022",
+  "price_rate": 111,
+  "source_price_usd": "19.60",
+  "source_regular_usd": "28.00",
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
+ },
+ {
+  "id": 52454949486897,
+  "product_id": 10554214646065,
+  "title": "Wave Necklace — Stainless Steel / Onyx",
+  "model_name": "Wave Necklace",
+  "variant": "Stainless Steel / Onyx",
+  "type": "Jewelry",
+  "brand": "LAPHONT",
+  "price_rub": 2200,
+  "old_rub": null,
+  "sale": false,
+  "available": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-53.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-41_8cd7ddee-cd08-4dc9-931f-0de000625089.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-18_e833de57-0cf2-481f-8eed-13b15b361259.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-16_d3ef77a4-51f6-47e2-aa6b-87f37f675363.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-40_75819b8f-48a4-4939-a1cf-dc29f17644eb.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-41_0231648e-2137-463d-a8fc-ba38e04f053a.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-2_423045c0-f740-4423-8944-1e74b68e20d9.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14_cfe2119b-936f-4aeb-a00b-3871d795affc.png?v=1770832409"
+  ],
+  "source_url": "https://laphont.com/en-us/products/wave-necklace?variant=52454949486897",
+  "sku": "60024",
+  "price_rate": 111,
+  "source_price_usd": "19.60",
+  "source_regular_usd": "28.00",
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
+ },
+ {
+  "id": 52454828179761,
+  "product_id": 10554214646065,
+  "title": "Wave Necklace — 14k Gold Plated Stainless Steel / Pearl",
+  "model_name": "Wave Necklace",
+  "variant": "14k Gold Plated Stainless Steel / Pearl",
+  "type": "Jewelry",
+  "brand": "LAPHONT",
+  "price_rub": 2200,
+  "old_rub": null,
+  "sale": false,
+  "available": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-41_0231648e-2137-463d-a8fc-ba38e04f053a.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-41_8cd7ddee-cd08-4dc9-931f-0de000625089.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-18_e833de57-0cf2-481f-8eed-13b15b361259.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-16_d3ef77a4-51f6-47e2-aa6b-87f37f675363.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-40_75819b8f-48a4-4939-a1cf-dc29f17644eb.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-53.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-2_423045c0-f740-4423-8944-1e74b68e20d9.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14_cfe2119b-936f-4aeb-a00b-3871d795affc.png?v=1770832409"
+  ],
+  "source_url": "https://laphont.com/en-us/products/wave-necklace?variant=52454828179761",
+  "sku": "60021",
+  "price_rate": 111,
+  "source_price_usd": "19.60",
+  "source_regular_usd": "28.00",
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
+ },
+ {
+  "id": 52454949519665,
+  "product_id": 10554214646065,
+  "title": "Wave Necklace — 14k Gold Plated Stainless Steel / Onyx",
+  "model_name": "Wave Necklace",
+  "variant": "14k Gold Plated Stainless Steel / Onyx",
+  "type": "Jewelry",
+  "brand": "LAPHONT",
+  "price_rub": 2200,
+  "old_rub": null,
+  "sale": false,
+  "available": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-2_423045c0-f740-4423-8944-1e74b68e20d9.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-41_8cd7ddee-cd08-4dc9-931f-0de000625089.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-18_e833de57-0cf2-481f-8eed-13b15b361259.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-16_d3ef77a4-51f6-47e2-aa6b-87f37f675363.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-40_75819b8f-48a4-4939-a1cf-dc29f17644eb.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-53.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-41_0231648e-2137-463d-a8fc-ba38e04f053a.png?v=1770832409",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14_cfe2119b-936f-4aeb-a00b-3871d795affc.png?v=1770832409"
+  ],
+  "source_url": "https://laphont.com/en-us/products/wave-necklace?variant=52454949519665",
+  "sku": "60023",
+  "price_rate": 111,
+  "source_price_usd": "19.60",
+  "source_regular_usd": "28.00",
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
+ },
+ {
+  "id": 52454795903281,
+  "product_id": 10554184728881,
+  "title": "3mm Ball Chain — Stainless Steel",
+  "model_name": "3mm Ball Chain",
+  "variant": "Stainless Steel",
+  "type": "Jewelry",
+  "brand": "LAPHONT",
+  "price_rub": 1900,
+  "old_rub": null,
+  "sale": false,
+  "available": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-58.png?v=1770832729",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-31_e68a0426-88bc-4341-998f-fee29f69b544.png?v=1770832729",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-59.png?v=1770832742"
+  ],
+  "source_url": "https://laphont.com/en-us/products/3mm-ball-chain?variant=52454795903281",
+  "sku": "60012",
+  "price_rate": 111,
+  "source_price_usd": "16.80",
+  "source_regular_usd": "24.00",
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
+ },
+ {
+  "id": 52454795936049,
+  "product_id": 10554184728881,
+  "title": "3mm Ball Chain — 14k Gold Plated Stainless Steel",
+  "model_name": "3mm Ball Chain",
+  "variant": "14k Gold Plated Stainless Steel",
+  "type": "Jewelry",
+  "brand": "LAPHONT",
+  "price_rub": 1900,
+  "old_rub": null,
+  "sale": false,
+  "available": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-59.png?v=1770832742",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-58.png?v=1770832729",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-31_e68a0426-88bc-4341-998f-fee29f69b544.png?v=1770832729"
+  ],
+  "source_url": "https://laphont.com/en-us/products/3mm-ball-chain?variant=52454795936049",
+  "sku": "60011",
+  "price_rate": 111,
+  "source_price_usd": "16.80",
+  "source_regular_usd": "24.00",
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
+ },
+ {
+  "id": 51811470967089,
+  "product_id": 10391736647985,
+  "title": "Laurent Small Two-Tone — White",
+  "model_name": "Laurent Small Two-Tone",
+  "variant": "White",
+  "type": "Watch",
+  "brand": "LAPHONT",
+  "price_rub": 16400,
+  "old_rub": null,
+  "sale": false,
+  "available": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-31.png?v=1763761894",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-28_e64db965-c0cf-43d9-a37d-8fc3a05f671e.png?v=1763761945",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14_39f80571-b292-444c-b076-06878b9fda21.png?v=1763761894",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-19_d020cceb-1cdd-4da5-be5e-88fa07586faf.png?v=1763761894",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-30_211f5324-db1e-401d-9e79-076d71ec620c.png?v=1763761963"
+  ],
+  "source_url": "https://laphont.com/en-us/products/laurent-small-two-tone?variant=51811470967089",
+  "sku": "30055",
+  "price_rate": 111,
+  "source_price_usd": "147.20",
+  "source_regular_usd": "184.00",
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
+ },
+ {
+  "id": 51811470901553,
+  "product_id": 10391736647985,
+  "title": "Laurent Small Two-Tone — Brushed Slate",
+  "model_name": "Laurent Small Two-Tone",
+  "variant": "Brushed Slate",
+  "type": "Watch",
+  "brand": "LAPHONT",
+  "price_rub": 16400,
+  "old_rub": null,
+  "sale": false,
+  "available": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-28_e64db965-c0cf-43d9-a37d-8fc3a05f671e.png?v=1763761945",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-31.png?v=1763761894",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14_39f80571-b292-444c-b076-06878b9fda21.png?v=1763761894",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-19_d020cceb-1cdd-4da5-be5e-88fa07586faf.png?v=1763761894",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-30_211f5324-db1e-401d-9e79-076d71ec620c.png?v=1763761963"
+  ],
+  "source_url": "https://laphont.com/en-us/products/laurent-small-two-tone?variant=51811470901553",
+  "sku": "30057",
+  "price_rate": 111,
+  "source_price_usd": "147.20",
+  "source_regular_usd": "184.00",
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
+ },
+ {
+  "id": 51811470934321,
+  "product_id": 10391736647985,
+  "title": "Laurent Small Two-Tone — Brushed Burgundy",
+  "model_name": "Laurent Small Two-Tone",
+  "variant": "Brushed Burgundy",
+  "type": "Watch",
+  "brand": "LAPHONT",
+  "price_rub": 16400,
+  "old_rub": null,
+  "sale": false,
+  "available": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-30_211f5324-db1e-401d-9e79-076d71ec620c.png?v=1763761963",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-28_e64db965-c0cf-43d9-a37d-8fc3a05f671e.png?v=1763761945",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-31.png?v=1763761894",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14_39f80571-b292-444c-b076-06878b9fda21.png?v=1763761894",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-19_d020cceb-1cdd-4da5-be5e-88fa07586faf.png?v=1763761894"
+  ],
+  "source_url": "https://laphont.com/en-us/products/laurent-small-two-tone?variant=51811470934321",
+  "sku": "30056",
+  "price_rate": 111,
+  "source_price_usd": "147.20",
+  "source_regular_usd": "184.00",
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
+ },
+ {
+  "id": 51811375087921,
+  "product_id": 10391710597425,
+  "title": "3mm Tennis Bracelet — Crystal and Black Diamond / Stainless Steel",
+  "model_name": "3mm Tennis Bracelet",
+  "variant": "Crystal and Black Diamond / Stainless Steel",
+  "type": "Jewelry",
+  "brand": "LAPHONT",
+  "price_rub": 1900,
+  "old_rub": null,
+  "sale": false,
+  "available": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-5_3e1efb76-d001-4966-b150-2476a1690926.png?v=1758575068",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-12_22a65bc2-57f3-42e0-a87b-ae8a8477879b.png?v=1760131919",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14.png?v=1760131919",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-12.png?v=1760131919",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-13.png?v=1760131919",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-2_65b75f05-5e13-4b7e-bc39-a4b7e043e063.png?v=1760131919",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-4_1fcd33a0-03c1-48e1-9bd2-732f97e5aa2d.png?v=1760131919",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11.png?v=1760131919",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-9_87ffce8d-41f2-436b-9d6b-985fb6a3dae9.png?v=1760131919",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-7_deb0feae-f480-4bb4-8331-6af86341bb4c.png?v=1760131919"
+  ],
+  "source_url": "https://laphont.com/en-us/products/3mm-tennis-bracelet?variant=51811375087921",
+  "sku": "70003",
+  "price_rate": 111,
+  "source_price_usd": "16.80",
+  "source_regular_usd": "24.00",
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
+ },
+ {
+  "id": 51811375120689,
+  "product_id": 10391710597425,
+  "title": "3mm Tennis Bracelet — Blue Tonal / Stainless Steel",
+  "model_name": "3mm Tennis Bracelet",
+  "variant": "Blue Tonal / Stainless Steel",
+  "type": "Jewelry",
+  "brand": "LAPHONT",
+  "price_rub": 1900,
+  "old_rub": null,
+  "sale": false,
+  "available": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-9_87ffce8d-41f2-436b-9d6b-985fb6a3dae9.png?v=1760131919",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-5_3e1efb76-d001-4966-b150-2476a1690926.png?v=1758575068",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-12_22a65bc2-57f3-42e0-a87b-ae8a8477879b.png?v=1760131919",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14.png?v=1760131919",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-12.png?v=1760131919",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-13.png?v=1760131919",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-2_65b75f05-5e13-4b7e-bc39-a4b7e043e063.png?v=1760131919",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-4_1fcd33a0-03c1-48e1-9bd2-732f97e5aa2d.png?v=1760131919",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11.png?v=1760131919",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-7_deb0feae-f480-4bb4-8331-6af86341bb4c.png?v=1760131919"
+  ],
+  "source_url": "https://laphont.com/en-us/products/3mm-tennis-bracelet?variant=51811375120689",
+  "sku": "70005",
+  "price_rate": 111,
+  "source_price_usd": "16.80",
+  "source_regular_usd": "24.00",
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
+ },
+ {
+  "id": 51811375153457,
+  "product_id": 10391710597425,
+  "title": "3mm Tennis Bracelet — Forest Green and Pink / Stainless Steel",
+  "model_name": "3mm Tennis Bracelet",
+  "variant": "Forest Green and Pink / Stainless Steel",
+  "type": "Jewelry",
+  "brand": "LAPHONT",
+  "price_rub": 1900,
+  "old_rub": null,
+  "sale": false,
+  "available": false,
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-7_deb0feae-f480-4bb4-8331-6af86341bb4c.png?v=1760131919",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-5_3e1efb76-d001-4966-b150-2476a1690926.png?v=1758575068",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-12_22a65bc2-57f3-42e0-a87b-ae8a8477879b.png?v=1760131919",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-14.png?v=1760131919",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-12.png?v=1760131919",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-13.png?v=1760131919",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-2_65b75f05-5e13-4b7e-bc39-a4b7e043e063.png?v=1760131919",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-4_1fcd33a0-03c1-48e1-9bd2-732f97e5aa2d.png?v=1760131919",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-11.png?v=1760131919",
+   "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-9_87ffce8d-41f2-436b-9d6b-985fb6a3dae9.png?v=1760131919"
+  ],
+  "source_url": "https://laphont.com/en-us/products/3mm-tennis-bracelet?variant=51811375153457",
+  "sku": "70007",
+  "price_rate": 111,
+  "source_price_usd": "16.80",
+  "source_regular_usd": "24.00",
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 54113027621191,
@@ -19696,8 +23003,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Isabell_Silver_Pink2.jpg?v=1781000920",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/DSC08983.jpg?v=1781000783"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 53129557934407,
@@ -19714,48 +23022,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Love_Bracelet_Gold.jpg?v=1777544459",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Love_Bracelet_Gold2.jpg?v=1777544459"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
- },
- {
-  "id": 53012741194055,
-  "product_id": 10564332945735,
-  "title": "Norela Earrings Gold",
-  "type": "Jewelry",
-  "brand": "BURKER WATCHES",
-  "price_rub": 4100,
-  "old_rub": null,
-  "sale": false,
-  "available": false,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Norela_earrings_gold.png?v=1767360354",
-   "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Norela_earrings_silver.png?v=1767360354",
-   "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Norela_Ear_1.jpg?v=1772230638",
-   "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Norela_Ear_2.jpg?v=1772230637",
-   "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Norela_Ear_3.jpg?v=1772230637"
-  ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
- },
- {
-  "id": 53012741226823,
-  "product_id": 10564332945735,
-  "title": "Norela Earrings Silver",
-  "type": "Jewelry",
-  "brand": "BURKER WATCHES",
-  "price_rub": 4100,
-  "old_rub": null,
-  "sale": false,
-  "available": false,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Norela_earrings_silver.png?v=1767360354",
-   "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Norela_earrings_gold.png?v=1767360354",
-   "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Norela_Ear_1.jpg?v=1772230638",
-   "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Norela_Ear_2.jpg?v=1772230637",
-   "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Norela_Ear_3.jpg?v=1772230637"
-  ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 53012730904903,
@@ -19773,8 +23042,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Nova_Ear_1.jpg?v=1772230724",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Nova_Ear_2.jpg?v=1772230724"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 53012730937671,
@@ -19792,8 +23062,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Nova_Ear_1.jpg?v=1772230724",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Nova_Ear_2.jpg?v=1772230724"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 52587395776839,
@@ -19809,8 +23080,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Jade_gold_burgundy_1.png?v=1763640224",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Jade_gold_burgundy_2.png?v=1763640229"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 52145177723207,
@@ -19828,8 +23100,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/JECASG_1.jpg?v=1756471935",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Cassi_silver_earrings_1_ecbd16f3-cbfc-4829-935e-686b5974468c.png?v=1784285086"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 52145177755975,
@@ -19847,8 +23120,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/JECASG.jpg?v=1756471935",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/JECASG_1.jpg?v=1756471935"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 52150305128775,
@@ -19866,8 +23140,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/JSFGW-2.jpg?v=1756466773",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/JSFGW.jpg?v=1756466773"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 51627545723207,
@@ -19885,8 +23160,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/JEFIONACG_1.jpg?v=1750908849",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/JEFIONACG_2.jpg?v=1750908849"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 51627545755975,
@@ -19904,8 +23180,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/JEFIONACG_1.jpg?v=1750908849",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/JEFIONACG_2.jpg?v=1750908849"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 51627526455623,
@@ -19922,8 +23199,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/DSC07568.jpg?v=1749711605",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/DSC07594.jpg?v=1749711605"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 51627526488391,
@@ -19940,8 +23218,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/DSC07568.jpg?v=1749711605",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/DSC07594.jpg?v=1749711605"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 50484660994375,
@@ -19958,8 +23237,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/burker-fallwinter-jewelry-24-40.jpg?v=1735040585",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/burker-fallwinter-jewelry-24-44.jpg?v=1735040595"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 50484619641159,
@@ -19976,8 +23256,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/burker-fallwinter-jewelry-24-38.jpg?v=1735040650",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/burker-fallwinter-jewelry-24-39.jpg?v=1735040649"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 50484607713607,
@@ -19995,8 +23276,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Burker-fw24-254.jpg?v=1735040310",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/Burker-fw24-255.jpg?v=1735040310"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 50484606665031,
@@ -20013,8 +23295,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/JEFLORASW.jpg?v=1739803016",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/JEFLORASW1.jpg?v=1739803016"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 50484522451271,
@@ -20031,8 +23314,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/2_8feb7f45-9747-4252-8d2f-be5b1bdb791e.png?v=1732712304",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/burker-fallwinter-jewelry-24-16.jpg?v=1735040331"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 50484510163271,
@@ -20051,8 +23335,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/JBFLORASW1.jpg?v=1739802263",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/JBFLORASW2.jpg?v=1739802282"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 50719795151175,
@@ -20068,8 +23353,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/1_13c273ca-0fcf-4c3d-b5e7-e2b48ea0ecf9.png?v=1733896206",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/burker-fallwinter-jewelry-24-53.jpg?v=1733898982"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 50484616462663,
@@ -20086,8 +23372,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/burker-fallwinter-jewelry-24-68.jpg?v=1733898803",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/burker-fallwinter-jewelry-24-77.jpg?v=1733898803"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 50484604109127,
@@ -20104,8 +23391,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/burker-fallwinter-jewelry-24-75.jpg?v=1733898862",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/burker-fallwinter-jewelry-24-66_c9d89d97-995c-47b4-bb84-3f6f058d106c.jpg?v=1733898862"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 50484602503495,
@@ -20122,8 +23410,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/burker-fallwinter-jewelry-24-61.jpg?v=1733899231",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/burker-fallwinter-jewelry-24-57.jpg?v=1733899231"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 50484519502151,
@@ -20141,8 +23430,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/2_92acab11-b7e8-497c-a55e-c8fd9bc223f9.png?v=1733898709",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/burker-fallwinter-jewelry-24-66.jpg?v=1733898709"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 50484505772359,
@@ -20160,8 +23450,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/burker-fallwinter-jewelry-24-58.jpg?v=1731926726",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/burker-fallwinter-jewelry-24-50.jpg?v=1731926746"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 50324445823303,
@@ -20179,8 +23470,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/burker-fallwinter24-143.jpg?v=1728959880",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/burker-fallwinter24-144.jpg?v=1728959887"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 50324442874183,
@@ -20198,8 +23490,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/burker-fallwinter24-137.jpg?v=1728959686",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/burker-fallwinter24-136.jpg?v=1728959686"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 49166856094023,
@@ -20217,8 +23510,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/burker-jewelry-square-97.jpg?v=1710254246",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/burker-jewelry-square-104.jpg?v=1710254246"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 49166836203847,
@@ -20237,8 +23531,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/burker-jewelry-square-98.jpg?v=1710254242",
    "https://cdn.shopify.com/s/files/1/0367/8457/0412/files/burker-jewelry-square-102.jpg?v=1710254242"
   ],
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 55712055492913,
@@ -20260,8 +23555,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-3.png?v=1774313817"
   ],
   "source_url": "https://laphont.com/en-us/products/bloc-large-silver-drawn-edition?variant=55712055492913",
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 55712055099697,
@@ -20283,8 +23579,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-3.png?v=1774313817"
   ],
   "source_url": "https://laphont.com/en-us/products/bloc-large-silver-blurry-edition?variant=55712055099697",
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 55712045269297,
@@ -20306,8 +23603,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-4_5d2918f0-93e1-42e4-bfd8-6f774279d93a.png?v=1787862740"
   ],
   "source_url": "https://laphont.com/en-us/products/bloc-small-gold?variant=55712045269297",
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 52454782075185,
@@ -20327,8 +23625,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-46_14583666-80d6-4462-957a-f15f84a18c85.png?v=1770832853"
   ],
   "source_url": "https://laphont.com/en-us/products/3mm-rope-bracelet?variant=52454782075185",
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 52454782107953,
@@ -20348,8 +23647,9 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-35_db4a8915-408b-4117-a9c5-35ae2e9ecd71.png?v=1770832853"
   ],
   "source_url": "https://laphont.com/en-us/products/3mm-rope-bracelet?variant=52454782107953",
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  },
  {
   "id": 52076732776753,
@@ -20370,7 +23670,8 @@ const PRODUCTS = [
    "https://cdn.shopify.com/s/files/1/0741/4235/1665/files/Image-10_85ae5dc2-c978-4f67-a27a-62f144871c12.png?v=1763761322"
   ],
   "source_url": "https://laphont.com/en-us/products/laurent-small-gold-leather?variant=52076732776753",
-  "availability_label": "СНЯТО С ВИТРИНЫ",
-  "source_status": "not_in_current_public_export"
+  "availability_label": "НАЛИЧИЕ УТОЧНЯЕТСЯ",
+  "source_status": "not_in_current_public_export",
+  "verification_method": "missing_from_complete_regional_export_not_deleted"
  }
 ];
