@@ -1,3 +1,25 @@
+let appliedPromo = '';
+function burkerPromoSubtotal() {
+  return cartList().reduce((sum,{p,qty})=>sum+(['BURKER','BURKER WATCHES'].includes(String(p.brand||'BURKER').trim().toUpperCase())?p.price_rub*qty:0),0);
+}
+function promoDiscount() { return appliedPromo==='SALE' ? Math.min(500,burkerPromoSubtotal()) : 0; }
+function mountPromoField() {
+  if(document.getElementById('promoCode')) return;
+  const box=document.createElement('section');box.style.cssText='margin:20px 16px;padding:16px;border:1px solid #e8e4de;border-radius:8px';
+  box.innerHTML='<label for="promoCode">Промокод</label><div style="display:flex;gap:8px;margin-top:8px"><input id="promoCode" placeholder="Введите промокод" autocomplete="off" maxlength="40" style="min-width:0;flex:1;padding:12px;border:1px solid #ddd;border-radius:4px"><button id="applyPromo" type="button">Применить</button></div><p id="promoStatus" role="status" style="font-size:13px"></p><p style="font-size:12px;color:#777">SALE — скидка 500 ₽ на заказ с Burker. Только на стоимость товаров Burker, без доставки.</p>';
+  const anchor=document.getElementById('sumTotal').closest('.sumtotal');anchor.before(box);
+  const discount=document.createElement('div');discount.id='promoDiscountRow';discount.className='sumline';discount.hidden=true;
+  discount.innerHTML='<span>Промокод</span><span id="promoDiscountAmount"></span>';
+  document.getElementById('sumSub').closest('.sumline').after(discount);
+  document.getElementById('applyPromo').onclick=()=>{
+    const value=document.getElementById('promoCode').value.trim().toUpperCase();
+    if(!value){appliedPromo='';renderSummary();document.getElementById('promoStatus').textContent='Промокод удалён.';return;}
+    if(value!=='SALE'){document.getElementById('promoStatus').textContent='Промокод не найден.';return;}
+    if(!cartList().some(({p})=>['BURKER','BURKER WATCHES'].includes(String(p.brand||'BURKER').trim().toUpperCase()))){document.getElementById('promoStatus').textContent='Промокод действует только на товары Burker.';return;}
+    appliedPromo=value;renderSummary();document.getElementById('promoStatus').textContent='SALE применён: −'+fmt(promoDiscount())+' на товары Burker.';
+  };
+  document.getElementById('promoCode').oninput=()=>{if(appliedPromo){appliedPromo='';renderSummary();document.getElementById('promoStatus').textContent='Нажмите «Применить», чтобы использовать промокод.';}};
+}
 // Set this to the HTTPS address of the Timeweb API before publishing.
 const ORDER_API_BASE = 'https://81-31-245-8.sslip.io';
 const DOCUMENTS_BASE = 'docs/';
@@ -10,7 +32,8 @@ function alertOrder(text) {
 function checkoutPayload(mode) {
   return {pay:mode,
     items:cartList().map(({p,qty})=>({id:p.id,qty})),
-    expected_total:cartSubtotal()+deliveryCalc(),
+    expected_total:cartSubtotal()-promoDiscount()+deliveryCalc(),
+    promo_code:appliedPromo,
     oferta:document.getElementById('acceptOferta').checked,
     privacy:document.getElementById('acceptPrivacy').checked};
 }
@@ -24,6 +47,7 @@ function syncPaymentButtons() {
   document.getElementById('payHalf').disabled=!enabled;
 }
 function renderSummary() {
+  mountPromoField();
   const box=document.getElementById('sumItems'); box.replaceChildren();
   cartList().forEach(({p,qty})=>{
     const row=document.createElement('article'); row.className='summary-item';
@@ -31,19 +55,31 @@ function renderSummary() {
     const info=document.createElement('div'), title=document.createElement('h3'), variant=document.createElement('p'), price=document.createElement('strong');
     title.textContent=p.title;
     variant.textContent=(p.variant || (p.type==='Watch'?(p.title.toLowerCase().includes('petite')?'Размер: Petite':'Размер: стандартный'):'') )+(p.variant||p.type==='Watch'?' · ':'')+'Количество: '+qty;
-    price.innerHTML=pricePair(p.price_rub*qty,regularPrice(p)*qty);
+    price.textContent=fmt(p.price_rub)+' × '+qty+' = '+fmt(p.price_rub*qty);
     info.append(title,variant,price);row.append(img,info);box.appendChild(row);
   });
-  const sub=cartSubtotal(), del=deliveryCalc(), total=sub+del;
+  const sub=cartSubtotal(), del=deliveryCalc(), discount=promoDiscount(), total=sub-discount+del;
+  document.getElementById('promoDiscountRow').hidden=!discount;
+  document.getElementById('promoDiscountRow').style.display=discount?'flex':'none';
+  document.getElementById('promoDiscountAmount').textContent='−'+fmt(discount);
   const hasAdvents=cartList().some(({p})=>p.type==='Advent');
-  document.getElementById('sumSub').innerHTML=pricePair(sub,cartRegularSubtotal());
+  document.getElementById('sumSub').textContent=fmt(sub);
   document.getElementById('sumDel').textContent=fmt(del);
   document.getElementById('sumDelRow').hidden=del===0;
   document.getElementById('sumDelLabel').textContent=hasAdvents?'Доставка часов и украшений':'Доставка СДЭК';
   document.getElementById('adventDeliveryNotice').hidden=!hasAdvents;
-  const totalBox=document.getElementById('sumTotal');
-  totalBox.innerHTML=pricePair(total,cartRegularSubtotal()+del);
-  document.getElementById('fullBtn').innerHTML=pricePair(total,cartRegularSubtotal()+del);
+  const totalBox=document.getElementById('sumTotal');totalBox.replaceChildren();
+  if(discount){
+    const original=document.createElement('del');original.textContent=fmt(sub+del);
+    original.style.cssText='color:#888;font-size:14px;font-weight:400;margin-right:10px;white-space:nowrap';
+    const discounted=document.createElement('strong');discounted.textContent=fmt(total);
+    discounted.style.cssText='color:#b32032;white-space:nowrap';
+    totalBox.style.cssText='display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:4px';
+    totalBox.append(original,discounted);
+  }else{
+    totalBox.style.cssText='';totalBox.textContent=fmt(total);
+  }
+  document.getElementById('fullBtn').textContent=fmt(total);
   document.getElementById('halfBtn').textContent=fmt(Math.ceil(total/2))+' сейчас · остаток '+fmt(total-Math.ceil(total/2));
   document.getElementById('orderResult').textContent='';
   syncPaymentButtons();
